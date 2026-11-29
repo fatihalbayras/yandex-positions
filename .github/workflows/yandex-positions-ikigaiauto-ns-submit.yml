@@ -6,6 +6,9 @@ name: yandex-positions-ikigaiauto-ns-submit
 # папку (путь ниже) или workflow_dispatch. Ключ — общий (YANDEX_SEARCH_API_KEY,
 # используется senatcars-fallback/runico/atlas/onlineastrolog) — возможны
 # 429 при одновременном запуске с ними, скрипт сам ретраит с backoff.
+# Cron поставлен НА ЭТУ НОЧЬ по явной команде пользователя 29.11.2026
+# ("поставь задачу чтоб они сами снялись") — repository_dispatch от
+# cron-job.org, мгновенно, минуя ненадёжную очередь GitHub schedule.
 
 on:
   push:
@@ -14,6 +17,8 @@ on:
       - 'tools/yandex-positions-ikigaiauto-ns/keywords.txt'
       - 'tools/yandex-positions-ikigaiauto-ns/queue/**'
   workflow_dispatch:
+  repository_dispatch:
+    types: [ikigaiauto-ns-nightly-submit]
 
 concurrency:
   group: ikigaiauto-ns-submit

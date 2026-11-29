@@ -1,12 +1,14 @@
 name: yandex-positions-ikigaiauto-kd-collect
 
-# Город: Краснодар (регион 35). Добавочный collect на случай, если async-
-# операции из submit (раннего collect через +5 мин) не успели — результаты
-# async живут 8-12 ч. Запуск вручную (workflow_dispatch), без постоянного
-# cron (правило проекта — без авто-ночных триггеров без активной задачи).
+# Город: Краснодар (регион 35). Добавочный collect на ~06:30 МСК
+# (repository_dispatch от cron-job.org, поставлено на эту ночь 29.11.2026)
+# на случай, если async-операции из submit (раннего collect через +5 мин)
+# не успели — результаты async живут 8-12 ч.
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [ikigaiauto-kd-nightly-collect]
 
 permissions:
   contents: write

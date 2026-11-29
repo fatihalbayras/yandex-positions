@@ -1,23 +1,30 @@
-name: yandex-positions-ikigaiauto-nk-submit
+name: yandex-positions-ikigaiauto-ir-submit
 
-# Город: Новокузнецк (Яндекс-регион 237). Добавлено 26.11.2026 по команде
-# пользователя, в пределах ночного окна Search API (00:00-06:00 МСК).
-# Регулярный cron НЕ ставим (сбор только по команде). Запуск — push в эту
-# папку (путь ниже) или workflow_dispatch. Ключ — общий (YANDEX_SEARCH_API_KEY,
-# используется senatcars-fallback/runico/atlas/onlineastrolog) — если
-# запускать одновременно с ns (тот же ключ), дать смещение по времени на
-# пару минут, иначе больше 429/ретраев.
+# Город: Иркутск (Яндекс-регион 63). Было Новокузнецк (237) до 29.11.2026,
+# пользователь поменял город -- инстанс/папка переименованы nk -> ir в том
+# же коммите, старые результаты по Новокузнецку архивированы в
+# tools/yandex-positions-ikigaiauto-ir/archive-novokuznetsk/.
+# Cron поставлен НА ЭТУ НОЧЬ по явной команде пользователя 29.11.2026
+# ("поставь задачу чтоб они сами снялись") -- основной способ запуска
+# ночью теперь repository_dispatch (дёргается cron-job.org, мгновенно,
+# минуя ненадёжную очередь GitHub schedule), push/workflow_dispatch --
+# для ручного запуска днём на подготовку задачи.
+# Ключ -- общий (YANDEX_SEARCH_API_KEY, используется ys/vl/senatcars-fallback/
+# runico/atlas/onlineastrolog) -- смещение по времени от них обязательно,
+# иначе больше 429/ретраев.
 
 on:
   push:
     branches: [main]
     paths:
-      - 'tools/yandex-positions-ikigaiauto-nk/keywords.txt'
-      - 'tools/yandex-positions-ikigaiauto-nk/queue/**'
+      - 'tools/yandex-positions-ikigaiauto-ir/keywords.txt'
+      - 'tools/yandex-positions-ikigaiauto-ir/queue/**'
   workflow_dispatch:
+  repository_dispatch:
+    types: [ikigaiauto-ir-nightly-submit]
 
 concurrency:
-  group: ikigaiauto-nk-submit
+  group: ikigaiauto-ir-submit
   cancel-in-progress: false
 
 permissions:
@@ -35,16 +42,16 @@ jobs:
         env:
           YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY }}
           YANDEX_FOLDER_ID: b1g4gqlmtd9mncfea3tk
-          YP_REGION: '237'
+          YP_REGION: '63'
           YP_SITE: 'vladdiler.ru'
-        run: python tools/yandex-positions-ikigaiauto-nk/positions.py submit
+        run: python tools/yandex-positions-ikigaiauto-ir/positions.py submit
       - name: Commit state
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/yandex-positions-ikigaiauto-nk/state tools/yandex-positions-ikigaiauto-nk/queue
-          git commit -m "ikigaiauto-nk positions: submit $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git add tools/yandex-positions-ikigaiauto-ir/state tools/yandex-positions-ikigaiauto-ir/queue
+          git commit -m "ikigaiauto-ir positions: submit $(date -u +%Y-%m-%d)" || echo "nothing to commit"
           git push || (git fetch origin main && git rebase origin/main && git push)
 
       - name: Wait for async processing
@@ -55,14 +62,14 @@ jobs:
         env:
           YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY }}
           YANDEX_FOLDER_ID: b1g4gqlmtd9mncfea3tk
-          YP_REGION: '237'
+          YP_REGION: '63'
           YP_SITE: 'vladdiler.ru'
-        run: python tools/yandex-positions-ikigaiauto-nk/collect_parallel.py
+        run: python tools/yandex-positions-ikigaiauto-ir/collect_parallel.py
       - name: Commit results
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/yandex-positions-ikigaiauto-nk/results
-          git commit -m "ikigaiauto-nk positions: early collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git add tools/yandex-positions-ikigaiauto-ir/results
+          git commit -m "ikigaiauto-ir positions: early collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
           git push || (git fetch origin main && git rebase origin/main && git push)

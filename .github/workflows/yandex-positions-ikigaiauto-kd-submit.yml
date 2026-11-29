@@ -11,6 +11,9 @@ name: yandex-positions-ikigaiauto-kd-submit
 # (переименование рискованно для уже запущенного прогона) — переименовать
 # при следующей спокойной правке. Запросы — из ikigaiauto.ru\Ноябрь\
 # хорошие_Запросы.xls, но YP_SITE ниже — vladdiler.ru.
+# Cron поставлен НА ЭТУ НОЧЬ по явной команде пользователя 29.11.2026
+# ("поставь задачу чтоб они сами снялись") — repository_dispatch от
+# cron-job.org, мгновенно, минуя ненадёжную очередь GitHub schedule.
 
 on:
   push:
@@ -19,6 +22,8 @@ on:
       - 'tools/yandex-positions-ikigaiauto-kd/keywords.txt'
       - 'tools/yandex-positions-ikigaiauto-kd/queue/**'
   workflow_dispatch:
+  repository_dispatch:
+    types: [ikigaiauto-kd-nightly-submit]
 
 concurrency:
   group: ikigaiauto-kd-submit

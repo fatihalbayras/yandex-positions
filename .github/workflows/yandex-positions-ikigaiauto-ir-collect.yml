@@ -1,9 +1,15 @@
-name: yandex-positions-ikigaiauto-nk-collect
+name: yandex-positions-ikigaiauto-ir-collect
 
-# Город: Новокузнецк (регион 237). Добавочный collect, вручную.
+# Город: Иркутск (регион 63, было Новокузнецк/237 до 29.11.2026).
+# Добавочный collect на ~06:30 МСК (repository_dispatch от cron-job.org,
+# поставлено на эту ночь 29.11.2026) -- подстраховка, если async-операции
+# из submit (раннего collect через +5 мин) не успели; результаты async
+# живут 8-12 ч.
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [ikigaiauto-ir-nightly-collect]
 
 permissions:
   contents: write
@@ -21,14 +27,14 @@ jobs:
         env:
           YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY }}
           YANDEX_FOLDER_ID: b1g4gqlmtd9mncfea3tk
-          YP_REGION: '237'
+          YP_REGION: '63'
           YP_SITE: 'vladdiler.ru'
-        run: python tools/yandex-positions-ikigaiauto-nk/collect_parallel.py
+        run: python tools/yandex-positions-ikigaiauto-ir/collect_parallel.py
       - name: Commit results
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/yandex-positions-ikigaiauto-nk/results
-          git commit -m "ikigaiauto-nk positions: collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git add tools/yandex-positions-ikigaiauto-ir/results
+          git commit -m "ikigaiauto-ir positions: collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
           git push || (git fetch origin main && git rebase origin/main && git push)

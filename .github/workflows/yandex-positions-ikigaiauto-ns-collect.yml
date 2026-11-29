@@ -1,9 +1,12 @@
 name: yandex-positions-ikigaiauto-ns-collect
 
-# Город: Новосибирск (регион 65). Добавочный collect, вручную.
+# Город: Новосибирск (регион 65). Добавочный collect на ~06:30 МСК
+# (repository_dispatch от cron-job.org, поставлено на эту ночь 29.11.2026).
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [ikigaiauto-ns-nightly-collect]
 
 permissions:
   contents: write
