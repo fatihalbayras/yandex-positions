@@ -1,7 +1,158 @@
 {
  "date": "2026-11-30",
  "region": "75",
- "operations": [],
+ "operations": [
+  {
+   "keyword": "giulia купить",
+   "tag": "alfa-romeo",
+   "source": "base",
+   "operationId": "spr7ejklghonq9chfu8r"
+  },
+  {
+   "keyword": "a3 аукцион",
+   "tag": "audi",
+   "source": "base",
+   "operationId": "spr2pidqs30oajt3bomg"
+  },
+  {
+   "keyword": "ауди а4 из японии",
+   "tag": "audi",
+   "source": "base",
+   "operationId": "sprc2d2ft2bnadg073tp"
+  },
+  {
+   "keyword": "ауди а4 универсал из японии",
+   "tag": "audi",
+   "source": "base",
+   "operationId": "sprrti2fn3t4m8k87eg4"
+  },
+  {
+   "keyword": "ауди из японии купить",
+   "tag": "audi",
+   "source": "base",
+   "operationId": "sprla25t6ak0m6ntgegi"
+  },
+  {
+   "keyword": "ауди с японии",
+   "tag": "audi",
+   "source": "base",
+   "operationId": "spru49n7ggg9fi789tdc"
+  },
+  {
+   "keyword": "купить ауди из японии",
+   "tag": "audi",
+   "source": "base",
+   "operationId": "spreobvgeg9bqnqdo41p"
+  },
+  {
+   "keyword": "купить ауди на аукционе",
+   "tag": "audi",
+   "source": "base",
+   "operationId": "spr1t02oh1oat2255sjp"
+  },
+  {
+   "keyword": "купить ауди тт",
+   "tag": "audi",
+   "source": "base",
+   "operationId": "spr9kdl5r6o0n10ldhvb"
+  },
+  {
+   "keyword": "купить ауди япония",
+   "tag": "audi",
+   "source": "base",
+   "operationId": "spr1htcjljavkiv1ldq0"
+  },
+  {
+   "keyword": "https://ikigaiauto.ru/auktsiony/",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprbdu4a3lqpp99bb543"
+  },
+  {
+   "keyword": "авто аукционы",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprbpr5nt6oh97rabop7"
+  },
+  {
+   "keyword": "авто аукционы в японии с ценами в рублях",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprq4pg2jd90mk7aj2jr"
+  },
+  {
+   "keyword": "авто в японии купить бу аукцион",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprkohb0q0kvg95hg13p"
+  },
+  {
+   "keyword": "авто в японии купить с аукциона",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "spr9hd1gdukoq4qhg9hr"
+  },
+  {
+   "keyword": "авто из японии аукцион цены на русском",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprgnnh8gn9344cue9ev"
+  },
+  {
+   "keyword": "авто из японии аукционы",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprqs9t5i2q2ekah7pjj"
+  },
+  {
+   "keyword": "авто из японии с аукциона",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprp3gub236dilq2goui"
+  },
+  {
+   "keyword": "авто из японии с аукциона купить",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprugmq4lgnvb3es8ret"
+  },
+  {
+   "keyword": "авто из японии с аукциона под заказ",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprc038fpdm9vvvihv36"
+  },
+  {
+   "keyword": "авто из японии с аукциона под заказ цены",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprl7ac0kk1i0kc44mh9"
+  },
+  {
+   "keyword": "авто из японии с аукциона под заказ цены в 2026",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprtjnllvfnbkflivhao"
+  },
+  {
+   "keyword": "авто под заказ с аукциона",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "spru14ei4u934eelk1t8"
+  },
+  {
+   "keyword": "авто под заказ с аукциона японии",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "sprc8r4ppbhvi34jjg6h"
+  },
+  {
+   "keyword": "авто с аукциона",
+   "tag": "auktsiony",
+   "source": "base",
+   "operationId": "spr46uvhl2vactub4rrp"
+  }
+ ],
  "submittedAtMsk": "2026-11-30T00:05:42.741704",
  "carried": {
   "giulia купить": "2026-11-29",
