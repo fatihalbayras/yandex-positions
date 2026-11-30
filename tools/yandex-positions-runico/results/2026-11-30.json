@@ -1,0 +1,7290 @@
+{
+ "date": "2026-11-30",
+ "region": "213",
+ "site": "runico.ru",
+ "total": 364,
+ "done": 364,
+ "pending": [],
+ "positions": {
+  "freyr": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "godofwar.fandom.com",
+    "ru.ruwiki.ru",
+    "mythopedia.com",
+    "simple.wikipedia.org",
+    "silvermaproject.ru",
+    "www.worldhistory.org",
+    "www.newworldencyclopedia.org",
+    "www.britannica.com",
+    "www.greekmythology.com"
+   ]
+  },
+  "балдр": {
+   "tag": "home",
+   "source": "base",
+   "position": 87,
+   "url": "https://runico.ru/pantheon/baldr.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "godofwar.fandom.com",
+    "silvermaproject.ru",
+    "tr-page.yandex.ru",
+    "www.livelib.ru",
+    "northern.thesaurusdeorum.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runarium.ru",
+    "norroen.info"
+   ]
+  },
+  "торм": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "dnd.fandom.com",
+    "ru.wikipedia.org",
+    "www.nalog.gov.ru",
+    "www.consultant.ru",
+    "www.consultant.ru",
+    "xn--h1ajim.xn--p1ai",
+    "www.nalog.gov.ru",
+    "www.consultant.ru",
+    "tr-page.yandex.ru",
+    "5e14.ttg.club"
+   ]
+  },
+  "рунны": {
+   "tag": "home",
+   "source": "base",
+   "position": 19,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "elarus.ru",
+    "ru.ruwiki.ru",
+    "runi-zovsevera.ru",
+    "dimagamagic.github.io",
+    "www.ozon.ru",
+    "market.yandex.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "arzamas.academy",
+    "runico.ru",
+    "www.predskazanie.ru",
+    "xn--h1ajim.xn--p1ai",
+    "runi-zovsevera.ru",
+    "astrology-online.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "goroskop365.ru"
+   ]
+  },
+  "вотан": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.ruwiki.ru",
+    "ar.culture.ru",
+    "varvar.ru",
+    "znanierussia.ru",
+    "zlodei.fandom.com",
+    "wotan.ru",
+    "kartaslov.ru",
+    "cyclowiki.org",
+    "disciples.fandom.com",
+    "fantasticbeings.fandom.com"
+   ]
+  },
+  "футарк": {
+   "tag": "home",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "tr-page.yandex.ru",
+    "runy.pro",
+    "magia.fandom.com",
+    "kartaslov.ru",
+    "ruyan-master.ru",
+    "runico.ru",
+    "velantra.ru",
+    "www.youtube.com"
+   ]
+  },
+  "рууны": {
+   "tag": "home",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "gadanie.center",
+    "xn--h1ajim.xn--p1ai",
+    "www.predskazanie.ru",
+    "runico.ru",
+    "chernayamagiya.com",
+    "www.predskazanie.ru",
+    "alloder.pro",
+    "gadalkindom.ru",
+    "www.chitai-gorod.ru",
+    "www.leagueofgraphs.com"
+   ]
+  },
+  "sowilo": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.sowilo.ru",
+    "www.sowilo.ru",
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "www.sowilo.ru",
+    "www.sowilo.ru",
+    "www.sowilo.ru",
+    "dzen.ru",
+    "meanings.ru",
+    "www.wildberries.ru"
+   ]
+  },
+  "futhark": {
+   "tag": "home",
+   "source": "base",
+   "position": 14,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "www.wikihow.com",
+    "www.wikihow.com",
+    "runy.pro",
+    "velantra.ru",
+    "www.scandinavianarchaeology.com",
+    "wiki2.org",
+    "magia.fandom.com",
+    "thevikingherald.com"
+   ]
+  },
+  "футарх": {
+   "tag": "home",
+   "source": "base",
+   "position": 22,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "checko.ru",
+    "www.livemaster.ru",
+    "tr-page.yandex.ru",
+    "www.ozon.ru",
+    "companies.rbc.ru",
+    "www.rusprofile.ru",
+    "arzamas.academy",
+    "www.youtube.com",
+    "www.garshin.ru"
+   ]
+  },
+  "24 руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "goroskop-365.ru",
+    "magic-runes.com",
+    "ruyan-master.ru",
+    "pandorium.app",
+    "runico.ru",
+    "wayoftherunes.com",
+    "dzen.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "атт тюра": {
+   "tag": "home",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "vk.ru",
+    "runoznanie.blogspot.com",
+    "pandorium.app",
+    "runico.ru",
+    "vk.ru",
+    "vk.ru",
+    "rumoon.com",
+    "voronwood.ru",
+    "velantra.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "sowilo руна": {
+   "tag": "home",
+   "source": "base",
+   "position": 68,
+   "url": "https://runico.ru/runes/sowilo.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "ru.ruwiki.ru",
+    "runarium.ru",
+    "mk999.one",
+    "goroskop-365.ru",
+    "astro7.su",
+    "xn--80aejvmu5h.xn--80aswg",
+    "www.solarvanir.org",
+    "horo.mail.ru"
+   ]
+  },
+  "все руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "santera.ru",
+    "runico.ru",
+    "magic-runes.com",
+    "runico.ru",
+    "gadalkindom.ru",
+    "elarus.ru",
+    "runi-zovsevera.ru"
+   ]
+  },
+  "древние руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 18,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "xn--h1ajim.xn--p1ai",
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "tr-page.yandex.ru",
+    "harrypotter.fandom.com",
+    "azbyka.ru",
+    "tr-page.yandex.ru",
+    "vesbook.ru"
+   ]
+  },
+  "азбука рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 30,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.wildberries.ru",
+    "djvu.online",
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "ru.ruwiki.ru",
+    "www.litres.ru",
+    "ru.pinterest.com",
+    "dzen.ru",
+    "ru.ruwiki.ru",
+    "dzen.ru"
+   ]
+  },
+  "виса фрейе": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "www.freyja-goddess.ru",
+    "vk.ru",
+    "chernayamagiya.com",
+    "stihi.ru",
+    "azaltamagua.com",
+    "vk.ru",
+    "dzen.ru",
+    "vk.ru"
+   ]
+  },
+  "германские руны": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "habr.com",
+    "dzen.ru",
+    "www.garshin.ru",
+    "dzen.ru",
+    "surmarket.ru",
+    "dzen.ru",
+    "pikabu.ru",
+    "www.ozon.ru"
+   ]
+  },
+  "древняя руна": {
+   "tag": "home",
+   "source": "base",
+   "position": 19,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "xn--h1ajim.xn--p1ai",
+    "arzamas.academy",
+    "tr-page.yandex.ru",
+    "ru.wikipedia.org",
+    "alexandrafilinn.com",
+    "harrypotter.fandom.com",
+    "elarus.ru",
+    "vesbook.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "знаки рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "gadalkindom.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "pandorium.app",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.ruwiki.ru",
+    "www.predskazanie.ru"
+   ]
+  },
+  "ирк расчет": {
+   "tag": "home",
+   "source": "base",
+   "position": 73,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "karianaseid.com",
+    "runacode.sever.land",
+    "runacode.ru",
+    "runacode-jotunheim.ru",
+    "occclav.com",
+    "runa-odin.org",
+    "magia.mk999.one",
+    "mk999.one"
+   ]
+  },
+  "ирк рассчитать": {
+   "tag": "home",
+   "source": "base",
+   "position": 16,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "karianaseid.com",
+    "runacode.sever.land",
+    "runacode.ru",
+    "runacode.ru",
+    "occclav.com",
+    "runacode-jotunheim.ru",
+    "irc.runa-odin.com",
+    "inpot.ru"
+   ]
+  },
+  "младший футарк": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tr-page.yandex.ru",
+    "norroen.info",
+    "tr-page.yandex.ru",
+    "vk.ru",
+    "ru.ruwiki.ru",
+    "magia.fandom.com",
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "www.thef.info",
+    "dzen.ru"
+   ]
+  },
+  "название рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "santera.ru",
+    "ru.ruwiki.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "elarus.ru",
+    "velantra.ru",
+    "runico.ru",
+    "tr-page.yandex.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "описание рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "www.predskazanie.ru",
+    "elarus.ru",
+    "pandorium.app",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "astrohelper.ru",
+    "ru.wikipedia.org",
+    "runico.ru"
+   ]
+  },
+  "подношения фрейе": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "dzen.ru",
+    "chernayamagiya.com",
+    "dzen.ru",
+    "m.vk.ru",
+    "runi-zovsevera.ru",
+    "vk.ru",
+    "vk.ru",
+    "silvermaproject.ru",
+    "northern.thesaurusdeorum.com",
+    "www.freyja-goddess.ru"
+   ]
+  },
+  "порядок рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "vk.ru",
+    "dhog.org",
+    "ru.ruwiki.ru",
+    "pandorium.app",
+    "gadalkindom.ru",
+    "ru.ruwiki.ru",
+    "magvedma.ru",
+    "runy.pro",
+    "magia.fandom.com"
+   ]
+  },
+  "послания рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "dzen.ru",
+    "books.yandex.ru",
+    "www.astrocentr.ru",
+    "www.astrocentr.ru",
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "www.litres.ru",
+    "celticforest.ru"
+   ]
+  },
+  "про руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "astrology-online.ru",
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "elarus.ru",
+    "ru.ruwiki.ru",
+    "runi-zovsevera.ru",
+    "runico.ru"
+   ]
+  },
+  "происхождение рун": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "xn--h1ajim.xn--p1ai",
+    "alexandrafilinn.com",
+    "rodnoverie.org",
+    "azbyka.ru",
+    "kartaslov.ru",
+    "np.rhga.ru",
+    "www.karvin.ru",
+    "www.primavista.ru"
+   ]
+  },
+  "руна 11": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "m.vk.ru",
+    "ru.ruwiki.ru",
+    "runi-zovsevera.ru",
+    "horo.mail.ru",
+    "esoterics.wikireading.ru",
+    "russkie-runy.ru",
+    "pandorium.app",
+    "runarium.ru",
+    "dzen.ru"
+   ]
+  },
+  "рог хеймдалля": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "runi-zovsevera.ru",
+    "www.velyarunavaangel.org",
+    "dommagii.com",
+    "tr-page.yandex.ru",
+    "vk.ru",
+    "silvermaproject.ru",
+    "www.thef.info",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "руна 24": {
+   "tag": "home",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "russkie-runy.ru",
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "runico.ru",
+    "infosoratniki.ru",
+    "goroskop-365.ru",
+    "russkie-runy.ru",
+    "dzen.ru",
+    "gadalkindom.ru",
+    "vesbook.ru"
+   ]
+  },
+  "руна ас": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "wiki2.org",
+    "tarotman.ru",
+    "elarus.ru",
+    "magiachisel.ru",
+    "www.arcanum.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "www.solarvanir.org",
+    "actro.online",
+    "runarium.ru"
+   ]
+  },
+  "руна дар": {
+   "tag": "home",
+   "source": "base",
+   "position": 1,
+   "url": "https://runico.ru/runes/gebo.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "runico.ru",
+    "web.archive.org",
+    "tarotman.ru",
+    "meanings.ru",
+    "xn--80azim.xn--p1acf",
+    "goroskop365.ru",
+    "vk.ru",
+    "vk.ru",
+    "vk.ru",
+    "dzen.ru"
+   ]
+  },
+  "руна молния": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "dragonage.fandom.com",
+    "mistymag.ru",
+    "runavitalis.ru",
+    "goroskop-365.ru",
+    "elarus.ru",
+    "dragonage.fandom.com",
+    "wotpack.ru",
+    "ru.wikipedia.org",
+    "www.arcanum.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "руна мужества": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "lunaro.ru",
+    "web.archive.org",
+    "velantra.ru",
+    "horo.mail.ru",
+    "elarus.ru",
+    "actro.online",
+    "meanings.ru",
+    "runi-zovsevera.ru",
+    "meanings.ru",
+    "astrohelper.ru"
+   ]
+  },
+  "руна радость": {
+   "tag": "home",
+   "source": "base",
+   "position": 55,
+   "url": "https://runico.ru/runes/wunjo.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "runolad.ru",
+    "pandorium.app",
+    "russkie-runy.ru",
+    "www.wildberries.ru",
+    "svargaloka.ru",
+    "ru.ruwiki.ru",
+    "dzen.ru",
+    "ru.wikipedia.org",
+    "dzen.ru",
+    "actro.online"
+   ]
+  },
+  "руна природы": {
+   "tag": "home",
+   "source": "base",
+   "position": 13,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "vk.ru",
+    "elarus.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "tr-page.yandex.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "santera.ru",
+    "goroskop-365.ru",
+    "kartaslov.ru",
+    "kartaslov.ru",
+    "dzen.ru"
+   ]
+  },
+  "руна рождения": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "wayoftherunes.com",
+    "magic-runes.com",
+    "karianaseid.com",
+    "occclav.com",
+    "mk999.one",
+    "runico.ru",
+    "magya-online.ru",
+    "runacode.ru",
+    "voronwood.ru"
+   ]
+  },
+  "руна ромб": {
+   "tag": "home",
+   "source": "base",
+   "position": 63,
+   "url": "https://runico.ru/runes/ingwaz.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "pandorium.app",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "actro.online",
+    "horo.mail.ru",
+    "xn--80azim.xn--p1acf",
+    "lisa.ru",
+    "tarotman.ru",
+    "ru.ruwiki.ru"
+   ]
+  },
+  "руна снежинка": {
+   "tag": "home",
+   "source": "base",
+   "position": 50,
+   "url": "https://runico.ru/runes/hagalaz.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "meanings.ru",
+    "xn--80azim.xn--p1acf",
+    "goroskop365.ru",
+    "www.arcanum.ru",
+    "vk.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "lunaro.ru",
+    "ru.ruwiki.ru",
+    "dzen.ru"
+   ]
+  },
+  "руна столкновения": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "dragonage.fandom.com",
+    "showgamer.com",
+    "mmorpg-aion2.ru",
+    "shugo.gg",
+    "dbaion2.ru",
+    "metabot.gg",
+    "dragonage.fandom.com",
+    "vkvideo.ru",
+    "aion-2.pro",
+    "dbaion2.ru"
+   ]
+  },
+  "руна шип": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/thurisaz.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "pandorium.app",
+    "runarium.ru",
+    "ru.ruwiki.ru",
+    "xn--80azim.xn--p1acf",
+    "runico.ru",
+    "dzen.ru",
+    "www.astromeridian.ru",
+    "magic-runes.com"
+   ]
+  },
+  "руна футарка": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "ru.wikipedia.org",
+    "ruyan-master.ru",
+    "runico.ru",
+    "tr-page.yandex.ru",
+    "magia.fandom.com",
+    "ru.ruwiki.ru",
+    "magic-runes.com"
+   ]
+  },
+  "руническая письменность": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "ru.ruwiki.ru",
+    "kartaslov.ru",
+    "habr.com",
+    "nbdrx.ru",
+    "www.primavista.ru",
+    "archaeolog.ru",
+    "np.rhga.ru",
+    "www.garshin.ru"
+   ]
+  },
+  "рунические знаки": {
+   "tag": "home",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "arzamas.academy",
+    "runico.ru",
+    "goroskop-365.ru",
+    "xn--h1ajim.xn--p1ai",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runi-zovsevera.ru",
+    "pandorium.app"
+   ]
+  },
+  "рунические символы": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "xn--h1ajim.xn--p1ai",
+    "arzamas.academy",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runico.ru",
+    "runi-zovsevera.ru",
+    "tr-page.yandex.ru",
+    "goroskop-365.ru",
+    "elarus.ru"
+   ]
+  },
+  "рунический алфавит": {
+   "tag": "home",
+   "source": "base",
+   "position": 17,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "elarus.ru",
+    "ru.ruwiki.ru",
+    "runy.pro",
+    "ru.ruwiki.ru",
+    "drevlit.ru",
+    "78tarot.ru",
+    "www.garshin.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "рунический гороскоп": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "inpot.ru",
+    "chernayamagiya.com",
+    "tragos.ru",
+    "v-kosmose.com",
+    "voronwood.ru",
+    "runacode.ru",
+    "www.litres.ru",
+    "peopletalk.ru",
+    "ridero.ru"
+   ]
+  },
+  "рунический футарк": {
+   "tag": "home",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "pandorium.app",
+    "ru.ruwiki.ru",
+    "ruyan-master.ru",
+    "magia.fandom.com",
+    "tr-page.yandex.ru",
+    "runy.pro",
+    "goroskop-365.ru"
+   ]
+  },
+  "рунный алфавит": {
+   "tag": "home",
+   "source": "base",
+   "position": 17,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "elarus.ru",
+    "arzamas.academy",
+    "ru.ruwiki.ru",
+    "runy.pro",
+    "ru.pinterest.com",
+    "magia.fandom.com",
+    "www.garshin.ru",
+    "elarus.ru"
+   ]
+  },
+  "рунный футарк": {
+   "tag": "home",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "pandorium.app",
+    "ruyan-master.ru",
+    "magia.fandom.com",
+    "ru.ruwiki.ru",
+    "tr-page.yandex.ru",
+    "goroskop-365.ru",
+    "runy.pro"
+   ]
+  },
+  "руны азбука": {
+   "tag": "home",
+   "source": "base",
+   "position": 17,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.wildberries.ru",
+    "ru.wikipedia.org",
+    "djvu.online",
+    "elarus.ru",
+    "ru.ruwiki.ru",
+    "gadalkindom.ru",
+    "ru.ruwiki.ru",
+    "arzamas.academy",
+    "dzen.ru",
+    "books.yandex.ru"
+   ]
+  },
+  "руны алфавит": {
+   "tag": "home",
+   "source": "base",
+   "position": 22,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "ru.pinterest.com",
+    "ru.ruwiki.ru",
+    "arzamas.academy",
+    "ru.ruwiki.ru",
+    "runy.pro",
+    "drevlit.ru",
+    "elarus.ru",
+    "www.garshin.ru"
+   ]
+  },
+  "руны жизни": {
+   "tag": "home",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "xn--h1ajim.xn--p1ai",
+    "elarus.ru",
+    "horo.mail.ru",
+    "magia.fandom.com",
+    "santera.ru",
+    "elarus.ru",
+    "elarus.ru",
+    "runico.ru",
+    "lenta.ru"
+   ]
+  },
+  "руны играть": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "yandex.ru",
+    "yandex.ru",
+    "www.min2win.ru",
+    "allwebgames.com",
+    "yandex.ru",
+    "yandex.ru",
+    "yandex.ru",
+    "www.min2win.ru",
+    "www.marabond.ru",
+    "igroutka.ru"
+   ]
+  },
+  "руны история": {
+   "tag": "home",
+   "source": "base",
+   "position": 63,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "arzamas.academy",
+    "ru.wikipedia.org",
+    "xn--h1ajim.xn--p1ai",
+    "alexandrafilinn.com",
+    "rodnoverie.org",
+    "nasledie.digital",
+    "dzen.ru",
+    "dzen.ru",
+    "www.karvin.ru",
+    "kartaslov.ru"
+   ]
+  },
+  "руны викингов": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "www.giftman.ru",
+    "voronwood.ru",
+    "tr-page.yandex.ru",
+    "goroskop-365.ru",
+    "www.ozon.ru",
+    "market.yandex.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "arzamas.academy"
+   ]
+  },
+  "руны картинки": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.freepik.com",
+    "ru.freepik.com",
+    "www.istockphoto.com",
+    "ru.pinterest.com",
+    "ru.dreamstime.com",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "www.shutterstock.com",
+    "www.shutterstock.com",
+    "ru.wikipedia.org"
+   ]
+  },
+  "руны книга": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.wildberries.ru",
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "www.ozon.ru",
+    "www.ozon.ru",
+    "www.ozon.ru",
+    "www.ozon.ru",
+    "www.ozon.ru"
+   ]
+  },
+  "руны названия": {
+   "tag": "home",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "goroskop-365.ru",
+    "santera.ru",
+    "pandorium.app",
+    "velantra.ru",
+    "magic-runes.com",
+    "ru.ruwiki.ru",
+    "runico.ru",
+    "elarus.ru",
+    "dzen.ru"
+   ]
+  },
+  "руны сайт": {
+   "tag": "home",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "astrology-online.ru",
+    "www.predskazanie.ru",
+    "goroskop365.ru",
+    "runy.pro",
+    "runolad.ru",
+    "goroskop365.ru",
+    "www.astrocentr.ru",
+    "runico.ru",
+    "xn--80azim.xn--p1acf",
+    "tragos.ru"
+   ]
+  },
+  "руны объединение": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "yandex.ru",
+    "allwebgames.com",
+    "igroutka.ru",
+    "yandex.ru",
+    "chernayamagiya.com",
+    "yandex.by",
+    "yandex.kz",
+    "apkpure.net",
+    "yandex.kz",
+    "yandex.uz"
+   ]
+  },
+  "руны природы": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "vk.ru",
+    "tr-page.yandex.ru",
+    "runavitalis.ru",
+    "runico.ru",
+    "www.istockphoto.com",
+    "kartaslov.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "300.ya.ru",
+    "pandorium.app"
+   ]
+  },
+  "руны скачать": {
+   "tag": "home",
+   "source": "base",
+   "position": 41,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.freepik.com",
+    "ru.dreamstime.com",
+    "www.magnific.com",
+    "www.shutterstock.com",
+    "ru.freepik.com",
+    "www.rustore.ru",
+    "ru.freepik.com",
+    "klex.ru",
+    "avidreaders.ru",
+    "www.rustore.ru"
+   ]
+  },
+  "руны описание": {
+   "tag": "home",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "goroskop-365.ru",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "pandorium.app",
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "astrohelper.ru"
+   ]
+  },
+  "руны символы": {
+   "tag": "home",
+   "source": "base",
+   "position": 16,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "symbl.cc",
+    "arzamas.academy",
+    "emojidb.org",
+    "xn--h1ajim.xn--p1ai",
+    "ru.wikipedia.org",
+    "xn--80aejvmu5h.xn--80aswg",
+    "eivko.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "руны славян": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "slavyanskieoberegi.ru",
+    "ru.wikipedia.org",
+    "happywitch.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "traditio.wiki",
+    "www.predskazanie.ru",
+    "www.ozon.ru",
+    "rutube.ru",
+    "dzen.ru"
+   ]
+  },
+  "руны онлайн": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "goroskopes.narod.ru",
+    "astralika.com",
+    "goroskop365.ru",
+    "magya-online.ru",
+    "horo.mail.ru",
+    "tragos.ru",
+    "www.astrocentr.ru",
+    "gadanie.online",
+    "celticforest.ru"
+   ]
+  },
+  "руны словарь": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "azorinal.ru",
+    "velantra.ru",
+    "santera.ru",
+    "meanings.ru",
+    "www.astrocentr.ru",
+    "runico.ru",
+    "goroskop-365.ru",
+    "books.yandex.ru",
+    "runico.ru",
+    "meanings.ru"
+   ]
+  },
+  "руны список": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "pandorium.app",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "goroskop-365.ru",
+    "gadalkindom.ru",
+    "velantra.ru",
+    "magic-runes.com",
+    "elarus.ru"
+   ]
+  },
+  "руны это": {
+   "tag": "home",
+   "source": "base",
+   "position": 30,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "elarus.ru",
+    "kartaslov.ru",
+    "runi-zovsevera.ru",
+    "xn--h1ajim.xn--p1ai",
+    "elarus.ru",
+    "foxford.ru",
+    "nasledie.digital",
+    "www.runichub.com"
+   ]
+  },
+  "руны цифры": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "polinasukhova.com",
+    "nacmp.ru",
+    "ru.pinterest.com",
+    "elarus.ru",
+    "occclav.com",
+    "magic-runes.com",
+    "runico.ru",
+    "dzen.ru",
+    "runacode.ru",
+    "tragos.ru"
+   ]
+  },
+  "руны/1 атт": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "runir.ru",
+    "dzen.ru",
+    "www.livelib.ru",
+    "mk999.one",
+    "runico.ru",
+    "www.enmerkar.com",
+    "runoznanie.blogspot.com",
+    "kerebonomata.ru",
+    "elarus.ru",
+    "vk.ru"
+   ]
+  },
+  "руны трактовка": {
+   "tag": "home",
+   "source": "base",
+   "position": 26,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "lenta.ru",
+    "velantra.ru",
+    "www.litres.ru",
+    "www.astrocentr.ru",
+    "www.litres.ru",
+    "astrohelper.ru",
+    "magya-online.ru",
+    "v-kosmose.com"
+   ]
+  },
+  "символика рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.astrocentr.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "www.litres.ru",
+    "www.predskazanie.ru",
+    "www.giftman.ru",
+    "dzen.ru",
+    "ru.ruwiki.ru",
+    "elarus.ru",
+    "www.livemaster.ru"
+   ]
+  },
+  "символы рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "xn--h1ajim.xn--p1ai",
+    "arzamas.academy",
+    "emojidb.org",
+    "tr-page.yandex.ru",
+    "www.shutterstock.com",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.pinterest.com"
+   ]
+  },
+  "скандинавские руны": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "www.giftman.ru",
+    "market.yandex.ru",
+    "ru.wikipedia.org",
+    "happywitch.ru",
+    "happywitch.ru",
+    "dzen.ru",
+    "market.yandex.ru",
+    "www.avito.ru"
+   ]
+  },
+  "словарь рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 13,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "www.astrocentr.ru",
+    "dimagamagic.github.io",
+    "www.predskazanie.ru",
+    "azorinal.ru",
+    "santera.ru",
+    "books.yandex.ru",
+    "goroskop-365.ru",
+    "meanings.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "смысл рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "pandorium.app",
+    "www.predskazanie.ru",
+    "goroskop-365.ru",
+    "magic-runes.com",
+    "elarus.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "runico.ru"
+   ]
+  },
+  "снежинка руны": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "chernayamagiya.com"
+   ]
+  },
+  "старший фуртак": {
+   "tag": "home",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tr-page.yandex.ru",
+    "ruyan-master.ru",
+    "runico.ru",
+    "pandorium.app",
+    "fatebydate.ru",
+    "ru.ruwiki.ru",
+    "tr-page.yandex.ru",
+    "ru.wikipedia.org",
+    "norroen.info",
+    "surmarket.ru"
+   ]
+  },
+  "старшие руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "ruyan-master.ru",
+    "pandorium.app",
+    "goroskop-365.ru",
+    "tr-page.yandex.ru",
+    "blog.beregy.ru",
+    "surmarket.ru",
+    "magic-runes.com",
+    "vk.ru"
+   ]
+  },
+  "список рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "gadalkindom.ru",
+    "runico.ru",
+    "velantra.ru",
+    "goroskop-365.ru",
+    "magic-runes.com",
+    "elarus.ru"
+   ]
+  },
+  "старший футарк": {
+   "tag": "home",
+   "source": "base",
+   "position": 1,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "runico.ru",
+    "tr-page.yandex.ru",
+    "ruyan-master.ru",
+    "velantra.ru",
+    "pandorium.app",
+    "fatebydate.ru",
+    "goroskop-365.ru",
+    "ru.ruwiki.ru",
+    "norroen.info",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "старший футарх": {
+   "tag": "home",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tr-page.yandex.ru",
+    "ruyan-master.ru",
+    "runico.ru",
+    "pandorium.app",
+    "surmarket.ru",
+    "ru.ruwiki.ru",
+    "tr-page.yandex.ru",
+    "norroen.info",
+    "www.ozon.ru",
+    "www.youtube.com"
+   ]
+  },
+  "фуртак рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "ru.ruwiki.ru",
+    "runico.ru",
+    "tr-page.yandex.ru",
+    "pandorium.app",
+    "ruyan-master.ru",
+    "runy.pro",
+    "magia.fandom.com",
+    "www.youtube.com"
+   ]
+  },
+  "футарк рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "pandorium.app",
+    "runico.ru",
+    "goroskop-365.ru",
+    "ruyan-master.ru",
+    "tr-page.yandex.ru",
+    "runy.pro",
+    "runico.ru"
+   ]
+  },
+  "футарк руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "tr-page.yandex.ru",
+    "goroskop-365.ru",
+    "ruyan-master.ru",
+    "magia.fandom.com",
+    "ru.ruwiki.ru",
+    "runy.pro"
+   ]
+  },
+  "футарк это": {
+   "tag": "home",
+   "source": "base",
+   "position": 23,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "kartaslov.ru",
+    "magia.fandom.com",
+    "runarium.ru",
+    "runy.pro",
+    "elarus.ru",
+    "78tarot.ru",
+    "tr-page.yandex.ru",
+    "arzamas.academy"
+   ]
+  },
+  "ругы": {
+   "tag": "home",
+   "source": "base",
+   "position": 21,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "elarus.ru",
+    "ru.ruwiki.ru",
+    "gadalkindom.ru",
+    "astrology-online.ru",
+    "pandorium.app",
+    "www.predskazanie.ru",
+    "www.predskazanie.ru",
+    "chernayamagiya.com"
+   ]
+  },
+  "24 руны футарка": {
+   "tag": "home",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "wayoftherunes.com",
+    "ruyan-master.ru",
+    "runico.ru",
+    "tr-page.yandex.ru",
+    "goroskop-365.ru",
+    "www.runichub.com"
+   ]
+  },
+  "все руны фото": {
+   "tag": "home",
+   "source": "base",
+   "position": 17,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.pinterest.com",
+    "ru.freepik.com",
+    "ru.freepik.com",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "gadalkindom.ru",
+    "ru.pinterest.com",
+    "ru.dreamstime.com",
+    "elarus.ru"
+   ]
+  },
+  "4 руна футарка": {
+   "tag": "home",
+   "source": "base",
+   "position": 17,
+   "url": "https://runico.ru/runes/ansuz.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "magia.fandom.com",
+    "actro.online",
+    "xn--h1ajim.xn--p1ai",
+    "elarus.ru",
+    "vk.ru",
+    "lunaro.ru",
+    "goroskop-365.ru",
+    "meanings.ru",
+    "tarotman.ru"
+   ]
+  },
+  "все руны картинки": {
+   "tag": "home",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "ru.freepik.com",
+    "ru.pinterest.com",
+    "elarus.ru",
+    "ru.pinterest.com",
+    "www.shutterstock.com",
+    "ru.pinterest.com",
+    "tayniymir.com"
+   ]
+  },
+  "руна": {
+   "tag": "home",
+   "source": "base",
+   "position": 16,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.runa.ru",
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "elarus.ru",
+    "runi-zovsevera.ru",
+    "xn--h1ajim.xn--p1ai",
+    "ru.wiktionary.org",
+    "astrology-online.ru",
+    "tkaniruna.ru",
+    "kartaslov.ru"
+   ]
+  },
+  "aenfhr 4 'nn": {
+   "tag": "home",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "tr-page.yandex.ru",
+    "magia.fandom.com",
+    "velantra.ru",
+    "magicclover.ru",
+    "vk.ru",
+    "runy.pro",
+    "goroskop-365.ru",
+    "www.garshin.ru"
+   ]
+  },
+  "игра руны объединение": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "yandex.ru",
+    "allwebgames.com",
+    "igroutka.ru",
+    "play.google.com",
+    "yandex.by",
+    "yandex.kz",
+    "yandex.ru",
+    "freejoy.games",
+    "yandex.ru",
+    "yandex.kz"
+   ]
+  },
+  "ирк рассчитать онлайн": {
+   "tag": "home",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "karianaseid.com",
+    "runacode.sever.land",
+    "irc.runa-odin.com",
+    "runacode.ru",
+    "occclav.com",
+    "runacode.ru",
+    "runacode.ru",
+    "lunum.ru"
+   ]
+  },
+  "как читать руны": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "dzen.ru",
+    "tr-page.yandex.ru",
+    "www.litres.ru",
+    "books.yandex.ru",
+    "books.yandex.ru",
+    "books.yandex.ru",
+    "dzen.ru",
+    "magic-runes.com",
+    "www.litres.ru"
+   ]
+  },
+  "какие бывают руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "arzamas.academy",
+    "elarus.ru",
+    "dzen.ru",
+    "elarus.ru",
+    "santera.ru",
+    "goroskop-365.ru",
+    "kartaslov.ru",
+    "runico.ru"
+   ]
+  },
+  "названия рун скандинавских": {
+   "tag": "home",
+   "source": "base",
+   "position": 17,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "ru.wikipedia.org",
+    "magic-runes.com",
+    "elarus.ru",
+    "tr-page.yandex.ru",
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "veles.bz"
+   ]
+  },
+  "огонь девяти миров": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "vkvideo.ru",
+    "m.vkvideo.ru",
+    "vkvideo.ru",
+    "vkvideo.ru",
+    "my.mail.ru",
+    "m.vk.ru",
+    "m.vk.ru",
+    "ru.wikipedia.org",
+    "vkvideo.ru",
+    "vk.ru"
+   ]
+  },
+  "рунический алфавит футарк": {
+   "tag": "home",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "runy.pro",
+    "dzen.ru",
+    "www.dvipa.ru",
+    "78tarot.ru",
+    "elarus.ru",
+    "velantra.ru",
+    "runico.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "название всех рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "ru.wikipedia.org",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "runico.ru",
+    "magic-runes.com",
+    "gadalkindom.ru",
+    "velantra.ru",
+    "ru.ruwiki.ru",
+    "vesbook.ru"
+   ]
+  },
+  "первый атт футарка": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "dzen.ru",
+    "www.livelib.ru",
+    "mk999.one",
+    "runir.ru",
+    "runico.ru",
+    "rumoon.com",
+    "vk.ru",
+    "vk.ru",
+    "vk.ru",
+    "velantra.ru"
+   ]
+  },
+  "рунические символы славян": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "slavyanskieoberegi.ru",
+    "ru.wikipedia.org",
+    "dzen.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "traditio.wiki",
+    "www.shutterstock.com",
+    "elarus.ru",
+    "ru.freepik.com",
+    "happywitch.ru"
+   ]
+  },
+  "руна старшего футарка": {
+   "tag": "home",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "pandorium.app",
+    "runico.ru",
+    "goroskop-365.ru",
+    "ruyan-master.ru",
+    "tr-page.yandex.ru",
+    "magic-runes.com",
+    "tr-page.yandex.ru",
+    "surmarket.ru",
+    "dzen.ru"
+   ]
+  },
+  "руны 2 атт": {
+   "tag": "home",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "vk.ru",
+    "runico.ru",
+    "www.youtube.com",
+    "vk.ru",
+    "dzen.ru",
+    "magicclover.ru",
+    "vk.ru",
+    "elarus.ru",
+    "kerebonomata.ru",
+    "mybook.ru"
+   ]
+  },
+  "рунический футарк скандинавский": {
+   "tag": "home",
+   "source": "base",
+   "position": 24,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "veles.bz",
+    "www.ozon.ru",
+    "magia.fandom.com",
+    "www.wildberries.ru",
+    "velantra.ru",
+    "ru.wikipedia.org",
+    "goroskop-365.ru",
+    "m.vk.ru",
+    "www.giftman.ru",
+    "www.livemaster.ru"
+   ]
+  },
+  "руны высшего футарка": {
+   "tag": "home",
+   "source": "base",
+   "position": 1,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "runico.ru",
+    "velantra.ru",
+    "tr-page.yandex.ru",
+    "pandorium.app",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "ruyan-master.ru",
+    "www.youtube.com",
+    "magicclover.ru"
+   ]
+  },
+  "руны для начинающих": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "www.wildberries.ru",
+    "www.ozon.ru",
+    "books.yandex.ru",
+    "market.yandex.ru",
+    "dzen.ru",
+    "magic-runes.com",
+    "www.litres.ru",
+    "books.yandex.ru",
+    "books.yandex.ru"
+   ]
+  },
+  "руны и знаки": {
+   "tag": "home",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "arzamas.academy",
+    "xn--h1ajim.xn--p1ai",
+    "goroskop-365.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "santera.ru",
+    "www.predskazanie.ru"
+   ]
+  },
+  "руны и их": {
+   "tag": "home",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "www.predskazanie.ru",
+    "santera.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "arzamas.academy"
+   ]
+  },
+  "руны и символы": {
+   "tag": "home",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "symbl.cc",
+    "arzamas.academy",
+    "xn--h1ajim.xn--p1ai",
+    "ru.wikipedia.org",
+    "emojidb.org",
+    "xn--80aejvmu5h.xn--80aswg",
+    "eivko.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "руны и смыслы": {
+   "tag": "home",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "dzen.ru",
+    "velantra.ru",
+    "goroskop-365.ru",
+    "magic-runes.com",
+    "pandorium.app",
+    "www.predskazanie.ru",
+    "elarus.ru",
+    "runico.ru",
+    "santera.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "руны онлайн бесплатно": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "goroskopes.narod.ru",
+    "astralika.com",
+    "horo.mail.ru",
+    "goroskop365.ru",
+    "magya-online.ru",
+    "www.astrocentr.ru",
+    "gadanie.online",
+    "tragos.ru",
+    "celticforest.ru"
+   ]
+  },
+  "руны на деньги": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "chernayamagiya.com",
+    "chernayamagiya.com",
+    "eiva-info.ru",
+    "chernayamagiya.com",
+    "lisa.ru",
+    "tarotman.ru",
+    "tarotman.ru",
+    "mistymag.ru",
+    "elarus.ru"
+   ]
+  },
+  "руны первого атта": {
+   "tag": "home",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "runir.ru",
+    "dzen.ru",
+    "esoterics.wikireading.ru",
+    "runico.ru",
+    "dzen.ru",
+    "runoznanie.blogspot.com",
+    "mk999.one",
+    "vk.ru",
+    "vk.ru",
+    "kerebonomata.ru"
+   ]
+  },
+  "руны с названиями": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "santera.ru",
+    "goroskop-365.ru",
+    "elarus.ru",
+    "runico.ru",
+    "pandorium.app",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "velantra.ru",
+    "magic-runes.com"
+   ]
+  },
+  "руны по порядку": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "magvedma.ru",
+    "vk.ru",
+    "ru.ruwiki.ru",
+    "runico.ru",
+    "magia.fandom.com",
+    "runy.pro",
+    "gadalkindom.ru",
+    "elarus.ru",
+    "elarus.ru"
+   ]
+  },
+  "руны с описанием": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "magic-runes.com",
+    "gadalkindom.ru",
+    "elarus.ru",
+    "pandorium.app",
+    "runico.ru",
+    "santera.ru",
+    "www.predskazanie.ru",
+    "astrohelper.ru"
+   ]
+  },
+  "руны сколько их": {
+   "tag": "home",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "dzen.ru",
+    "arzamas.academy",
+    "velantra.ru",
+    "runi-zovsevera.ru",
+    "gadalkindom.ru",
+    "runico.ru",
+    "elarus.ru",
+    "pandorium.app"
+   ]
+  },
+  "фото всех рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 14,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "www.shutterstock.com",
+    "ru.wikipedia.org",
+    "dzen.ru",
+    "tayniymir.com",
+    "chernayamagiya.com"
+   ]
+  },
+  "руны старшего футарха": {
+   "tag": "home",
+   "source": "base",
+   "position": 1,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "runico.ru",
+    "velantra.ru",
+    "pandorium.app",
+    "goroskop-365.ru",
+    "tr-page.yandex.ru",
+    "ruyan-master.ru",
+    "fatebydate.ru",
+    "surmarket.ru",
+    "dzen.ru",
+    "www.ozon.ru"
+   ]
+  },
+  "совместимость по рунам": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "astralika.com",
+    "kamenrun.ru",
+    "elarus.ru",
+    "tragos.ru",
+    "www.astromeridian.ru",
+    "okkult.in",
+    "symbolos.ru",
+    "inpot.ru",
+    "inpot.ru",
+    "zodicod.ru"
+   ]
+  },
+  "руны старшего футарка": {
+   "tag": "home",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "pandorium.app",
+    "ruyan-master.ru",
+    "goroskop-365.ru",
+    "tr-page.yandex.ru",
+    "wayoftherunes.com",
+    "tr-page.yandex.ru",
+    "magic-runes.com",
+    "dzen.ru"
+   ]
+  },
+  "старший футарк руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "ruyan-master.ru",
+    "pandorium.app",
+    "goroskop-365.ru",
+    "tr-page.yandex.ru",
+    "surmarket.ru",
+    "magic-runes.com",
+    "runico.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "футарк скандинавских рун": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "magia.fandom.com",
+    "ru.wikipedia.org",
+    "ruyan-master.ru",
+    "ru.ruwiki.ru",
+    "runico.ru",
+    "tr-page.yandex.ru",
+    "elarus.ru",
+    "veles.bz"
+   ]
+  },
+  "что значат руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "magic-runes.com",
+    "runico.ru",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "santera.ru"
+   ]
+  },
+  "что обозначает руна": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "elarus.ru",
+    "magic-runes.com",
+    "pandorium.app",
+    "ru.wikipedia.org",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runico.ru",
+    "www.predskazanie.ru",
+    "santera.ru",
+    "arzamas.academy"
+   ]
+  },
+  "что значит руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "arzamas.academy",
+    "goroskop-365.ru",
+    "xn--h1ajim.xn--p1ai",
+    "pandorium.app",
+    "runico.ru",
+    "magic-runes.com",
+    "runi-zovsevera.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "что обозначают руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "elarus.ru",
+    "pandorium.app",
+    "ru.wikipedia.org",
+    "magic-runes.com",
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "arzamas.academy",
+    "santera.ru",
+    "www.predskazanie.ru"
+   ]
+  },
+  "что означает руна": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "magic-runes.com",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "elarus.ru",
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "www.predskazanie.ru",
+    "arzamas.academy",
+    "santera.ru"
+   ]
+  },
+  "что такое руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 32,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "arzamas.academy",
+    "elarus.ru",
+    "kartaslov.ru",
+    "runi-zovsevera.ru",
+    "ru.ruwiki.ru",
+    "elarus.ru",
+    "foxford.ru",
+    "www.runichub.com",
+    "kartaslov.ru"
+   ]
+  },
+  "что означают руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "elarus.ru",
+    "pandorium.app",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "magic-runes.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "santera.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "все руны с названиями": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "pandorium.app",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "magic-runes.com",
+    "gadalkindom.ru",
+    "velantra.ru",
+    "ru.ruwiki.ru",
+    "elarus.ru"
+   ]
+  },
+  "ᛒᛁᛏ:ᚹᛟᛁᚾᛟᛗ:ᛉᚾᚨᚲᚺᛁᛏ:ᛉᚺᛁᛏ:ᚹᛖᚲᚺᚾᛟ что значит": {
+   "tag": "home",
+   "source": "base",
+   "position": 60,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "valhyr.com",
+    "otvet.mail.ru",
+    "en.wikipedia.org",
+    "arzamas.academy",
+    "valhyr.com",
+    "otvet.mail.ru",
+    "translate.google.hk",
+    "translate.yandex.ru",
+    "www.juperko.com",
+    "www.madeintext.com"
+   ]
+  },
+  "ирк руны онлайн расчет": {
+   "tag": "home",
+   "source": "base",
+   "position": 16,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "runacode.ru",
+    "runacode.sever.land",
+    "karianaseid.com",
+    "occclav.com",
+    "lunum.ru",
+    "irc.runa-odin.com",
+    "runacode-jotunheim.ru",
+    "runacode.ru"
+   ]
+  },
+  "рассчитать ирк у меньшиковой": {
+   "tag": "home",
+   "source": "base",
+   "position": 17,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "runacode.ru",
+    "mk999.one",
+    "mk999.one",
+    "magic-runes.com",
+    "mk999.one",
+    "runacode.sever.land",
+    "mk999.one",
+    "mk999.one",
+    "vk.ru"
+   ]
+  },
+  "руна ромбик с ножками": {
+   "tag": "home",
+   "source": "base",
+   "position": 22,
+   "url": "https://runico.ru/runes/othala.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "pandorium.app",
+    "www.zevira.net",
+    "vedora.ru",
+    "horo.mail.ru",
+    "ru.wikipedia.org",
+    "dzen.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "xn--80azim.xn--p1acf",
+    "dzen.ru",
+    "m.vk.ru"
+   ]
+  },
+  "руна молния что означает": {
+   "tag": "home",
+   "source": "base",
+   "position": 64,
+   "url": "https://runico.ru/runes/sowilo.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mistymag.ru",
+    "goroskop-365.ru",
+    "runavitalis.ru",
+    "elarus.ru",
+    "shambala.mirtesen.ru",
+    "gadalkindom.ru",
+    "xn--80azim.xn--p1acf",
+    "vk.ru",
+    "magia.fandom.com",
+    "dzen.ru"
+   ]
+  },
+  "руна спокойствия и гармонии": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/wunjo.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "magia.fandom.com",
+    "goroskop-365.ru",
+    "xn--h1ajim.xn--p1ai",
+    "runico.ru",
+    "horo.mail.ru",
+    "dzen.ru",
+    "www.livemaster.ru",
+    "meanings.ru",
+    "tarotman.ru"
+   ]
+  },
+  "рунический гороскоп на завтра": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "magya-online.ru",
+    "celticforest.ru",
+    "goroskop365.ru",
+    "v-kosmose.com",
+    "horo.mail.ru",
+    "goroskop365.ru",
+    "inpot.ru",
+    "v-kosmose.com",
+    "inpot.ru",
+    "izhlife.ru"
+   ]
+  },
+  "руны и их названия": {
+   "tag": "home",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "goroskop-365.ru",
+    "santera.ru",
+    "ru.ruwiki.ru",
+    "pandorium.app",
+    "elarus.ru",
+    "velantra.ru",
+    "arzamas.academy",
+    "magic-runes.com",
+    "runico.ru"
+   ]
+  },
+  "руны изображение и название": {
+   "tag": "home",
+   "source": "base",
+   "position": 12,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "ru.ruwiki.ru",
+    "arzamas.academy",
+    "ru.pinterest.com",
+    "tr-page.yandex.ru",
+    "ru.pinterest.com",
+    "gadalkindom.ru",
+    "goroskop-365.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "руны и их описание": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "elarus.ru",
+    "velantra.ru",
+    "www.predskazanie.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "santera.ru",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "руны по дню рождения": {
+   "tag": "home",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "magic-runes.com",
+    "occclav.com",
+    "wayoftherunes.com",
+    "lunum.ru",
+    "magya-online.ru",
+    "mk999.one",
+    "runico.ru",
+    "karianaseid.com",
+    "runacode.sever.land"
+   ]
+  },
+  "руны с названиями таблица": {
+   "tag": "home",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "magvedma.ru",
+    "dzen.ru",
+    "tr-page.yandex.ru",
+    "web.archive.org",
+    "gadalkindom.ru",
+    "magia.fandom.com",
+    "santera.ru",
+    "vved-v-germ-phil.cvsw.ru",
+    "studfile.net",
+    "goroskop-365.ru"
+   ]
+  },
+  "руны список с названиями": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "gadalkindom.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "velantra.ru",
+    "magic-runes.com",
+    "elarus.ru"
+   ]
+  },
+  "руны фото и название": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "arzamas.academy",
+    "ru.ruwiki.ru",
+    "ru.pinterest.com",
+    "runico.ru",
+    "goroskop-365.ru",
+    "gadalkindom.ru",
+    "santera.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "руны фото и описание": {
+   "tag": "home",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "tayniymir.com",
+    "santera.ru",
+    "ru.pinterest.com",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "руны фото с названиями": {
+   "tag": "home",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "arzamas.academy",
+    "runico.ru",
+    "ru.pinterest.com",
+    "gadalkindom.ru",
+    "santera.ru",
+    "tayniymir.com",
+    "ru.pinterest.com",
+    "goroskop-365.ru"
+   ]
+  },
+  "руны ᛖ︍ᛁᛝᛃ как расшифровывается": {
+   "tag": "home",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "mk999.one",
+    "otvet.mail.ru",
+    "vk.ru",
+    "valhyr.com",
+    "arzamas.academy",
+    "goroskop-365.ru",
+    "gadalkindom.ru",
+    "dzen.ru"
+   ]
+  },
+  "скандинавские руны старший футарк": {
+   "tag": "home",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "ruyan-master.ru",
+    "runico.ru",
+    "veles.bz",
+    "magic-runes.com",
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "tr-page.yandex.ru",
+    "pandorium.app"
+   ]
+  },
+  "сколько всего рун скандинавских": {
+   "tag": "home",
+   "source": "base",
+   "position": 16,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "vk.ru",
+    "goroskop-365.ru",
+    "otvet.mail.ru",
+    "voronwood.ru",
+    "dzen.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "arzamas.academy"
+   ]
+  },
+  "сколько рун в футарке": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "ru.ruwiki.ru",
+    "wayoftherunes.com",
+    "runico.ru",
+    "runy.pro",
+    "velantra.ru",
+    "ruyan-master.ru",
+    "dzen.ru",
+    "elarus.ru"
+   ]
+  },
+  "старший футарк что это": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ruyan-master.ru",
+    "ru.ruwiki.ru",
+    "fatebydate.ru",
+    "tr-page.yandex.ru",
+    "velantra.ru",
+    "runico.ru",
+    "www.youtube.com",
+    "surmarket.ru",
+    "magia.fandom.com"
+   ]
+  },
+  "список рун с названиями": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "ru.wikipedia.org",
+    "goroskop-365.ru",
+    "velantra.ru",
+    "gadalkindom.ru",
+    "pandorium.app",
+    "runico.ru",
+    "magic-runes.com",
+    "goroskop-365.ru",
+    "ru.ruwiki.ru"
+   ]
+  },
+  "трактовка рун ,юнгианский анализ": {
+   "tag": "home",
+   "source": "base",
+   "position": 1,
+   "url": "https://runico.ru/stati/runy-arkhetipy.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "runico.ru",
+    "proza.ru",
+    "www.b17.ru",
+    "runico.ru",
+    "dzen.ru",
+    "dzen.ru",
+    "celticforest.ru",
+    "velantra.ru",
+    "magya-online.ru",
+    "tarotman.ru"
+   ]
+  },
+  "старший футарк 24 руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "ruyan-master.ru",
+    "runico.ru",
+    "goroskop-365.ru",
+    "magvedma.ru",
+    "tr-page.yandex.ru",
+    "dzen.ru"
+   ]
+  },
+  "что означает каждая руна": {
+   "tag": "home",
+   "source": "base",
+   "position": 21,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "gadalkindom.ru",
+    "lenta.ru",
+    "www.litres.ru",
+    "www.predskazanie.ru",
+    "www.litres.ru",
+    "dzen.ru",
+    "tr-page.yandex.ru",
+    "santera.ru",
+    "ru.wikipedia.org",
+    "www.livemaster.ru"
+   ]
+  },
+  "что означает эта руна": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "magic-runes.com",
+    "pandorium.app",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "runico.ru",
+    "astrohelper.ru",
+    "www.predskazanie.ru",
+    "elarus.ru"
+   ]
+  },
+  "ᛊ︍ᛗ︍ᛖ︍ᚱ︍ᛏ︍᛫ᚾ︍ᛖ︍᛫ᛊ︍ᛏ︍ᚱ︍ᚨ︍ᛊᛃᚾ︍ᚨ︍,᛫ᛉᛃᛁ︍ᚹ︍ᚢ︌ᛊᛃᛖ︍ᛗ︍ᚢ︌᛫ᚾ︍ᚨ︍᛫ᚷ︍ᚱ︍ᚨ︍ᚾ︍ᛁ︍ перевод на русский": {
+   "tag": "home",
+   "source": "base",
+   "position": 46,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "translate.google.hk",
+    "translate.yandex.ru",
+    "otvet.mail.ru",
+    "valhyr.com",
+    "www.translate.ru",
+    "www.translate.ru",
+    "arzamas.academy",
+    "eivko.ru",
+    "valhyr.com",
+    "omniglot.com"
+   ]
+  },
+  "njord / njörðr — «сильный": {
+   "tag": "home",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/pantheon/njord.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tr-page.yandex.ru",
+    "runico.ru",
+    "tr-page.yandex.ru",
+    "forum.magiclife.su",
+    "thetroth.org",
+    "silvermaproject.ru",
+    "ru-sled.ru",
+    "magia.mk999.one",
+    "runarium.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "pyfxtybt rf;ljq heys cnfhituj aenfhrf": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "ruyan-master.ru",
+    "runico.ru",
+    "magic-runes.com",
+    "tr-page.yandex.ru",
+    "dzen.ru",
+    "tr-page.yandex.ru",
+    "surmarket.ru"
+   ]
+  },
+  "руны для начинающих урок 3": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "thewikihow.com",
+    "www.youtube.com",
+    "vkvideo.ru",
+    "gadalka.uz",
+    "vkvideo.ru",
+    "www.youtube.com",
+    "thewikihow.com",
+    "thewikihow.com",
+    "yandex.ru",
+    "www.youtube.com"
+   ]
+  },
+  "название рун и их изображение": {
+   "tag": "home",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "ru.ruwiki.ru",
+    "arzamas.academy",
+    "gadalkindom.ru",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "tr-page.yandex.ru",
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "руны и что они означают": {
+   "tag": "home",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "elarus.ru",
+    "pandorium.app",
+    "runico.ru",
+    "magic-runes.com",
+    "ru.wikipedia.org",
+    "xn--80aejvmu5h.xn--80aswg",
+    "santera.ru",
+    "runico.ru"
+   ]
+  },
+  "руны для начинающих урок 5": {
+   "tag": "home",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "yandex.ru",
+    "rutube.ru",
+    "www.youtube.com",
+    "vkvideo.ru",
+    "thewikihow.com",
+    "vkvideo.ru",
+    "www.youtube.com",
+    "www.livemaster.ru",
+    "gradmsk.ru",
+    "www.youtube.com"
+   ]
+  },
+  "руны старший футарк по порядку": {
+   "tag": "home",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tr-page.yandex.ru",
+    "ruyan-master.ru",
+    "runico.ru",
+    "pandorium.app",
+    "tr-page.yandex.ru",
+    "velantra.ru",
+    "magia.fandom.com",
+    "ru.ruwiki.ru",
+    "surmarket.ru",
+    "dzen.ru"
+   ]
+  },
+  "сколько рун в скандинавских рунах": {
+   "tag": "home",
+   "source": "base",
+   "position": 50,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.ruwiki.ru",
+    "arzamas.academy",
+    "dzen.ru",
+    "gadalkindom.ru",
+    "elarus.ru",
+    "voronwood.ru",
+    "velantra.ru",
+    "www.youtube.com",
+    "goroskop-365.ru"
+   ]
+  },
+  "сколько рун в старшем футарке": {
+   "tag": "home",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "pandorium.app",
+    "tr-page.yandex.ru",
+    "ruyan-master.ru",
+    "velantra.ru",
+    "wayoftherunes.com",
+    "magvedma.ru",
+    "norroen.info",
+    "runico.ru",
+    "ru.ruwiki.ru",
+    "blog.replicahouse.ru"
+   ]
+  },
+  "рунный алфавит с переводом на русский": {
+   "tag": "home",
+   "source": "base",
+   "position": 19,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "drevlit.ru",
+    "vesbook.ru",
+    "elarus.ru",
+    "ru.pinterest.com",
+    "ru.wikipedia.org",
+    "gadalkindom.ru",
+    "www.dvipa.ru",
+    "maelinhon.org",
+    "eivko.ru",
+    "arzamas.academy"
+   ]
+  },
+  "руны какие бывают и что означают": {
+   "tag": "home",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "velantra.ru",
+    "magic-runes.com",
+    "runico.ru",
+    "tr-page.yandex.ru",
+    "pandorium.app",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "рунические расклады": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "lenta.ru",
+    "bestproducts.mail.ru",
+    "horo.mail.ru",
+    "horo.mail.ru",
+    "horo.mail.ru",
+    "xn--80azim.xn--p1acf",
+    "horo.mail.ru",
+    "horo.mail.ru",
+    "horoscopes.rambler.ru",
+    "www.kp.ru"
+   ]
+  },
+  "бросить руны онлайн": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/gadanie.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "runico.ru",
+    "tragos.ru",
+    "magya-online.ru",
+    "magya-online.ru",
+    "gadanie.online",
+    "astralika.com",
+    "goroskopes.narod.ru",
+    "gadanie.center",
+    "www.astrocentr.ru"
+   ]
+  },
+  "‎ᛣ ᛋᛚᚨᚹᚨ:ᚱᛟᛞᚢ⚡︎⚡︎  ᛉ ‎что обозначают такие руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 25,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "arzamas.academy",
+    "ru.wikipedia.org",
+    "valhyr.com",
+    "runi-zovsevera.ru",
+    "velantra.ru",
+    "vk.ru",
+    "otvet.mail.ru",
+    "ru.ruwiki.ru",
+    "elarus.ru",
+    "magvedma.ru"
+   ]
+  },
+  "руна дня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "gadanie.online",
+    "goroskop365.ru",
+    "goroskop-365.ru",
+    "astrohelper.ru",
+    "mindeep.ru",
+    "magya-online.ru",
+    "gadalkindom.ru",
+    "vk.ru",
+    "www.astromeridian.ru"
+   ]
+  },
+  "вуньо руна дня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "vk.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "vk.ru",
+    "vk.ru",
+    "horo.mail.ru",
+    "pikabu.ru",
+    "magicclover.ru",
+    "dzen.ru",
+    "goroskop365.ru",
+    "elarus.ru"
+   ]
+  },
+  "гадание на рунах": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "gadanie.online",
+    "goroskop365.ru",
+    "horo.mail.ru",
+    "www.astromeridian.ru",
+    "tragos.ru",
+    "magya-online.ru",
+    "astrohelper.ru",
+    "gadalkindom.ru",
+    "goroskop365.ru"
+   ]
+  },
+  "иса руна дня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "vk.ru",
+    "goroskop365.ru",
+    "elarus.ru",
+    "vk.ru",
+    "dzen.ru",
+    "pandorium.app",
+    "lunaro.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "tarotman.ru",
+    "magicclover.ru"
+   ]
+  },
+  "кеназ руна дня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "vk.ru",
+    "tarotman.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "elarus.ru",
+    "dzen.ru",
+    "goroskop365.ru",
+    "goroskop-365.ru",
+    "vk.ru",
+    "vk.ru",
+    "vk.ru"
+   ]
+  },
+  "расклад на рунах": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "horo.mail.ru",
+    "www.predskazanie.ru",
+    "magya-online.ru",
+    "celticforest.ru",
+    "bestproducts.mail.ru",
+    "v-kosmose.com",
+    "horo.mail.ru",
+    "horo.mail.ru",
+    "gadanie.online",
+    "horo.mail.ru"
+   ]
+  },
+  "руна дня архангел": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "magya-online.ru",
+    "www.predskazanie.ru",
+    "goroskop365.ru",
+    "goroskop365.ru",
+    "www.astrocentr.ru",
+    "tragos.ru",
+    "tragos.ru",
+    "gadanie.online",
+    "goroskop365.ru",
+    "www.predskazanie.ru"
+   ]
+  },
+  "руна дня онлайн": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "gadanie.online",
+    "goroskop365.ru",
+    "tragos.ru",
+    "magya-online.ru",
+    "celticforest.ru",
+    "gadanie.online",
+    "www.astromeridian.ru",
+    "vse-talismany.ru",
+    "celticforest.ru",
+    "astroonlain.ru"
+   ]
+  },
+  "все скандинавские руны": {
+   "tag": "home",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "www.predskazanie.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "ru.ruwiki.ru",
+    "www.ozon.ru",
+    "books.yandex.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "руна дня хагалаз": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "xn--80aejvmu5h.xn--80aswg",
+    "vk.ru",
+    "tarotman.ru",
+    "elarus.ru",
+    "lunaro.ru",
+    "goroskop365.ru",
+    "pandorium.app",
+    "magicclover.ru",
+    "dzen.ru",
+    "chernayamagiya.com"
+   ]
+  },
+  "руна дня гебо": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop365.ru",
+    "tarotman.ru",
+    "elarus.ru",
+    "vk.ru",
+    "dzen.ru",
+    "magicclover.ru",
+    "vk.ru",
+    "dzen.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "horo.mail.ru"
+   ]
+  },
+  "случайная руна онлайн": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "gadalkindom.ru",
+    "78tarot.ru",
+    "tragos.ru",
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "goroskop365.ru",
+    "magya-online.ru",
+    "gadanie.online",
+    "magya-online.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "эваз руна дня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "xn--80aejvmu5h.xn--80aswg",
+    "elarus.ru",
+    "goroskop365.ru",
+    "tarotman.ru",
+    "lunaro.ru",
+    "pandorium.app",
+    "vk.ru",
+    "goroskop365.ru",
+    "magicclover.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "эйваз руна дня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "xn--80aejvmu5h.xn--80aswg",
+    "vk.ru",
+    "tarotman.ru",
+    "lunaro.ru",
+    "goroskop365.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "vk.ru",
+    "vk.ru",
+    "chernayamagiya.com"
+   ]
+  },
+  "турисаз руна дня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "goroskop365.ru",
+    "tarotman.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "elarus.ru",
+    "lunaro.ru",
+    "vk.ru",
+    "tragos.ru",
+    "gadalkindom.ru",
+    "magya-online.ru"
+   ]
+  },
+  "гадание на рунах архангел": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "www.astrocentr.ru",
+    "www.predskazanie.ru",
+    "www.predskazanie.ru",
+    "www.predskazanie.ru",
+    "www.predskazanie.ru",
+    "dzen.ru",
+    "horo.mail.ru",
+    "www.astrocentr.ru",
+    "horo.mail.ru"
+   ]
+  },
+  "гадание на рунах бесплатно": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "gadanie.online",
+    "www.predskazanie.ru",
+    "horo.mail.ru",
+    "www.astrocentr.ru",
+    "v-kosmose.com",
+    "goroskop365.ru",
+    "celticforest.ru",
+    "tragos.ru",
+    "gadanie.center"
+   ]
+  },
+  "гадание на рунах онлайн": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "gadanie.online",
+    "goroskop365.ru",
+    "horo.mail.ru",
+    "magya-online.ru",
+    "v-kosmose.com",
+    "www.astrocentr.ru",
+    "tragos.ru",
+    "celticforest.ru",
+    "celticforest.ru"
+   ]
+  },
+  "руна дня на завтра": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "celticforest.ru",
+    "magya-online.ru",
+    "goroskop365.ru",
+    "tragos.ru",
+    "v-kosmose.com",
+    "magya-online.ru",
+    "www.astromeridian.ru",
+    "tayniymir.com",
+    "gadanie.online",
+    "gadalkindom.ru"
+   ]
+  },
+  "значение рун при гадании": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": 16,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "celticforest.ru",
+    "gadalkindom.ru",
+    "magya-online.ru",
+    "www.predskazanie.ru",
+    "astrohelper.ru",
+    "chernayamagiya.com",
+    "elarus.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "xn--80azim.xn--p1acf"
+   ]
+  },
+  "руна дня на сегодня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop365.ru",
+    "gadanie.online",
+    "tragos.ru",
+    "www.astromeridian.ru",
+    "magya-online.ru",
+    "v-kosmose.com",
+    "gadalkindom.ru",
+    "astrohelper.ru",
+    "www.astromeridian.ru",
+    "astroonlain.ru"
+   ]
+  },
+  "расклад на рунах онлайн": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "magya-online.ru",
+    "celticforest.ru",
+    "horo.mail.ru",
+    "gadanie.online",
+    "www.astromeridian.ru",
+    "tragos.ru",
+    "v-kosmose.com",
+    "goroskop365.ru",
+    "horo.mail.ru"
+   ]
+  },
+  "руны значение в гадании": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": 16,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "astrohelper.ru",
+    "celticforest.ru",
+    "magya-online.ru",
+    "happywitch.ru",
+    "elarus.ru",
+    "chernayamagiya.com",
+    "pandorium.app",
+    "vk.ru"
+   ]
+  },
+  "значение рун в гадании": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": 14,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "gadalkindom.ru",
+    "magya-online.ru",
+    "celticforest.ru",
+    "www.predskazanie.ru",
+    "astrohelper.ru",
+    "elarus.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "chernayamagiya.com",
+    "xn--80azim.xn--p1acf"
+   ]
+  },
+  "гадание на рунах на будущее": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "v-kosmose.com",
+    "magya-online.ru",
+    "www.predskazanie.ru",
+    "horo.mail.ru",
+    "goroskop365.ru",
+    "celticforest.ru",
+    "gadalkindom.ru",
+    "www.astromeridian.ru",
+    "celticforest.ru",
+    "gadanie.online"
+   ]
+  },
+  "хагалаз руна дня значение": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "vk.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "elarus.ru",
+    "goroskop365.ru",
+    "tarotman.ru",
+    "lunaro.ru",
+    "gadalkindom.ru",
+    "vk.ru",
+    "pandorium.app",
+    "dzen.ru"
+   ]
+  },
+  "гадание на рунах на любовь": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "celticforest.ru",
+    "gadalkindom.ru",
+    "www.astromeridian.ru",
+    "gadanie.online",
+    "magya-online.ru",
+    "v-kosmose.com",
+    "www.astromeridian.ru",
+    "www.predskazanie.ru",
+    "celticforest.ru",
+    "inpot.ru"
+   ]
+  },
+  "гадание на рунах на работу": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "astralika.com",
+    "celticforest.ru",
+    "celticforest.ru",
+    "goroskop365.ru",
+    "magya-online.ru",
+    "gadanie-onlain.ru",
+    "celticforest.ru",
+    "gadanie.online",
+    "www.astromeridian.ru",
+    "gadanieonlain.com"
+   ]
+  },
+  "гадание на рунах на сегодня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "gadanie.online",
+    "goroskop365.ru",
+    "tragos.ru",
+    "www.astromeridian.ru",
+    "astrohelper.ru",
+    "magya-online.ru",
+    "gadalkindom.ru",
+    "celticforest.ru",
+    "v-kosmose.com",
+    "vse-talismany.ru"
+   ]
+  },
+  "гадание на рунах на ситуацию": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "celticforest.ru",
+    "magya-online.ru",
+    "gadanie.online",
+    "www.astromeridian.ru",
+    "www.predskazanie.ru",
+    "magya-online.ru",
+    "celticforest.ru",
+    "astroonlain.ru",
+    "magya-online.ru",
+    "www.astromeridian.ru"
+   ]
+  },
+  "гадание на рунах онлайн бесплатно": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "gadanie.online",
+    "horo.mail.ru",
+    "goroskop365.ru",
+    "www.astrocentr.ru",
+    "magya-online.ru",
+    "v-kosmose.com",
+    "tragos.ru",
+    "celticforest.ru",
+    "horo.mail.ru"
+   ]
+  },
+  "расклад на рунах на отношения": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "astralika.com",
+    "v-kosmose.com",
+    "www.astromeridian.ru",
+    "celticforest.ru",
+    "magya-online.ru",
+    "www.astromeridian.ru",
+    "chernayamagiya.com",
+    "gadalkindom.ru",
+    "gadanie.online",
+    "v-kosmose.com"
+   ]
+  },
+  "гадание на рунах старший футарк": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.astromeridian.ru",
+    "mindeep.ru",
+    "lenta.ru",
+    "www.astromeridian.ru",
+    "www.astromeridian.ru",
+    "v-kosmose.com",
+    "magya-online.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "happywitch.ru"
+   ]
+  },
+  "значение скандинавских рун при гадании": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "celticforest.ru",
+    "gadalkindom.ru",
+    "goroskop-365.ru",
+    "astrohelper.ru",
+    "elarus.ru",
+    "actro.online",
+    "xn--80aejvmu5h.xn--80aswg",
+    "v-kosmose.com",
+    "happywitch.ru"
+   ]
+  },
+  "расклад на рунах онлайн бесплатно": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "horo.mail.ru",
+    "magya-online.ru",
+    "celticforest.ru",
+    "www.astromeridian.ru",
+    "tragos.ru",
+    "gadanie.online",
+    "v-kosmose.com",
+    "horo.mail.ru",
+    "horo.mail.ru"
+   ]
+  },
+  "руна дня дагаз значение совет": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": 85,
+   "url": "https://runico.ru/runes/dagaz.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "runarium.ru",
+    "vk.ru",
+    "vk.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "www.astromeridian.ru",
+    "magicclover.ru",
+    "dzen.ru",
+    "vk.ru",
+    "dzen.ru"
+   ]
+  },
+  "гадание на рунах да или нет": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "magya-online.ru",
+    "goroskop365.ru",
+    "magya.pro",
+    "tragos.ru",
+    "www.predskazanie.ru",
+    "gadanie.online",
+    "gadalkindom.ru",
+    "celticforest.ru",
+    "goroskop365.ru",
+    "v-kosmose.com"
+   ]
+  },
+  "гадание на рунах на ближайшее будущее": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "celticforest.ru",
+    "v-kosmose.com",
+    "www.predskazanie.ru",
+    "celticforest.ru",
+    "goroskop365.ru",
+    "v-kosmose.com",
+    "gadalkindom.ru",
+    "gadanie.online",
+    "horo.mail.ru",
+    "www.astromeridian.ru"
+   ]
+  },
+  "гадание на рунах онлайн бесплатно архангел": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "www.astrocentr.ru",
+    "magya-online.ru",
+    "www.astrocentr.ru",
+    "horo.mail.ru",
+    "www.predskazanie.ru",
+    "magya-online.ru",
+    "goroskop365.ru",
+    "magya-online.ru",
+    "www.predskazanie.ru"
+   ]
+  },
+  "руна дня гадание онлайн на сегодня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "goroskop365.ru",
+    "gadanie.online",
+    "magya-online.ru",
+    "v-kosmose.com",
+    "www.astromeridian.ru",
+    "astrohelper.ru",
+    "celticforest.ru",
+    "goroskop365.ru",
+    "goroskop365.ru"
+   ]
+  },
+  "руна дня на сегодня для меня": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop365.ru",
+    "tragos.ru",
+    "magya-online.ru",
+    "gadanie.online",
+    "www.astromeridian.ru",
+    "v-kosmose.com",
+    "v-kosmose.com",
+    "horo.mail.ru",
+    "gadalkindom.ru",
+    "celticforest.ru"
+   ]
+  },
+  "расклад на рунах на ближайшее будущее": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "celticforest.ru",
+    "v-kosmose.com",
+    "fatarium.ru",
+    "horo.mail.ru",
+    "www.predskazanie.ru",
+    "gadanie.online",
+    "www.astromeridian.ru",
+    "v-kosmose.com",
+    "gadalkindom.ru",
+    "celticforest.ru"
+   ]
+  },
+  "рунокод": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "runacode.ru",
+    "runacode.ru",
+    "occclav.com",
+    "runacode.sever.land",
+    "runacode.ru",
+    "magic-runes.com",
+    "karianaseid.com",
+    "mk999.one",
+    "elarus.ru"
+   ]
+  },
+  "рассчитать рунокод": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 13,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "runacode.ru",
+    "runacode.ru",
+    "karianaseid.com",
+    "runacode.sever.land",
+    "occclav.com",
+    "runacode.ru",
+    "occclav.com",
+    "irc.runa-odin.com"
+   ]
+  },
+  "руны и их значение в гадании": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "magya-online.ru",
+    "astrohelper.ru",
+    "celticforest.ru",
+    "pandorium.app",
+    "elarus.ru",
+    "chernayamagiya.com",
+    "goroskop-365.ru",
+    "runico.ru"
+   ]
+  },
+  "расчет рунокода": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 17,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "runacode.ru",
+    "magic-runes.com",
+    "runacode.ru",
+    "runacode.sever.land",
+    "occclav.com",
+    "runacode.ru",
+    "karianaseid.com",
+    "elarus.ru",
+    "occclav.com"
+   ]
+  },
+  "рунический код": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "elarus.ru",
+    "runacode.ru",
+    "occclav.com",
+    "magic-runes.com",
+    "runacode.ru",
+    "karianaseid.com",
+    "runacode.sever.land",
+    "runacode.ru",
+    "mk999.one"
+   ]
+  },
+  "рунокод онлайн": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 13,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "runacode.ru",
+    "runacode.ru",
+    "magic-runes.com",
+    "runacode.sever.land",
+    "runacode.ru",
+    "occclav.com",
+    "karianaseid.com",
+    "irc.runa-odin.com",
+    "occclav.com"
+   ]
+  },
+  "индивидуальный рунический код": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 18,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "occclav.com",
+    "runacode.ru",
+    "occclav.com",
+    "karianaseid.com",
+    "runacode.sever.land",
+    "runa-odin.org",
+    "runacode.ru",
+    "runacode-jotunheim.ru"
+   ]
+  },
+  "как узнать свою руну": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 27,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "magic-runes.com",
+    "wayoftherunes.com",
+    "magya-online.ru",
+    "lunum.ru",
+    "runacode.ru",
+    "mk999.one",
+    "karianaseid.com",
+    "www.astromeridian.ru",
+    "runacode.ru"
+   ]
+  },
+  "рассчитать рунический код": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "runacode.ru",
+    "karianaseid.com",
+    "runacode.ru",
+    "runacode.sever.land",
+    "occclav.com",
+    "runacode.ru",
+    "elarus.ru",
+    "runacode-jotunheim.ru"
+   ]
+  },
+  "руны по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "mk999.one",
+    "magic-runes.com",
+    "runacode.sever.land",
+    "occclav.com",
+    "karianaseid.com",
+    "magya-online.ru",
+    "runico.ru",
+    "runacode.ru",
+    "voronwood.ru"
+   ]
+  },
+  "руна по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "magic-runes.com",
+    "karianaseid.com",
+    "mk999.one",
+    "runico.ru",
+    "runacode.ru",
+    "magya-online.ru",
+    "voronwood.ru",
+    "runacode.ru",
+    "occclav.com"
+   ]
+  },
+  "рассчитать индивидуальный рунический код": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 16,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "runacode.sever.land",
+    "runacode.ru",
+    "occclav.com",
+    "karianaseid.com",
+    "elarus.ru",
+    "runacode.ru",
+    "occclav.com",
+    "irc.runa-odin.com"
+   ]
+  },
+  "рунический код рассчитать онлайн": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 14,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "runacode.ru",
+    "karianaseid.com",
+    "runacode.ru",
+    "runacode.ru",
+    "runacode.sever.land",
+    "irc.runa-odin.com",
+    "occclav.com",
+    "inpot.ru"
+   ]
+  },
+  "индивидуальный рунический код расчет онлайн": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 12,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "runacode.ru",
+    "karianaseid.com",
+    "runacode.sever.land",
+    "runacode.ru",
+    "occclav.com",
+    "occclav.com",
+    "irc.runa-odin.com",
+    "runacode.ru"
+   ]
+  },
+  "какая руна по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "magic-runes.com",
+    "voronwood.ru",
+    "runico.ru",
+    "magya-online.ru",
+    "mk999.one",
+    "tarotman.ru",
+    "karianaseid.com",
+    "elarus.ru",
+    "peopletalk.ru"
+   ]
+  },
+  "рассчитать индивидуальный рунический код онлайн": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 12,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "runacode.ru",
+    "karianaseid.com",
+    "runacode.sever.land",
+    "runacode.ru",
+    "occclav.com",
+    "irc.runa-odin.com",
+    "occclav.com",
+    "runacode.ru"
+   ]
+  },
+  "руна по дате рождения рассчитать": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "magic-runes.com",
+    "mk999.one",
+    "karianaseid.com",
+    "magya-online.ru",
+    "runacode.ru",
+    "runico.ru",
+    "occclav.com",
+    "runacode.sever.land",
+    "runacode.ru"
+   ]
+  },
+  "рунический гороскоп по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "runacode.ru",
+    "voronwood.ru",
+    "magic-runes.com",
+    "mk999.one",
+    "peopletalk.ru",
+    "runico.ru",
+    "v-kosmose.com",
+    "inpot.ru",
+    "magya-online.ru"
+   ]
+  },
+  "рунический код по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 12,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "magic-runes.com",
+    "mk999.one",
+    "karianaseid.com",
+    "runacode.ru",
+    "runacode.ru",
+    "occclav.com",
+    "runacode.ru",
+    "magya-online.ru",
+    "lunum.ru",
+    "tragos.ru"
+   ]
+  },
+  "руны что означает каждая": {
+   "tag": "home",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "magic-runes.com",
+    "elarus.ru",
+    "pandorium.app",
+    "runico.ru",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "gadalkindom.ru"
+   ]
+  },
+  "руны по дате рождения рассчитать": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "tragos.ru",
+    "karianaseid.com",
+    "magya-online.ru",
+    "runacode.sever.land",
+    "occclav.com",
+    "runico.ru",
+    "runacode.ru",
+    "elarus.ru"
+   ]
+  },
+  "какая руна подходит по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "mk999.one",
+    "magic-runes.com",
+    "voronwood.ru",
+    "mystara.ru",
+    "peopletalk.ru",
+    "runico.ru",
+    "tarotman.ru",
+    "magya-online.ru",
+    "elarus.ru"
+   ]
+  },
+  "скандинавские руны по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "wayoftherunes.com",
+    "magic-runes.com",
+    "peopletalk.ru",
+    "tragos.ru",
+    "mk999.one",
+    "runico.ru",
+    "elarus.ru",
+    "fydao.ru",
+    "mistymag.ru",
+    "karianaseid.com"
+   ]
+  },
+  "какие руны подходят по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "voronwood.ru",
+    "mk999.one",
+    "magic-runes.com",
+    "peopletalk.ru",
+    "mystara.ru",
+    "tarotman.ru",
+    "v-kosmose.com",
+    "runico.ru",
+    "magya-online.ru"
+   ]
+  },
+  "скандинавская руна по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tragos.ru",
+    "peopletalk.ru",
+    "magic-runes.com",
+    "wayoftherunes.com",
+    "mk999.one",
+    "runico.ru",
+    "fydao.ru",
+    "karianaseid.com",
+    "magya-online.ru",
+    "elarus.ru"
+   ]
+  },
+  "руна по дате рождения рассчитать онлайн": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "tragos.ru",
+    "karianaseid.com",
+    "magya-online.ru",
+    "korydor.net",
+    "runacode.ru",
+    "runacode.sever.land",
+    "runico.ru",
+    "lunum.ru"
+   ]
+  },
+  "рунический код рассчитать онлайн с расшифровкой": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "karianaseid.com",
+    "runacode.ru",
+    "occclav.com",
+    "elarus.ru",
+    "runacode.sever.land",
+    "runacode.ru",
+    "runico.ru",
+    "inpot.ru"
+   ]
+  },
+  "рунический код: лагуз, райдо, тейваз, расшифровать": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "chernayamagiya.com",
+    "ankiermo.ru",
+    "elarus.ru",
+    "www.predskazanie.ru",
+    "mk999.one",
+    "elarus.ru",
+    "magia.mk999.one",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runy.pro",
+    "peopletalk.ru"
+   ]
+  },
+  "руны по дате рождения рассчитать онлайн": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "tragos.ru",
+    "magic-runes.com",
+    "magya-online.ru",
+    "runacode.ru",
+    "inpot.ru",
+    "magya-online.ru",
+    "karianaseid.com",
+    "magya-online.ru",
+    "runico.ru"
+   ]
+  },
+  "как узнать свою руну по дате рождения": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "magic-runes.com",
+    "tragos.ru",
+    "mk999.one",
+    "voronwood.ru",
+    "magya-online.ru",
+    "runico.ru",
+    "karianaseid.com",
+    "wayoftherunes.com",
+    "tarotman.ru",
+    "runacode.ru"
+   ]
+  },
+  "значение руг": {
+   "tag": "runes",
+   "source": "base",
+   "position": 12,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "ru.wikipedia.org",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "tr-page.yandex.ru",
+    "www.astrocentr.ru",
+    "magya-online.ru",
+    "arzamas.academy",
+    "elarus.ru",
+    "www.litres.ru"
+   ]
+  },
+  "руны по дате рождения и знаку зодиака": {
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/runicheskiy-kod.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "voronwood.ru",
+    "tragos.ru",
+    "v-kosmose.com",
+    "tarotman.ru",
+    "peopletalk.ru",
+    "elarus.ru",
+    "elarus.ru",
+    "magic-runes.com",
+    "mk999.one",
+    "runacode.ru"
+   ]
+  },
+  "значение рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 14,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "www.predskazanie.ru",
+    "astrohelper.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "elarus.ru",
+    "santera.ru",
+    "pandorium.app"
+   ]
+  },
+  "обозначение рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "www.predskazanie.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "magic-runes.com",
+    "santera.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "расшифровка рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "gadalkindom.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "elarus.ru",
+    "santera.ru",
+    "astrohelper.ru",
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "руны обозначение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "www.predskazanie.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runico.ru"
+   ]
+  },
+  "руны расшифровка": {
+   "tag": "runes",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "velantra.ru",
+    "goroskop-365.ru",
+    "astrohelper.ru",
+    "pandorium.app",
+    "elarus.ru",
+    "runico.ru",
+    "magic-runes.com",
+    "actro.online",
+    "celticforest.ru"
+   ]
+  },
+  "руны толкование": {
+   "tag": "runes",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "meanings.ru",
+    "goroskop-365.ru",
+    "velantra.ru",
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "celticforest.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "pandorium.app",
+    "astrohelper.ru",
+    "runico.ru"
+   ]
+  },
+  "толкование рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "goroskop-365.ru",
+    "magic-runes.com",
+    "www.astrocentr.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "pandorium.app",
+    "dimagamagic.github.io",
+    "santera.ru"
+   ]
+  },
+  "значение всех рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "santera.ru",
+    "velantra.ru",
+    "pandorium.app",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "www.predskazanie.ru",
+    "runico.ru",
+    "elarus.ru",
+    "runico.ru"
+   ]
+  },
+  "значение рунических символов": {
+   "tag": "runes",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "goroskop-365.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "www.predskazanie.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "actro.online"
+   ]
+  },
+  "значение каждой руны": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "runico.ru",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "santera.ru",
+    "elarus.ru",
+    "actro.online",
+    "runico.ru"
+   ]
+  },
+  "значение рун футарка": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "ruyan-master.ru",
+    "runico.ru",
+    "tr-page.yandex.ru",
+    "meanings.ru",
+    "vk.ru"
+   ]
+  },
+  "перевернутые руны значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "78tarot.ru",
+    "velantra.ru",
+    "www.thef.info",
+    "www.litres.ru",
+    "xn--80azim.xn--p1acf",
+    "magistika.com",
+    "dobromagiya.ru",
+    "tarotman.ru",
+    "elarus.ru"
+   ]
+  },
+  "значение скандинавских рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "www.predskazanie.ru",
+    "velantra.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "elarus.ru",
+    "magic-runes.com",
+    "actro.online",
+    "gadalkindom.ru",
+    "celticforest.ru",
+    "astrohelper.ru"
+   ]
+  },
+  "расшифровка рун онлайн": {
+   "tag": "runes",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "mk999.one",
+    "magic-runes.com",
+    "www.predskazanie.ru",
+    "mogura.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "astrohelper.ru",
+    "celticforest.ru",
+    "magya-online.ru",
+    "elarus.ru"
+   ]
+  },
+  "расшифровка рун скандинавских": {
+   "tag": "runes",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "www.predskazanie.ru",
+    "elarus.ru",
+    "magic-runes.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "gadalkindom.ru",
+    "astrohelper.ru",
+    "actro.online",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "расшифровка рунических символов": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "elarus.ru",
+    "www.predskazanie.ru",
+    "santera.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "magic-runes.com",
+    "runico.ru",
+    "actro.online"
+   ]
+  },
+  "руны значение символов": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "elarus.ru",
+    "www.predskazanie.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "gadalkindom.ru",
+    "santera.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "runico.ru"
+   ]
+  },
+  "руны со значением": {
+   "tag": "runes",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "runico.ru",
+    "runico.ru",
+    "pandorium.app",
+    "www.predskazanie.ru",
+    "elarus.ru",
+    "santera.ru"
+   ]
+  },
+  "руны с расшифровкой": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "gadalkindom.ru",
+    "velantra.ru",
+    "goroskop-365.ru",
+    "astrohelper.ru",
+    "santera.ru",
+    "pandorium.app",
+    "elarus.ru",
+    "magic-runes.com",
+    "runico.ru",
+    "runico.ru"
+   ]
+  },
+  "скандинавские руны расшифровка": {
+   "tag": "runes",
+   "source": "base",
+   "position": 17,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "elarus.ru",
+    "www.predskazanie.ru",
+    "magic-runes.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "tr-page.yandex.ru",
+    "gadalkindom.ru",
+    "astrohelper.ru",
+    "actro.online"
+   ]
+  },
+  "руны расшифровка символов": {
+   "tag": "runes",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "elarus.ru",
+    "goroskop-365.ru",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "santera.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "xn--80aejvmu5h.xn--80aswg",
+    "magic-runes.com"
+   ]
+  },
+  "толкование рун скандинавских": {
+   "tag": "runes",
+   "source": "base",
+   "position": 16,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "goroskop-365.ru",
+    "velantra.ru",
+    "elarus.ru",
+    "magic-runes.com",
+    "gadalkindom.ru",
+    "astrohelper.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "celticforest.ru",
+    "actro.online"
+   ]
+  },
+  "руны обозначение символов": {
+   "tag": "runes",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "elarus.ru",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "www.predskazanie.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "pandorium.app",
+    "runico.ru",
+    "gadalkindom.ru",
+    "magic-runes.com"
+   ]
+  },
+  "футарк значение рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "magic-runes.com",
+    "goroskop-365.ru",
+    "runico.ru",
+    "pandorium.app",
+    "tarotcompanion.ru",
+    "tr-page.yandex.ru",
+    "runico.ru",
+    "ruyan-master.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "название и обозначение рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 23,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "goroskop-365.ru",
+    "santera.ru",
+    "www.b17.ru",
+    "xn--h1ajim.xn--p1ai",
+    "www.wikihow.com",
+    "www.litres.ru",
+    "magia.fandom.com"
+   ]
+  },
+  "обозначение рун их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "santera.ru",
+    "elarus.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "magic-runes.com",
+    "pandorium.app",
+    "runico.ru",
+    "gadalkindom.ru",
+    "ru.wikipedia.org"
+   ]
+  },
+  "оуны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 12,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "santera.ru",
+    "ru.wikipedia.org",
+    "xn--80aejvmu5h.xn--80aswg",
+    "goroskop-365.ru",
+    "kartaslov.ru",
+    "tr-page.yandex.ru",
+    "pandorium.app"
+   ]
+  },
+  "руна и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "pandorium.app",
+    "goroskop-365.ru",
+    "elarus.ru",
+    "magic-runes.com",
+    "runico.ru",
+    "santera.ru",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runico.ru"
+   ]
+  },
+  "руны значение и толкование": {
+   "tag": "runes",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "elarus.ru",
+    "pandorium.app",
+    "xn--80aejvmu5h.xn--80aswg",
+    "astrohelper.ru",
+    "actro.online",
+    "magic-runes.com"
+   ]
+  },
+  "руны и значение рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "runico.ru",
+    "magic-runes.com",
+    "elarus.ru",
+    "pandorium.app",
+    "www.predskazanie.ru",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.wikipedia.org",
+    "runico.ru"
+   ]
+  },
+  "руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "www.predskazanie.ru",
+    "santera.ru",
+    "magic-runes.com",
+    "elarus.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "pandorium.app",
+    "gadalkindom.ru"
+   ]
+  },
+  "руны и их обозначения": {
+   "tag": "runes",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "pandorium.app",
+    "elarus.ru",
+    "www.predskazanie.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "magic-runes.com"
+   ]
+  },
+  "руны изображение и значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "ru.pinterest.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "goroskop-365.ru",
+    "runico.ru",
+    "magic-runes.com",
+    "gadalkindom.ru",
+    "tr-page.yandex.ru",
+    "velantra.ru"
+   ]
+  },
+  "руны картинки и значения": {
+   "tag": "runes",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "runico.ru",
+    "pandorium.app",
+    "ru.pinterest.com",
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "ru.pinterest.com",
+    "gadalkindom.ru",
+    "goroskop-365.ru",
+    "runico.ru"
+   ]
+  },
+  "руны названия и значения": {
+   "tag": "runes",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "santera.ru",
+    "magic-runes.com",
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "runico.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "руны описание и значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "elarus.ru",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "runico.ru"
+   ]
+  },
+  "руны рисунок и значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "tr-page.yandex.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "arzamas.academy",
+    "ru.ruwiki.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "старший футарк значение рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "ruyan-master.ru",
+    "magic-runes.com",
+    "runico.ru",
+    "tarotcompanion.ru",
+    "surmarket.ru",
+    "tr-page.yandex.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "24 руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "magic-runes.com",
+    "pandorium.app",
+    "runico.ru",
+    "goroskop-365.ru",
+    "ruyan-master.ru",
+    "tarotcompanion.ru",
+    "wayoftherunes.com",
+    "runico.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "что обозначают руны расшифровка": {
+   "tag": "runes",
+   "source": "base",
+   "position": 12,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "elarus.ru",
+    "magic-runes.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "гадание на рунах на здоровье": {
+   "tag": "gadanie.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "astralika.com",
+    "celticforest.ru",
+    "astralika.com",
+    "magya-online.ru",
+    "fatarium.ru",
+    "www.astromeridian.ru",
+    "gadanie.online",
+    "www.astromeridian.ru",
+    "magya-online.ru",
+    "celticforest.ru"
+   ]
+  },
+  "алфавит рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "tr-page.yandex.ru",
+    "elarus.ru",
+    "santera.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "magia.fandom.com",
+    "www.litres.ru",
+    "vesbook.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "виды рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "santera.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "kartaslov.ru",
+    "runy.pro",
+    "xn--h1ajim.xn--p1ai",
+    "velantra.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runico.ru"
+   ]
+  },
+  "алфавит руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "tr-page.yandex.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "elarus.ru",
+    "santera.ru",
+    "runico.ru",
+    "www.litres.ru",
+    "books.yandex.ru",
+    "magia.fandom.com"
+   ]
+  },
+  "все руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "santera.ru",
+    "runico.ru",
+    "velantra.ru",
+    "magic-runes.com",
+    "gadalkindom.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "elarus.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "древние руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "velantra.ru",
+    "tr-page.yandex.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "goroskop-365.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "vesbook.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "знаки рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "elarus.ru",
+    "runico.ru",
+    "goroskop-365.ru",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "gadalkindom.ru",
+    "magic-runes.com"
+   ]
+  },
+  "знаки руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "elarus.ru",
+    "pandorium.app",
+    "runico.ru",
+    "goroskop-365.ru",
+    "gadalkindom.ru",
+    "santera.ru",
+    "astrohelper.ru",
+    "magic-runes.com",
+    "runico.ru"
+   ]
+  },
+  "значения рун и их толкования": {
+   "tag": "runes",
+   "source": "base",
+   "position": 12,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "astrohelper.ru",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "actro.online",
+    "elarus.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "картинки руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "tr-page.yandex.ru",
+    "gadalkindom.ru",
+    "tayniymir.com",
+    "runico.ru"
+   ]
+  },
+  "названия рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "santera.ru",
+    "velantra.ru",
+    "runico.ru",
+    "magic-runes.com",
+    "elarus.ru",
+    "pandorium.app",
+    "gadalkindom.ru",
+    "ru.wikipedia.org",
+    "www.predskazanie.ru"
+   ]
+  },
+  "изображение рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "ru.pinterest.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runico.ru",
+    "magic-runes.com",
+    "gadalkindom.ru",
+    "goroskop-365.ru",
+    "ru.pinterest.com"
+   ]
+  },
+  "обозначения рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "santera.ru",
+    "magic-runes.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "pandorium.app",
+    "runico.ru",
+    "ru.wikipedia.org"
+   ]
+  },
+  "описание рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "santera.ru",
+    "www.predskazanie.ru",
+    "elarus.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "magic-runes.com",
+    "pandorium.app",
+    "runico.ru",
+    "actro.online"
+   ]
+  },
+  "показать руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "runico.ru",
+    "santera.ru",
+    "magic-runes.com",
+    "pandorium.app",
+    "elarus.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "рисунки рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "runico.ru",
+    "ru.pinterest.com",
+    "elarus.ru",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "gadalkindom.ru",
+    "tr-page.yandex.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "arzamas.academy"
+   ]
+  },
+  "руны ,их обозначения ,их действия": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "pandorium.app",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "safita.pro",
+    "voronwood.ru"
+   ]
+  },
+  "рунические символы и их значения": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "runico.ru",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "magic-runes.com",
+    "pandorium.app",
+    "runy.pro",
+    "gadalkindom.ru"
+   ]
+  },
+  "руны викингов и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 58,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "tr-page.yandex.ru",
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "voronwood.ru",
+    "www.giftman.ru",
+    "www.litres.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "руны значение символов и описание": {
+   "tag": "runes",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "elarus.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "santera.ru",
+    "ru.wikipedia.org",
+    "magic-runes.com",
+    "runico.ru",
+    "gadalkindom.ru",
+    "www.predskazanie.ru"
+   ]
+  },
+  "руны и из х значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "tr-page.yandex.ru",
+    "www.predskazanie.ru",
+    "veles.bz",
+    "runico.ru",
+    "astrohelper.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "руны и их значение скандинавские": {
+   "tag": "runes",
+   "source": "base",
+   "position": 15,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "elarus.ru",
+    "magic-runes.com",
+    "www.predskazanie.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.wikipedia.org",
+    "gadalkindom.ru",
+    "voronwood.ru",
+    "actro.online",
+    "books.yandex.ru"
+   ]
+  },
+  "руны и их значение славянские": {
+   "tag": "runes",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "www.predskazanie.ru",
+    "slavyanskieoberegi.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "veles.bz",
+    "gadalkindom.ru",
+    "www.arcanum.ru",
+    "happywitch.ru",
+    "naturalworld.guru",
+    "ruyan-master.ru"
+   ]
+  },
+  "руны и их значение таблица": {
+   "tag": "runes",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "dzen.ru",
+    "voronwood.ru",
+    "gadalkindom.ru",
+    "studfile.net",
+    "runico.ru",
+    "esoterics.wikireading.ru",
+    "velantra.ru",
+    "astralika.com",
+    "santera.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "руны их значение и толкование": {
+   "tag": "runes",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "www.predskazanie.ru",
+    "astrohelper.ru",
+    "pandorium.app",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "runico.ru",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "руны и их значение фото": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "ru.pinterest.com",
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "gadalkindom.ru",
+    "ru.pinterest.com",
+    "tr-page.yandex.ru",
+    "goroskop-365.ru",
+    "santera.ru"
+   ]
+  },
+  "руны названия и значения таблица": {
+   "tag": "runes",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "magvedma.ru",
+    "gadalkindom.ru",
+    "santera.ru",
+    "goroskop-365.ru",
+    "dzen.ru",
+    "studfile.net",
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "magia.fandom.com",
+    "runico.ru"
+   ]
+  },
+  "руны расшифровка и толкование символов": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "velantra.ru",
+    "goroskop-365.ru",
+    "santera.ru",
+    "gadalkindom.ru",
+    "magic-runes.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "pandorium.app",
+    "runico.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "символы рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "velantra.ru",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "goroskop-365.ru",
+    "gadalkindom.ru",
+    "runico.ru",
+    "magic-runes.com"
+   ]
+  },
+  "руны футарк и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "tr-page.yandex.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "ruyan-master.ru",
+    "magia.fandom.com"
+   ]
+  },
+  "список рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "santera.ru",
+    "velantra.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "gadalkindom.ru",
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "dzen.ru",
+    "runico.ru"
+   ]
+  },
+  "руны футарка и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "pandorium.app",
+    "wayoftherunes.com",
+    "ruyan-master.ru",
+    "vk.ru",
+    "magic-runes.com",
+    "tr-page.yandex.ru",
+    "runico.ru"
+   ]
+  },
+  "фото рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "gadalkindom.ru",
+    "ru.wikipedia.org",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.pinterest.com",
+    "tayniymir.com",
+    "runico.ru",
+    "ru.pinterest.com",
+    "santera.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "таблица рун и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "dzen.ru",
+    "velantra.ru",
+    "gadalkindom.ru",
+    "runico.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "www.astrocentr.ru",
+    "studfile.net",
+    "ru.wikipedia.org"
+   ]
+  },
+  "значение рун скандинавских описание и значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 76,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "elarus.ru",
+    "magic-runes.com",
+    "www.predskazanie.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "gadalkindom.ru",
+    "goroskop-365.ru",
+    "actro.online",
+    "voronwood.ru"
+   ]
+  },
+  "значение рунических символов и их обозначения": {
+   "tag": "runes",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "elarus.ru",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "gadalkindom.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "magic-runes.com",
+    "www.predskazanie.ru",
+    "pandorium.app"
+   ]
+  },
+  "значение скандинавских рун описание и фото": {
+   "tag": "runes",
+   "source": "base",
+   "position": 14,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.wikipedia.org",
+    "velantra.ru",
+    "magic-runes.com",
+    "www.predskazanie.ru",
+    "tr-page.yandex.ru",
+    "safita.pro"
+   ]
+  },
+  "значения рун скандинавских и их толкование": {
+   "tag": "runes",
+   "source": "base",
+   "position": 30,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "gadalkindom.ru",
+    "www.predskazanie.ru",
+    "dzen.ru",
+    "goroskop-365.ru",
+    "www.astrocentr.ru",
+    "lenta.ru",
+    "www.giftman.ru",
+    "www.litres.ru",
+    "v-kosmose.com",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "какие бывают руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "goroskop-365.ru",
+    "kartaslov.ru",
+    "goroskop-365.ru",
+    "velantra.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "magic-runes.com"
+   ]
+  },
+  "какие есть руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "santera.ru",
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "runico.ru",
+    "velantra.ru",
+    "pandorium.app",
+    "xn--80aejvmu5h.xn--80aswg",
+    "magic-runes.com",
+    "ru.ruwiki.ru"
+   ]
+  },
+  "как выглядят руны и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "runico.ru",
+    "arzamas.academy",
+    "ru.pinterest.com",
+    "kartaslov.ru",
+    "tayniymir.com",
+    "goroskop-365.ru",
+    "tr-page.yandex.ru",
+    "xn--80aejvmu5h.xn--80aswg"
+   ]
+  },
+  "описание рун и их значение толкование": {
+   "tag": "runes",
+   "source": "base",
+   "position": 11,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "www.predskazanie.ru",
+    "elarus.ru",
+    "magic-runes.com",
+    "gadalkindom.ru",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "actro.online",
+    "pandorium.app"
+   ]
+  },
+  "рунический алфавит на русском со значением": {
+   "tag": "runes",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.pinterest.com",
+    "vesbook.ru",
+    "elarus.ru",
+    "gadalkindom.ru",
+    "arzamas.academy",
+    "maelinhon.org",
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "www.dvipa.ru",
+    "runico.ru"
+   ]
+  },
+  "руны значение описание и их толкование": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "elarus.ru",
+    "www.predskazanie.ru",
+    "gadalkindom.ru",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "magic-runes.com",
+    "runico.ru",
+    "pandorium.app"
+   ]
+  },
+  "руны и их значения с фото": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "gadalkindom.ru",
+    "elarus.ru",
+    "runico.ru",
+    "ru.pinterest.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "tayniymir.com",
+    "ru.wikipedia.org",
+    "ru.pinterest.com",
+    "santera.ru",
+    "velantra.ru"
+   ]
+  },
+  "руны алфавит и значения на русском": {
+   "tag": "runes",
+   "source": "base",
+   "position": 14,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "vesbook.ru",
+    "ru.wikipedia.org",
+    "elarus.ru",
+    "ru.pinterest.com",
+    "gadalkindom.ru",
+    "santera.ru",
+    "www.litres.ru",
+    "ru.pinterest.com",
+    "arzamas.academy"
+   ]
+  },
+  "руны название и значение всех рун": {
+   "tag": "runes",
+   "source": "base",
+   "position": 7,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "santera.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "ru.ruwiki.ru",
+    "elarus.ru",
+    "runico.ru",
+    "velantra.ru",
+    "magic-runes.com",
+    "vesbook.ru"
+   ]
+  },
+  "руны старшего футарка и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "ruyan-master.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "wayoftherunes.com",
+    "tr-page.yandex.ru",
+    "vk.ru",
+    "tarotcompanion.ru"
+   ]
+  },
+  "руны старшего футарка таблица и значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "magvedma.ru",
+    "tr-page.yandex.ru",
+    "blog.replicahouse.ru",
+    "runico.ru",
+    "velantra.ru",
+    "magia.fandom.com",
+    "wayoftherunes.com",
+    "dzen.ru",
+    "gadalkindom.ru",
+    "goroskop-365.ru"
+   ]
+  },
+  "руны старший футарк и их значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "ruyan-master.ru",
+    "magic-runes.com",
+    "tr-page.yandex.ru",
+    "vk.ru",
+    "surmarket.ru",
+    "tr-page.yandex.ru"
+   ]
+  },
+  "виды рун и их значение все руны": {
+   "tag": "runes",
+   "source": "base",
+   "position": 6,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "goroskop-365.ru",
+    "kartaslov.ru",
+    "runico.ru",
+    "velantra.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "dzen.ru"
+   ]
+  },
+  "что означают руны и их расшифровка": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "elarus.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "santera.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "gadalkindom.ru",
+    "runico.ru",
+    "www.predskazanie.ru"
+   ]
+  },
+  "ругы значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.predskazanie.ru",
+    "goroskop-365.ru",
+    "astrohelper.ru",
+    "runico.ru",
+    "pandorium.app",
+    "elarus.ru",
+    "meanings.ru",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "символы руны знаки и их значения": {
+   "tag": "runes",
+   "source": "base",
+   "position": 3,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "elarus.ru",
+    "runico.ru",
+    "ru.wikipedia.org",
+    "santera.ru",
+    "goroskop-365.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runico.ru",
+    "gadalkindom.ru",
+    "pandorium.app"
+   ]
+  },
+  "знаки руны и их значение фото картинки": {
+   "tag": "runes",
+   "source": "base",
+   "position": 8,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ru.pinterest.com",
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "tr-page.yandex.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "runico.ru",
+    "tayniymir.com",
+    "gadalkindom.ru"
+   ]
+  },
+  "все руны и их значение и применение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "santera.ru",
+    "elarus.ru",
+    "velantra.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "kartaslov.ru",
+    "runico.ru",
+    "ru.wikipedia.org"
+   ]
+  },
+  "руны и их значение фото и описание": {
+   "tag": "runes",
+   "source": "base",
+   "position": 4,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "velantra.ru",
+    "goroskop-365.ru",
+    "runico.ru",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "santera.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "www.predskazanie.ru"
+   ]
+  },
+  "все руны и их названия и значение": {
+   "tag": "runes",
+   "source": "base",
+   "position": 5,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "runico.ru",
+    "elarus.ru",
+    "velantra.ru",
+    "magic-runes.com",
+    "kartaslov.ru",
+    "gadalkindom.ru"
+   ]
+  },
+  "руны и их значения в картинках скандинавские": {
+   "tag": "runes",
+   "source": "base",
+   "position": 10,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "gadalkindom.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.pinterest.com",
+    "tr-page.yandex.ru",
+    "ru.pinterest.com",
+    "goroskop-365.ru",
+    "tayniymir.com",
+    "runico.ru"
+   ]
+  },
+  "скандинавские руны и их значение на русском": {
+   "tag": "runes",
+   "source": "base",
+   "position": 24,
+   "url": "https://runico.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "goroskop-365.ru",
+    "velantra.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "elarus.ru",
+    "www.predskazanie.ru",
+    "magic-runes.com",
+    "ru.wikipedia.org",
+    "books.yandex.ru",
+    "gadalkindom.ru",
+    "actro.online"
+   ]
+  },
+  "футарк руны значение описание и их толкование": {
+   "tag": "runes",
+   "source": "base",
+   "position": 2,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "velantra.ru",
+    "runico.ru",
+    "goroskop-365.ru",
+    "pandorium.app",
+    "magic-runes.com",
+    "ruyan-master.ru",
+    "tr-page.yandex.ru",
+    "gadalkindom.ru",
+    "veles.bz",
+    "magia.fandom.com"
+   ]
+  },
+  "феху": {
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "xn--80aejvmu5h.xn--80aswg",
+    "xn--h1ajim.xn--p1ai",
+    "elarus.ru",
+    "media.stoloto.ru",
+    "pandorium.app",
+    "lunaro.ru",
+    "goroskop-365.ru",
+    "tarotman.ru",
+    "meanings.ru"
+   ]
+  },
+  "руна феху": {
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "lunaro.ru",
+    "goroskop-365.ru",
+    "media.stoloto.ru",
+    "astrohelper.ru",
+    "ru.ruwiki.ru",
+    "pandorium.app",
+    "goroskop365.ru",
+    "tarotman.ru",
+    "elarus.ru"
+   ]
+  },
+  "значение руны феху": {
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "goroskop-365.ru",
+    "ru.wikipedia.org",
+    "lunaro.ru",
+    "pandorium.app",
+    "actro.online",
+    "xn--80aejvmu5h.xn--80aswg",
+    "tarotman.ru",
+    "media.stoloto.ru",
+    "runarium.ru"
+   ]
+  },
+  "руна феху значение": {
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "elarus.ru",
+    "tarotman.ru",
+    "goroskop-365.ru",
+    "lunaro.ru",
+    "media.stoloto.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "meanings.ru",
+    "actro.online"
+   ]
+  },
+  "руна феху перевернутая": {
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "dimagamagic.github.io",
+    "goroskop-365.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "elarus.ru",
+    "tarotman.ru",
+    "horo.mail.ru",
+    "runarium.ru",
+    "lunaro.ru",
+    "media.stoloto.ru",
+    "runoznanie.blogspot.com"
+   ]
+  },
+  "руна феху фото": {
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ru.wikipedia.org",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "ru.pinterest.com",
+    "www.shutterstock.com",
+    "www.shutterstock.com",
+    "ru.pinterest.com",
+    "xn--80aejvmu5h.xn--80aswg",
+    "ru.dreamstime.com",
+    "wiki2.org"
+   ]
+  },
+  "феху как работает": {
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "position": 63,
+   "url": "https://runico.ru/runes/fehu.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "voronwood.ru",
+    "ru.wikipedia.org",
+    "kerebonomata.ru",
+    "lisa.ru",
+    "media.stoloto.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "dzen.ru",
+    "magic-runes.com",
+    "dzen.ru",
+    "www.astromeridian.ru"
+   ]
+  },
+  "феху уруз) турисаз": {
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "position": 1,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "runico.ru",
+    "xn--80aejvmu5h.xn--80aswg",
+    "velantra.ru",
+    "celticforest.ru",
+    "goroskop-365.ru",
+    "elarus.ru",
+    "lenta.ru",
+    "runoznanie.blogspot.com",
+    "prorunes.ru",
+    "78tarot.ru"
+   ]
+  },
+  "руны фото и название и значение всех": {
+   "tag": "runes",
+   "source": "base",
+   "position": 9,
+   "url": "https://runico.ru/runes/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "santera.ru",
+    "elarus.ru",
+    "ru.wikipedia.org",
+    "pandorium.app",
+    "ru.pinterest.com",
+    "goroskop-365.ru",
+    "gadalkindom.ru",
+    "tayniymir.com",
+    "runico.ru",
+    "kartaslov.ru"
+   ]
+  }
+ }
+}
