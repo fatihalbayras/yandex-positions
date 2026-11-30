@@ -7,6 +7,10 @@ on:
   # # 05:50 МСК = 02:50 UTC (async обрабатывается 5+ минут, результаты живут 8-12 ч)
   # - cron: '50 2 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/yandex-positions-runico/collect-trigger.txt'
 
 permissions:
   contents: write
@@ -22,8 +26,8 @@ jobs:
       - name: Collect async position results (parallel)
         if: always()
         env:
-          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY }}
-          YANDEX_FOLDER_ID: b1g4gqlmtd9mncfea3tk
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
+          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
           YP_REGION: '213'
           YP_SITE: 'runico.ru'
         run: python tools/yandex-positions-runico/collect_parallel.py
