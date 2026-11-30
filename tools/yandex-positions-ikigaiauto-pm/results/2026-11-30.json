@@ -1,0 +1,2010 @@
+{
+ "date": "2026-11-30",
+ "region": "50",
+ "site": "ikigaiauto.ru",
+ "total": 0,
+ "done": 0,
+ "pending": [],
+ "positions": {
+  "giulia купить": {
+   "tag": "alfa-romeo",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.ozon.ru",
+    "www.ozon.ru",
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "www.ozon.ru",
+    "market.yandex.ru",
+    "www.avito.ru",
+    "www.lamoda.ru",
+    "underwearmw.com",
+    "underwearmw.com"
+   ]
+  },
+  "a3 аукцион": {
+   "tag": "audi",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "tokidoki.su",
+    "noharaauto.com",
+    "ai-import.ru",
+    "khv.adojapan.ru",
+    "east.moscow",
+    "tonari-japan.ru",
+    "asia-pod-klyuch.ru",
+    "sferacar.ru",
+    "www.drive2.ru"
+   ]
+  },
+  "ауди а4 из японии": {
+   "tag": "audi",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "autosender.ru",
+    "tokai-auto.ru",
+    "sferacar.ru",
+    "auto.drom.ru",
+    "www.avito.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "specavtotradedv.ru",
+    "sferacar.ru"
+   ]
+  },
+  "ауди а4 универсал из японии": {
+   "tag": "audi",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.avito.ru",
+    "autosender.ru",
+    "auto.drom.ru",
+    "tokai-auto.ru",
+    "www.avito.ru",
+    "www.drive2.ru",
+    "auto.drom.ru",
+    "severdv.online",
+    "www.drom.ru"
+   ]
+  },
+  "ауди из японии купить": {
+   "tag": "audi",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "autosender.ru",
+    "tokidoki.su",
+    "sferacar.ru",
+    "www.avito.ru",
+    "tokai-auto.ru",
+    "sferacar.ru",
+    "japantransit.ru",
+    "carwin.ru",
+    "riviera-cars.ru"
+   ]
+  },
+  "ауди с японии": {
+   "tag": "audi",
+   "source": "base",
+   "position": 82,
+   "url": "https://ikigaiauto.ru/auktsiony/audi/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "autosender.ru",
+    "tokidoki.su",
+    "sferacar.ru",
+    "www.avito.ru",
+    "tokai-auto.ru",
+    "www.drom.ru",
+    "riviera-cars.ru",
+    "carwin.ru",
+    "japantransit.ru"
+   ]
+  },
+  "купить ауди из японии": {
+   "tag": "audi",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "autosender.ru",
+    "tokidoki.su",
+    "sferacar.ru",
+    "www.avito.ru",
+    "tokai-auto.ru",
+    "japantransit.ru",
+    "riviera-cars.ru",
+    "carwin.ru",
+    "www.drom.ru"
+   ]
+  },
+  "купить ауди на аукционе": {
+   "tag": "audi",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "autosender.ru",
+    "tokidoki.su",
+    "tokai-auto.ru",
+    "sferacar.ru",
+    "autosender.ru",
+    "sferacar.ru",
+    "carwin.ru",
+    "www.drom.ru",
+    "torgigo.ru",
+    "tokidoki.su"
+   ]
+  },
+  "купить ауди тт": {
+   "tag": "audi",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.avito.ru",
+    "auto.ru",
+    "perm.drom.ru",
+    "auto.drom.ru",
+    "auto.ru",
+    "auto.ru",
+    "auto.ru",
+    "auto.drom.ru",
+    "auto.ru",
+    "auto.ru"
+   ]
+  },
+  "купить ауди япония": {
+   "tag": "audi",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "autosender.ru",
+    "tokidoki.su",
+    "carwin.ru",
+    "www.avito.ru",
+    "sferacar.ru",
+    "riviera-cars.ru",
+    "tokai-auto.ru",
+    "tokidoki.su",
+    "japantransit.ru"
+   ]
+  },
+  "https://ikigaiauto.ru/auktsiony/": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 1,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "ikigaiauto.ru",
+    "ikigaiauto.ru",
+    "ikigaiauto.ru",
+    "ikigaiauto.ru",
+    "ikigaiauto.ru",
+    "ikigaiauto.ru",
+    "ikigaiauto.ru",
+    "cravto.ru",
+    "ikigaiauto.ru",
+    "ikigaiauto.ru"
+   ]
+  },
+  "авто аукционы": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auction-house.ru",
+    "auctionafto.com",
+    "auto.carcade.com",
+    "batareyka25.ru",
+    "carlink.ru",
+    "xn----etbpba5admdlad.xn--p1ai",
+    "sferacar.ru",
+    "www.roseltorg.ru",
+    "jpstar.ru",
+    "auction-house.ru"
+   ]
+  },
+  "авто аукционы в японии с ценами в рублях": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 18,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "jpstar.ru",
+    "tokidoki.su",
+    "autosender.ru",
+    "japantransit.ru",
+    "sferacar.ru",
+    "www.japantrek.ru",
+    "jpauc.ru",
+    "akira-auto.ru",
+    "tokidoki.su",
+    "carwin.ru"
+   ]
+  },
+  "авто в японии купить бу аукцион": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 9,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "jpauc.ru",
+    "carwin.ru",
+    "ikigaiauto.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто в японии купить с аукциона": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "tokidoki.su",
+    "jet-auto.org",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "tokidoki.su",
+    "banzai24.com"
+   ]
+  },
+  "авто из японии аукцион цены на русском": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 18,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "japantransit.ru",
+    "autosender.ru",
+    "www.japantrek.ru",
+    "jptrade.ru",
+    "jpstar.ru",
+    "tokidoki.su",
+    "carwin.ru",
+    "jpauc.ru",
+    "sferacar.ru",
+    "sferacar.ru"
+   ]
+  },
+  "авто из японии аукционы": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "japantransit.ru",
+    "jptrade.ru",
+    "carwin.ru",
+    "batareyka25.ru",
+    "jpstar.ru",
+    "sferacar.ru",
+    "jptrade.ru",
+    "autosender.ru"
+   ]
+  },
+  "авто из японии с аукциона": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "tokidoki.su",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "carwin.ru",
+    "batareyka25.ru",
+    "autosender.ru",
+    "tokidoki.su",
+    "sferacar.ru"
+   ]
+  },
+  "авто из японии с аукциона купить": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 15,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "tokidoki.su",
+    "autosender.ru",
+    "www.japantrek.ru",
+    "japantransit.ru",
+    "tokidoki.su",
+    "jpstar.ru",
+    "sferacar.ru",
+    "carwin.ru",
+    "redpandamotors.ru"
+   ]
+  },
+  "авто из японии с аукциона под заказ": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "redpandamotors.ru",
+    "jptrade.ru",
+    "carwin.ru",
+    "mycarjp.ru",
+    "jpauc.ru",
+    "seina-motors.ru",
+    "carwin.ru",
+    "autosender.ru",
+    "japantransit.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто из японии с аукциона под заказ цены": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "autosender.ru",
+    "jpstar.ru",
+    "batareyka25.ru",
+    "jpauc.ru",
+    "mycarjp.ru",
+    "redpandamotors.ru",
+    "www.japantrek.ru",
+    "akira-auto.ru",
+    "jptrade.ru",
+    "sferacar.ru"
+   ]
+  },
+  "авто из японии с аукциона под заказ цены в 2026": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "japantransit.ru",
+    "autosender.ru",
+    "noharaauto.com",
+    "autosender.ru",
+    "batareyka25.ru",
+    "redpandamotors.ru"
+   ]
+  },
+  "авто под заказ с аукциона": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "redpandamotors.ru",
+    "auto-auc.online",
+    "jpauc.ru",
+    "akira-auto.ru",
+    "seina-motors.ru",
+    "noharaauto.com",
+    "www.japantrek.ru",
+    "mycarjp.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто под заказ с аукциона японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "tokidoki.su",
+    "autosender.ru",
+    "sferacar.ru",
+    "www.japantrek.ru",
+    "mycarjp.ru",
+    "jpauc.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "japantransit.ru"
+   ]
+  },
+  "авто с аукциона": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 27,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auction-house.ru",
+    "auctionafto.com",
+    "jptrade.ru",
+    "tokidoki.su",
+    "batareyka25.ru",
+    "sferacar.ru",
+    "jpstar.ru",
+    "www.japantrek.ru",
+    "seina-motors.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто с аукциона в японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "autosender.ru",
+    "jptrade.ru",
+    "jpstar.ru",
+    "banzai24.com",
+    "jpauc.ru",
+    "sferacar.ru"
+   ]
+  },
+  "авто с аукциона в японии купить": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 36,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "jptrade.ru",
+    "japantransit.ru",
+    "autosender.ru",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "jet-auto.org",
+    "jpauc.ru",
+    "sferacar.ru"
+   ]
+  },
+  "авто с аукциона в японии онлайн": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "sferacar.ru",
+    "jptrade.ru",
+    "batareyka25.ru",
+    "autosender.ru",
+    "jpauc.ru"
+   ]
+  },
+  "авто с аукциона в японии с доставкой": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 100,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "batareyka25.ru",
+    "tokidoki.su",
+    "redpandamotors.ru",
+    "jpstar.ru",
+    "mycarjp.ru",
+    "antaresjp.ru",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "tokito-auto.ru"
+   ]
+  },
+  "авто с аукциона в японии с доставкой в россию цены": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "autosender.ru",
+    "japantransit.ru",
+    "mycarjp.ru",
+    "jpauc.ru",
+    "www.japantrek.ru",
+    "akira-auto.ru",
+    "jptrade.ru",
+    "autosender.ru",
+    "tokidoki.su",
+    "tokidoki.su"
+   ]
+  },
+  "авто с аукциона в японии с доставкой каталог": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "batareyka25.ru",
+    "redpandamotors.ru",
+    "autosender.ru",
+    "japantransit.ru",
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "mycarjp.ru",
+    "tokidoki.su",
+    "sferacar.ru",
+    "jptrade.ru"
+   ]
+  },
+  "авто с аукциона из японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 24,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "tokidoki.su",
+    "carwin.ru",
+    "jptrade.ru",
+    "jpauc.ru",
+    "autosender.ru",
+    "sferacar.ru",
+    "tokito-auto.ru",
+    "seina-motors.ru"
+   ]
+  },
+  "авто с аукциона японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "jptrade.ru",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "batareyka25.ru",
+    "sferacar.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто с аукциона японии под заказ": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "redpandamotors.ru",
+    "batareyka25.ru",
+    "jptrade.ru",
+    "www.japantrek.ru",
+    "sferacar.ru",
+    "sbtjapan.ru",
+    "sferacar.ru",
+    "mycarjp.ru",
+    "jpauc.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто с аукциона японии электричка": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokai-auto.ru",
+    "tokidoki.su",
+    "dzen.ru",
+    "www.avito.ru",
+    "noharaauto.com",
+    "mycarjp.ru",
+    "batareyka25.ru",
+    "autosender.ru",
+    "injapan.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто с аукциона япония": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "jptrade.ru",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "autosender.ru",
+    "jpstar.ru",
+    "sferacar.ru",
+    "jpauc.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто с аукционов": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auction-house.ru",
+    "tokidoki.su",
+    "sferacar.ru",
+    "jptrade.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "sferacar.ru",
+    "xn----etbpba5admdlad.xn--p1ai",
+    "auctionafto.com",
+    "auction-house.ru"
+   ]
+  },
+  "авто с аукционов японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "japantransit.ru",
+    "tokidoki.su",
+    "jptrade.ru",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "autosender.ru",
+    "sferacar.ru",
+    "banzai24.com",
+    "tokidoki.su"
+   ]
+  },
+  "авто с аукционов японии онлайн": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "sferacar.ru",
+    "jptrade.ru",
+    "jpauc.ru",
+    "autosender.ru",
+    "seina-motors.ru"
+   ]
+  },
+  "авто с аукционов японии под заказ посмотреть": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "jpstar.ru",
+    "autosender.ru",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "japantransit.ru",
+    "tokidoki.su",
+    "jpauc.ru",
+    "sferacar.ru",
+    "mycarjp.ru"
+   ]
+  },
+  "авто с доставкой аукциона": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "autoelysium.ru",
+    "jptrade.ru",
+    "redpandamotors.ru",
+    "auto-auc.online",
+    "tokidoki.su",
+    "akira-auto.ru",
+    "antaresjp.ru",
+    "autosender.ru",
+    "xn--80ae0bp.xn--80ajfnem3l.xn--80asehdb",
+    "priority-auto.ru"
+   ]
+  },
+  "авто с японии аукцион": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "japantransit.ru",
+    "tokidoki.su",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "jptrade.ru",
+    "jpstar.ru",
+    "sferacar.ru",
+    "autosender.ru",
+    "batareyka25.ru",
+    "tokai-auto.ru"
+   ]
+  },
+  "авто с японии аукцион с доставкой": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "batareyka25.ru",
+    "redpandamotors.ru",
+    "jptrade.ru",
+    "tokidoki.su",
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "antaresjp.ru",
+    "mycarjp.ru",
+    "carwin.ru"
+   ]
+  },
+  "авто с японии онлайн аукцион": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "carwin.ru",
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "sferacar.ru",
+    "jplife.ru",
+    "batareyka25.ru",
+    "autosender.ru",
+    "jpauc.ru",
+    "jptrade.ru"
+   ]
+  },
+  "авто с японских аукционов": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 20,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "japantransit.ru",
+    "tokidoki.su",
+    "carwin.ru",
+    "autosender.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "banzai24.com",
+    "sferacar.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто япония аукцион на русском цены в рублях каталог": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 11,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "autosender.ru",
+    "japantransit.ru",
+    "batareyka25.ru",
+    "jpstar.ru",
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "sferacar.ru",
+    "sferacar.ru"
+   ]
+  },
+  "автоаукцион японии купить авто": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "japantransit.ru",
+    "batareyka25.ru",
+    "jptrade.ru",
+    "autosender.ru",
+    "sferacar.ru",
+    "jpauc.ru",
+    "jteco.ru"
+   ]
+  },
+  "автоаукцион японии на русском в рублях": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "jpstar.ru",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "batareyka25.ru",
+    "japantransit.ru",
+    "sferacar.ru",
+    "sferacar.ru",
+    "seina-motors.ru"
+   ]
+  },
+  "автоаукционы": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auction-house.ru",
+    "carlink.ru",
+    "tokidoki.su",
+    "auto.carcade.com",
+    "carwin.ru",
+    "jpstar.ru",
+    "sferacar.ru",
+    "auto-auc.online",
+    "auction.freshauto.ru",
+    "batareyka25.ru"
+   ]
+  },
+  "автоаукционы в японии с ценами": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 21,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "japantransit.ru",
+    "tokidoki.su",
+    "jpstar.ru",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "jet-auto.org",
+    "autosender.ru",
+    "sferacar.ru",
+    "jpauc.ru",
+    "jptrade.ru"
+   ]
+  },
+  "автоаукционы в японии с ценами на русском": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 12,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "autosender.ru",
+    "jplife.ru",
+    "jpauc.ru",
+    "sferacar.ru",
+    "japanexpert.ru"
+   ]
+  },
+  "автоаукционы в японии с ценами на русском языке": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 16,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "carwin.ru",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "jpauc.ru",
+    "tokito-auto.ru",
+    "autosender.ru",
+    "sferacar.ru",
+    "estransit.ru"
+   ]
+  },
+  "автоаукционы японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 11,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "carwin.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "tokidoki.su",
+    "japantransit.ru",
+    "sferacar.ru",
+    "jpauc.ru",
+    "jptrade.ru",
+    "estransit.ru",
+    "tokai-auto.ru"
+   ]
+  },
+  "автоаукционы японии авто купить": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 16,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "carwin.ru",
+    "tokidoki.su",
+    "japantransit.ru",
+    "jptrade.ru",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "jpstar.ru",
+    "autosender.ru",
+    "sferacar.ru",
+    "jpauc.ru"
+   ]
+  },
+  "автоаукционы японии онлайн без регистрации": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 13,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "carwin.ru",
+    "tokidoki.su",
+    "jet-auto.org",
+    "www.japantrek.ru",
+    "noharaauto.com",
+    "jpstar.ru",
+    "sferacar.ru",
+    "jpauc.ru",
+    "japantransit.ru",
+    "jptrade.ru"
+   ]
+  },
+  "автоаукционы японии онлайн без регистрации с ценами": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 9,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.japantrek.ru",
+    "carwin.ru",
+    "jet-auto.org",
+    "tokidoki.su",
+    "jpstar.ru",
+    "sferacar.ru",
+    "noharaauto.com",
+    "jpauc.ru",
+    "ikigaiauto.ru",
+    "autosender.ru"
+   ]
+  },
+  "автоаукционы японии онлайн без регистрации с ценами на русском": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 6,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.japantrek.ru",
+    "tokidoki.su",
+    "carwin.ru",
+    "jpstar.ru",
+    "jpauc.ru",
+    "ikigaiauto.ru",
+    "sferacar.ru",
+    "batareyka25.ru",
+    "autosender.ru",
+    "noharaauto.com"
+   ]
+  },
+  "автоаукционы японии по продаже авто": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 5,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "ikigaiauto.ru",
+    "sferacar.ru",
+    "japantransit.ru",
+    "noharaauto.com",
+    "jptrade.ru",
+    "estransit.ru"
+   ]
+  },
+  "автоаукционы японии с ценами на русском языке": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 9,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "carwin.ru",
+    "japantransit.ru",
+    "jpauc.ru",
+    "sferacar.ru",
+    "autosender.ru",
+    "ikigaiauto.ru",
+    "batareyka25.ru"
+   ]
+  },
+  "автомобили из японии с аукциона": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "jptrade.ru",
+    "japantransit.ru",
+    "autosender.ru",
+    "jpstar.ru",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "tokidoki.su",
+    "vladdiler.ru"
+   ]
+  },
+  "автомобили из японии с аукциона на заказ": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "redpandamotors.ru",
+    "jptrade.ru",
+    "tokidoki.su",
+    "batareyka25.ru",
+    "antaresjp.ru",
+    "japantransit.ru",
+    "tokito-auto.ru",
+    "mycarjp.ru",
+    "sferacar.ru",
+    "jpstar.ru"
+   ]
+  },
+  "автомобили под заказ с аукционов": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "redpandamotors.ru",
+    "jptrade.ru",
+    "auto-auc.online",
+    "japantransit.ru",
+    "noharaauto.com",
+    "seina-motors.ru",
+    "sferacar.ru",
+    "mycarjp.ru",
+    "tokito-auto.ru",
+    "jplife.ru"
+   ]
+  },
+  "автомобили с аукциона": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auction-house.ru",
+    "carlink.ru",
+    "auto.carcade.com",
+    "www.roseltorg.ru",
+    "carlink.ru",
+    "heveya.ru",
+    "auctionafto.com",
+    "www.sberleasing.ru",
+    "total01.ru",
+    "xn----etbpba5admdlad.xn--p1ai"
+   ]
+  },
+  "автомобили с аукциона в японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 27,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.japantrek.ru",
+    "tokidoki.su",
+    "japantransit.ru",
+    "carwin.ru",
+    "jptrade.ru",
+    "autosender.ru",
+    "banzai24.com",
+    "sferacar.ru",
+    "jpauc.ru",
+    "seina-motors.ru"
+   ]
+  },
+  "автомобили с аукциона в японии купить": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 15,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "jptrade.ru",
+    "autosender.ru",
+    "www.japantrek.ru",
+    "japantransit.ru",
+    "jpstar.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "jpauc.ru",
+    "mycarjp.ru"
+   ]
+  },
+  "автомобили с аукционов японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "japantransit.ru",
+    "jpstar.ru",
+    "www.japantrek.ru",
+    "tokidoki.su",
+    "carwin.ru",
+    "batareyka25.ru",
+    "jptrade.ru",
+    "banzai24.com",
+    "sferacar.ru"
+   ]
+  },
+  "автомобили с аукционов японии купить": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 15,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "carwin.ru",
+    "jptrade.ru",
+    "autosender.ru",
+    "jpstar.ru",
+    "jpauc.ru",
+    "www.japantrek.ru",
+    "jteco.ru",
+    "jplife.ru"
+   ]
+  },
+  "автомобили с японии аукцион": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "batareyka25.ru",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "tokidoki.su",
+    "jpstar.ru",
+    "carwin.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "autosender.ru",
+    "banzai24.com"
+   ]
+  },
+  "автомобили с японских аукционов": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 27,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "jptrade.ru",
+    "japantransit.ru",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "jpstar.ru",
+    "jpauc.ru",
+    "banzai24.com",
+    "tokito-auto.ru"
+   ]
+  },
+  "автомобиль из японии аукцион": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "carwin.ru",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "jptrade.ru",
+    "autosender.ru",
+    "batareyka25.ru",
+    "sferacar.ru",
+    "vladdiler.ru"
+   ]
+  },
+  "автомобиль с аукциона японии купить": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "jptrade.ru",
+    "autosender.ru",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "jpauc.ru",
+    "jteco.ru"
+   ]
+  },
+  "авт​омоби‍л‍и с аукц​ионо‍в Японии куп‍ить": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "jptrade.ru",
+    "tokidoki.su",
+    "autosender.ru",
+    "www.japantrek.ru",
+    "japantransit.ru",
+    "jpstar.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "jteco.ru",
+    "akira-auto.ru"
+   ]
+  },
+  "аукцион в японии купить автомобиль": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "japantransit.ru",
+    "carwin.ru",
+    "jptrade.ru",
+    "jpstar.ru",
+    "autosender.ru",
+    "sferacar.ru",
+    "batareyka25.ru",
+    "jpauc.ru"
+   ]
+  },
+  "аукцион в японии купить автомобиль с аукциона в японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "autosender.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "jptrade.ru",
+    "autolife-auction.ru",
+    "banzai24.com"
+   ]
+  },
+  "аукцион купить авто": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 50,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auction-house.ru",
+    "auction-house.ru",
+    "tokidoki.su",
+    "jptrade.ru",
+    "carlink.ru",
+    "www.roseltorg.ru",
+    "autosender.ru",
+    "sferacar.ru",
+    "www.sberleasing.ru",
+    "tokidoki.su"
+   ]
+  },
+  "аукцион купить машину": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auction-house.ru",
+    "tokidoki.su",
+    "auction-house.ru",
+    "tokidoki.su",
+    "www.roseltorg.ru",
+    "xn----etbpba5admdlad.xn--p1ai",
+    "auto.carcade.com",
+    "autosender.ru",
+    "carlink.ru",
+    "sferacar.ru"
+   ]
+  },
+  "аукцион машин дешево": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "akira-auto.ru",
+    "batareyka25.ru",
+    "auction-house.ru",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "tokidoki.su",
+    "tokidoki.su",
+    "sferacar.ru",
+    "auctions.autozakaz.ru",
+    "carwin.ru"
+   ]
+  },
+  "аукцион машин из японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 16,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "carwin.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "jptrade.ru",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "sferacar.ru",
+    "vladdiler.ru",
+    "jptrade.ru"
+   ]
+  },
+  "аукцион машин из японии в россию": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "jptrade.ru",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "autosender.ru",
+    "jptrade.ru",
+    "jpstar.ru",
+    "tokidoki.su"
+   ]
+  },
+  "аукцион машин из японии сайт": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 15,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "japantransit.ru",
+    "autosender.ru",
+    "vladdiler.ru",
+    "sferacar.ru"
+   ]
+  },
+  "аукцион машин на русском япония": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 9,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "sferacar.ru",
+    "jpauc.ru",
+    "jptrade.ru",
+    "ikigaiauto.ru",
+    "autosender.ru"
+   ]
+  },
+  "аукцион машины из японии": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 18,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "japantransit.ru",
+    "autosender.ru",
+    "jptrade.ru",
+    "jpstar.ru",
+    "sferacar.ru",
+    "jptrade.ru",
+    "vladdiler.ru"
+   ]
+  },
+  "аукцион с японии авто": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "autosender.ru",
+    "batareyka25.ru",
+    "jpauc.ru"
+   ]
+  },
+  "аукцион с японии авто на русском": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "japantransit.ru",
+    "autosender.ru",
+    "vladdiler.ru",
+    "sferacar.ru"
+   ]
+  },
+  "аукцион японии купить": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 14,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "carwin.ru",
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "jet-auto.org",
+    "jpauc.ru",
+    "jplife.ru"
+   ]
+  },
+  "аукцион японии купить авто": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "jptrade.ru",
+    "carwin.ru",
+    "jet-auto.org",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "japantransit.ru",
+    "jpstar.ru",
+    "sferacar.ru",
+    "sferacar.ru"
+   ]
+  },
+  "аукцион японии купить авто онлайн": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 12,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "autosender.ru",
+    "japantransit.ru",
+    "jpauc.ru",
+    "tokai-auto.ru",
+    "jptrade.ru"
+   ]
+  },
+  "аукцион японии по продаже авто с пробегом из японии на русском языке купить машину": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 7,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "autosender.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "carwin.ru",
+    "ikigaiauto.ru",
+    "injapan.ru",
+    "jptrade.ru",
+    "jpauc.ru"
+   ]
+  },
+  "аукцион японии по продаже авто с пробегом на русском языке": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 13,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.japantrek.ru",
+    "tokidoki.su",
+    "jpstar.ru",
+    "carwin.ru",
+    "autosender.ru",
+    "japantransit.ru",
+    "sferacar.ru",
+    "sferacar.ru",
+    "injapan.ru",
+    "jptrade.ru"
+   ]
+  },
+  "аукцион японии по продаже авто с пробегом по номеру лота": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "jpauc.ru",
+    "aleado.ru",
+    "tokidoki.su",
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "noharaauto.com",
+    "batareyka25.ru",
+    "jpstar.ru",
+    "tokidoki.su",
+    "carwin.ru"
+   ]
+  },
+  "аукцион японии по продаже автомобилей": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 16,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "sferacar.ru",
+    "estransit.ru",
+    "batareyka25.ru",
+    "youmeco.ru",
+    "noharaauto.com"
+   ]
+  },
+  "аукцион японии сегодня": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "batareyka25.ru",
+    "www.japantrek.ru",
+    "noharaauto.com",
+    "estransit.ru",
+    "tokai-auto.ru",
+    "autolife-auction.ru",
+    "jpstar.ru",
+    "tokidoki.su",
+    "jptrade.ru",
+    "sferacar.ru"
+   ]
+  },
+  "аукцион японии смотреть": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 14,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.japantrek.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "jet-auto.org",
+    "tokidoki.su",
+    "sferacar.ru",
+    "japantransit.ru",
+    "noharaauto.com",
+    "jpauc.ru",
+    "tokai-auto.ru"
+   ]
+  },
+  "аукцион японии смотреть авто": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.japantrek.ru",
+    "tokidoki.su",
+    "carwin.ru",
+    "jet-auto.org",
+    "japantransit.ru",
+    "jpstar.ru",
+    "jpauc.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "batareyka25.ru"
+   ]
+  },
+  "аукцион япония": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "jptrade.ru",
+    "tokidoki.su",
+    "carwin.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "japantransit.ru",
+    "tokai-auto.ru",
+    "seina-motors.ru"
+   ]
+  },
+  "аукцион япония авто": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "japantransit.ru",
+    "carwin.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "batareyka25.ru",
+    "youmeco.ru",
+    "autosender.ru"
+   ]
+  },
+  "аукцион япония авто каталог": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 9,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "japantransit.ru",
+    "tokidoki.su",
+    "sferacar.ru",
+    "carwin.ru",
+    "autosender.ru",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "sferacar.ru",
+    "ikigaiauto.ru",
+    "jpauc.ru"
+   ]
+  },
+  "аукцион япония авто на русском": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "jet-auto.org",
+    "carwin.ru",
+    "jpstar.ru",
+    "jptrade.ru",
+    "japantransit.ru",
+    "sferacar.ru",
+    "youmeco.ru",
+    "jplife.ru"
+   ]
+  },
+  "аукцион япония авто на русском цены": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 12,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "japantransit.ru",
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "jpstar.ru",
+    "autosender.ru",
+    "carwin.ru",
+    "batareyka25.ru",
+    "jpauc.ru",
+    "sferacar.ru",
+    "jptrade.ru"
+   ]
+  },
+  "аукцион япония авто на русском цены в рублях каталог": {
+   "tag": "auktsiony",
+   "source": "base",
+   "position": 13,
+   "url": "https://ikigaiauto.ru/auktsiony/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "autosender.ru",
+    "japantransit.ru",
+    "jpstar.ru",
+    "tokidoki.su",
+    "www.japantrek.ru",
+    "batareyka25.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "sferacar.ru",
+    "sferacar.ru"
+   ]
+  }
+ }
+}
