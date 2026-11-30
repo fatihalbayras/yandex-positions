@@ -1,0 +1,2191 @@
+{
+ "date": "2026-11-30",
+ "region": "213",
+ "operations": [
+  {
+   "keyword": "freyr",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr8s5npmodaqbv0aiei"
+  },
+  {
+   "keyword": "futhark",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprspqsqu807g991q5ml"
+  },
+  {
+   "keyword": "sowilo",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprf8asm727hfbknlb80"
+  },
+  {
+   "keyword": "балдр",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr4fm7qnvugg54tg2t2"
+  },
+  {
+   "keyword": "вотан",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprg8k25spcc78k9q42f"
+  },
+  {
+   "keyword": "ругы",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprhqos28h3q26tcst0p"
+  },
+  {
+   "keyword": "руна",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprlntp3c2096htpng88"
+  },
+  {
+   "keyword": "рунны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr4ubm0f8fpnf9vguc7"
+  },
+  {
+   "keyword": "руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprq4u393cg0mkp6984l"
+  },
+  {
+   "keyword": "рууны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprkm0m52f36ifk9qbvb"
+  },
+  {
+   "keyword": "торм",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprtm62i9ps7m020afs0"
+  },
+  {
+   "keyword": "футарк",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprk67phqivnu6g02c90"
+  },
+  {
+   "keyword": "футарх",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprn3r5kismu8f7htfb2"
+  },
+  {
+   "keyword": "24 руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprsm8281d8nvet8cvuo"
+  },
+  {
+   "keyword": "sowilo руна",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr4h26eqt91rtonu614"
+  },
+  {
+   "keyword": "азбука рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr1dh1hsdjec1921kkk"
+  },
+  {
+   "keyword": "атт тюра",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr3bal5t9kquqbrunn9"
+  },
+  {
+   "keyword": "виса фрейе",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprn3k3r1krc9ks81gb0"
+  },
+  {
+   "keyword": "все руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spreu2vpntm5aem1gar6"
+  },
+  {
+   "keyword": "германские руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr2lt520ieaab88ccmi"
+  },
+  {
+   "keyword": "древние руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprbvtpp36j6q4nbq497"
+  },
+  {
+   "keyword": "древняя руна",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprb4jcnksid7upm85be"
+  },
+  {
+   "keyword": "знаки рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr666jdkghl7kcu91em"
+  },
+  {
+   "keyword": "ирк рассчитать",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprckd54kurfr6saknne"
+  },
+  {
+   "keyword": "ирк расчет",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr49anrqgh5m1uc3gqb"
+  },
+  {
+   "keyword": "младший футарк",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprtni7e9v9hk2q5q2rr"
+  },
+  {
+   "keyword": "название рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr8m7p5kjarfi4h1ie2"
+  },
+  {
+   "keyword": "описание рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr1dfnqatp16hnl19qf"
+  },
+  {
+   "keyword": "подношения фрейе",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprhjkumbq9o6gcbik9d"
+  },
+  {
+   "keyword": "порядок рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr20p1ecfp31f4u55jm"
+  },
+  {
+   "keyword": "послания рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr1pohmbkkcdkp8q8d1"
+  },
+  {
+   "keyword": "про руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprh439kicbkjjud7hev"
+  },
+  {
+   "keyword": "происхождение рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprieilblrqgbh0tpdcn"
+  },
+  {
+   "keyword": "рог хеймдалля",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprhn3ke0ehmci0e01r8"
+  },
+  {
+   "keyword": "руна 11",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprf1f9inci3emp7kqcv"
+  },
+  {
+   "keyword": "руна 24",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr0othuutujqkb0hq61"
+  },
+  {
+   "keyword": "руна ас",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spron7ob1castk5kmhvu"
+  },
+  {
+   "keyword": "руна дар",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprfd37860ter6domcaa"
+  },
+  {
+   "keyword": "руна молния",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprrhn0dugb1o11ldqb3"
+  },
+  {
+   "keyword": "руна мужества",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprsnfj7u68108fod4uk"
+  },
+  {
+   "keyword": "руна природы",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprsj0p3u5vndqo38i43"
+  },
+  {
+   "keyword": "руна радость",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr78is5vdrliuc4uisd"
+  },
+  {
+   "keyword": "руна рождения",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprr0v5hivijqiovil6o"
+  },
+  {
+   "keyword": "руна ромб",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr0jg0hrts3ig9svp37"
+  },
+  {
+   "keyword": "руна снежинка",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprl0uahsf6i1lb47njd"
+  },
+  {
+   "keyword": "руна столкновения",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spriop24m4s57jjj6cht"
+  },
+  {
+   "keyword": "руна футарка",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr01u206ft8ofg5qlk6"
+  },
+  {
+   "keyword": "руна шип",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sproqfe3nhmt6i4jc5q5"
+  },
+  {
+   "keyword": "руническая письменность",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spra0gqs1ipn0k9v4atg"
+  },
+  {
+   "keyword": "рунические знаки",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprihhpvsqjheu42mghk"
+  },
+  {
+   "keyword": "рунические символы",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr101hgnao2b2eh871l"
+  },
+  {
+   "keyword": "рунический алфавит",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprti489suus1ddi571s"
+  },
+  {
+   "keyword": "рунический гороскоп",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprkdbs1lhhubi75tfi9"
+  },
+  {
+   "keyword": "рунический футарк",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr5du6ojhnq6mf6aka6"
+  },
+  {
+   "keyword": "рунный алфавит",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprc2fei99inlb4msdpb"
+  },
+  {
+   "keyword": "рунный футарк",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprbnhang6p223vrc0jl"
+  },
+  {
+   "keyword": "руны азбука",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr1uapibpfavtj4u79s"
+  },
+  {
+   "keyword": "руны алфавит",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spro06t710t11ffsgu56"
+  },
+  {
+   "keyword": "руны викингов",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spra8fmt1gsp13vbg82h"
+  },
+  {
+   "keyword": "руны жизни",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprpic4mico5bgaf4c5m"
+  },
+  {
+   "keyword": "руны играть",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprn80qqefc9p8r1scsm"
+  },
+  {
+   "keyword": "руны история",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprmh90v69dv7ime5ril"
+  },
+  {
+   "keyword": "руны картинки",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr2s5aflq14g0m7a5o4"
+  },
+  {
+   "keyword": "руны книга",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprr8vfeu727lr5lm3cq"
+  },
+  {
+   "keyword": "руны названия",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spredc9cfvbi1snl8nrr"
+  },
+  {
+   "keyword": "руны объединение",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprved96nfgb6cqrqkn1"
+  },
+  {
+   "keyword": "руны онлайн",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spri49037qai5ifr3e46"
+  },
+  {
+   "keyword": "руны описание",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprg3r313p6viv3tqs7u"
+  },
+  {
+   "keyword": "руны природы",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spraorbg9ji9dhib748g"
+  },
+  {
+   "keyword": "руны сайт",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr55gl2sqist9p3i3en"
+  },
+  {
+   "keyword": "руны символы",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr8vgig0vgbhu5a8qnt"
+  },
+  {
+   "keyword": "руны скачать",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprblta8fiac8silgs6k"
+  },
+  {
+   "keyword": "руны славян",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprhp9jthff4rqvhpnm9"
+  },
+  {
+   "keyword": "руны словарь",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprmn2i5miopknibb9fq"
+  },
+  {
+   "keyword": "руны список",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprarohoakinp79b284m"
+  },
+  {
+   "keyword": "руны трактовка",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr1ttnil332bm2a3sln"
+  },
+  {
+   "keyword": "руны цифры",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprmadha6mdnbrqtpcq7"
+  },
+  {
+   "keyword": "руны это",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprn1a2i1s72224piln8"
+  },
+  {
+   "keyword": "руны/1 атт",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr26acteqj7bqapg0nn"
+  },
+  {
+   "keyword": "символика рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr8su82ucm0b113s1kl"
+  },
+  {
+   "keyword": "символы рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprk40psld77u1ht6jh3"
+  },
+  {
+   "keyword": "скандинавские руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprt85pskujidsd1vkas"
+  },
+  {
+   "keyword": "словарь рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprcht3tb1t1r5vq2di2"
+  },
+  {
+   "keyword": "смысл рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr1am5pjeuqjqh9tnqi"
+  },
+  {
+   "keyword": "снежинка руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr2avhd2la4r2vlaose"
+  },
+  {
+   "keyword": "список рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr58mr3m9m632gek4qt"
+  },
+  {
+   "keyword": "старшие руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprevgukbtfe9cp2o057"
+  },
+  {
+   "keyword": "старший фуртак",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr26tkh1afaglothlmh"
+  },
+  {
+   "keyword": "старший футарк",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprr2rtgs7kl84ah928d"
+  },
+  {
+   "keyword": "старший футарх",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprj5osg7gn6ef8dolde"
+  },
+  {
+   "keyword": "фуртак рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr0a8b2mb79cb4rjb92"
+  },
+  {
+   "keyword": "футарк рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr97tgko2j0bl0tj0mo"
+  },
+  {
+   "keyword": "футарк руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprvspmae025ljfc1d69"
+  },
+  {
+   "keyword": "футарк это",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprpl6bvdk6luqccnc2i"
+  },
+  {
+   "keyword": "24 руны футарка",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr06ugqplqc3inf6ida"
+  },
+  {
+   "keyword": "4 руна футарка",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprbcen500vtc73v9v5i"
+  },
+  {
+   "keyword": "aenfhr 4 'nn",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprahv280fgd4ggod98i"
+  },
+  {
+   "keyword": "все руны картинки",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprpub2lh0qi86nu299n"
+  },
+  {
+   "keyword": "все руны фото",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprj4do8rjju218bkfmf"
+  },
+  {
+   "keyword": "все скандинавские руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr4ledso3d1s0fk217t"
+  },
+  {
+   "keyword": "игра руны объединение",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr3gpa4pn52o40jqqbb"
+  },
+  {
+   "keyword": "ирк рассчитать онлайн",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprbkgf2puf5ho56ukaj"
+  },
+  {
+   "keyword": "как читать руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprib4oc0uiokoq48vcs"
+  },
+  {
+   "keyword": "какие бывают руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprna9b77pc72nnu462r"
+  },
+  {
+   "keyword": "название всех рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprir4guvqlml3ikek72"
+  },
+  {
+   "keyword": "названия рун скандинавских",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr5fluochvtqvcb8rv1"
+  },
+  {
+   "keyword": "огонь девяти миров",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprv0gk7fbmn6ct1ecmo"
+  },
+  {
+   "keyword": "первый атт футарка",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprpoept4er67jkqlna7"
+  },
+  {
+   "keyword": "руна старшего футарка",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprmhbnrrha6nndldetq"
+  },
+  {
+   "keyword": "рунические символы славян",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprsnj4053dlvj70ivrn"
+  },
+  {
+   "keyword": "рунический алфавит футарк",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spre43iioeua3jr470qt"
+  },
+  {
+   "keyword": "рунический футарк скандинавский",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr96r8r110h7apsoj7h"
+  },
+  {
+   "keyword": "руны 2 атт",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr39ila96qfs3ugn8ae"
+  },
+  {
+   "keyword": "руны высшего футарка",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr7sdsjv768mbcfmd43"
+  },
+  {
+   "keyword": "руны для начинающих",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr53hqor6rrfhc2dna1"
+  },
+  {
+   "keyword": "руны и знаки",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprjukvjhl46cm71f0j9"
+  },
+  {
+   "keyword": "руны и их",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprs29dd6r5knef5tfk9"
+  },
+  {
+   "keyword": "руны и символы",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr86vbplarraq6vnb6i"
+  },
+  {
+   "keyword": "руны и смыслы",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprckusrcqc4cgkks0ps"
+  },
+  {
+   "keyword": "руны на деньги",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr9j2an6hkbkual48p0"
+  },
+  {
+   "keyword": "руны онлайн бесплатно",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spru73uiihn04sbp4nrs"
+  },
+  {
+   "keyword": "руны первого атта",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprpe6vvrtnhdiffln2u"
+  },
+  {
+   "keyword": "руны по порядку",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr69b4jt5pol53kn3io"
+  },
+  {
+   "keyword": "руны с названиями",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr3629knuf9dars7in8"
+  },
+  {
+   "keyword": "руны с описанием",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spru6geg0qrrrvmtonbq"
+  },
+  {
+   "keyword": "руны сколько их",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr3qfpvvcrapskc94ej"
+  },
+  {
+   "keyword": "руны старшего футарка",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprpjh2sjcf9eokp9e6m"
+  },
+  {
+   "keyword": "руны старшего футарха",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprpo35kfgmvpl0pkkuq"
+  },
+  {
+   "keyword": "совместимость по рунам",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprddqqthkbibbomv6lf"
+  },
+  {
+   "keyword": "старший футарк руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr8266g8r9uri57h2dc"
+  },
+  {
+   "keyword": "фото всех рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprf649trqnhmmgrchcj"
+  },
+  {
+   "keyword": "футарк скандинавских рун",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprjqgesb0lk9lclqvqe"
+  },
+  {
+   "keyword": "что значат руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprt1np38g3qmhncp3ee"
+  },
+  {
+   "keyword": "что значит руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr2vmigmb02td4vrfni"
+  },
+  {
+   "keyword": "что обозначает руна",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr9foqha91qk1di0a2r"
+  },
+  {
+   "keyword": "что обозначают руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprvc6bdonrsrfclta0u"
+  },
+  {
+   "keyword": "что означает руна",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprh5qpj8qj4dlheaudk"
+  },
+  {
+   "keyword": "что означают руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprl0d582imi55hmcn3b"
+  },
+  {
+   "keyword": "что такое руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr2qleuvoh04qgs9v5b"
+  },
+  {
+   "keyword": "ᛒᛁᛏ:ᚹᛟᛁᚾᛟᛗ:ᛉᚾᚨᚲᚺᛁᛏ:ᛉᚺᛁᛏ:ᚹᛖᚲᚺᚾᛟ что значит",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr8q8l4r3rlqnrqtc1u"
+  },
+  {
+   "keyword": "все руны с названиями",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprj06tsf8s89utbjveb"
+  },
+  {
+   "keyword": "ирк руны онлайн расчет",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprsuj5rup9olne0p9p7"
+  },
+  {
+   "keyword": "рассчитать ирк у меньшиковой",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr4q6gepr5c0eacv5a8"
+  },
+  {
+   "keyword": "руна молния что означает",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprs4mrvb1pb1mrclntm"
+  },
+  {
+   "keyword": "руна ромбик с ножками",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr71c8q3d8brdt7i72b"
+  },
+  {
+   "keyword": "руна спокойствия и гармонии",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprnsvm1uhr5uhler3ae"
+  },
+  {
+   "keyword": "рунический гороскоп на завтра",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprrfqhrki86v2ueo259"
+  },
+  {
+   "keyword": "руны и их названия",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr3d8vk2irva09l82bj"
+  },
+  {
+   "keyword": "руны и их описание",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprermogqfgolg0tlmo4"
+  },
+  {
+   "keyword": "руны изображение и название",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprnnnaqjggke5c3sn4h"
+  },
+  {
+   "keyword": "руны по дню рождения",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprmf24uau95cpkva4lp"
+  },
+  {
+   "keyword": "руны с названиями таблица",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr5n0ojajde994pkp6v"
+  },
+  {
+   "keyword": "руны список с названиями",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprjna28tpc0b2dm9pek"
+  },
+  {
+   "keyword": "руны фото и название",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprcmlubhdln29kmeaco"
+  },
+  {
+   "keyword": "руны фото и описание",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spreisjp42f5edso6iq2"
+  },
+  {
+   "keyword": "руны фото с названиями",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr2mkb6lrcpm9r61k3n"
+  },
+  {
+   "keyword": "руны что означает каждая",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprosspj745vnd048kfp"
+  },
+  {
+   "keyword": "руны ᛖ︍ᛁᛝᛃ как расшифровывается",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprv5jqfonf1iff4ovtl"
+  },
+  {
+   "keyword": "скандинавские руны старший футарк",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprqarnb0s77u12ick1m"
+  },
+  {
+   "keyword": "сколько всего рун скандинавских",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprmtsviknrrdnh64suo"
+  },
+  {
+   "keyword": "сколько рун в футарке",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spru0jofogm7kqnk83sa"
+  },
+  {
+   "keyword": "список рун с названиями",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spre27e0pgg44rnbi3qf"
+  },
+  {
+   "keyword": "старший футарк 24 руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr44i1l9nb1v5vnrbv8"
+  },
+  {
+   "keyword": "старший футарк что это",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr67mbgnj2ecrljkpmb"
+  },
+  {
+   "keyword": "трактовка рун ,юнгианский анализ",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprsdlaagtfp3ng6epq3"
+  },
+  {
+   "keyword": "что означает каждая руна",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprlkqfsjd95hf08jk8k"
+  },
+  {
+   "keyword": "что означает эта руна",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprgpgidjcbeqjha63qk"
+  },
+  {
+   "keyword": "ᛊ︍ᛗ︍ᛖ︍ᚱ︍ᛏ︍᛫ᚾ︍ᛖ︍᛫ᛊ︍ᛏ︍ᚱ︍ᚨ︍ᛊᛃᚾ︍ᚨ︍,᛫ᛉᛃᛁ︍ᚹ︍ᚢ︌ᛊᛃᛖ︍ᛗ︍ᚢ︌᛫ᚾ︍ᚨ︍᛫ᚷ︍ᚱ︍ᚨ︍ᚾ︍ᛁ︍ перевод на русский",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprh28cnr2f9valv49hs"
+  },
+  {
+   "keyword": "njord / njörðr — «сильный",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprhf0qpqq7pthahvjbt"
+  },
+  {
+   "keyword": "pyfxtybt rf;ljq heys cnfhituj aenfhrf",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprm5gq20gis2ljb0pji"
+  },
+  {
+   "keyword": "название рун и их изображение",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprmhi7uc4jrgre8m1hu"
+  },
+  {
+   "keyword": "руны для начинающих урок 3",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprlu0ccqdnju6i5l2ag"
+  },
+  {
+   "keyword": "руны для начинающих урок 5",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprgrl9ospqi9jdjoi7d"
+  },
+  {
+   "keyword": "руны и что они означают",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spruqr4hu5fnenfp3qsv"
+  },
+  {
+   "keyword": "руны старший футарк по порядку",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr9c2ce60l77uc9m2gv"
+  },
+  {
+   "keyword": "сколько рун в скандинавских рунах",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spriqcba3qgmqd4uc4tu"
+  },
+  {
+   "keyword": "сколько рун в старшем футарке",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr7nt29maieru9ct435"
+  },
+  {
+   "keyword": "рунный алфавит с переводом на русский",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprdhidtnkmido97jquu"
+  },
+  {
+   "keyword": "руны какие бывают и что означают",
+   "tag": "home",
+   "source": "base",
+   "operationId": "spr4m6vt5v0gf5cva70e"
+  },
+  {
+   "keyword": "‎ᛣ ᛋᛚᚨᚹᚨ:ᚱᛟᛞᚢ⚡︎⚡︎  ᛉ ‎что обозначают такие руны",
+   "tag": "home",
+   "source": "base",
+   "operationId": "sprrhpnu0jv1kn0dl7pc"
+  },
+  {
+   "keyword": "руна дня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr8t3hioaf9r4rendct"
+  },
+  {
+   "keyword": "рунические расклады",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprunfg18rnrav6q1eu4"
+  },
+  {
+   "keyword": "бросить руны онлайн",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr2ngis2tn7hanq550i"
+  },
+  {
+   "keyword": "вуньо руна дня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprc86tk1rmhrsus24lf"
+  },
+  {
+   "keyword": "гадание на рунах",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spruj11otq18dr4ul3o4"
+  },
+  {
+   "keyword": "иса руна дня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprvq439ipb9li02u0ev"
+  },
+  {
+   "keyword": "кеназ руна дня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprvob7bjml0mc25brdh"
+  },
+  {
+   "keyword": "расклад на рунах",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprqpv5p1g5dpkc7aamg"
+  },
+  {
+   "keyword": "руна дня архангел",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprcfi89nfmdja73juvq"
+  },
+  {
+   "keyword": "руна дня гебо",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spri0cqu7i35hegsgbi8"
+  },
+  {
+   "keyword": "руна дня онлайн",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprr7jilvdap9m3275j9"
+  },
+  {
+   "keyword": "руна дня хагалаз",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr0osi3flbj9b5n4dk1"
+  },
+  {
+   "keyword": "случайная руна онлайн",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr7oqiep11af7pl78c8"
+  },
+  {
+   "keyword": "турисаз руна дня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr7707v4rso2dd0kroc"
+  },
+  {
+   "keyword": "эваз руна дня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprmmubsnb6hre8e6jdn"
+  },
+  {
+   "keyword": "эйваз руна дня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprnnli38sq8jiohvn86"
+  },
+  {
+   "keyword": "гадание на рунах архангел",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprd7kqrcv6faeqh4bjk"
+  },
+  {
+   "keyword": "гадание на рунах бесплатно",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr9ftj7ruat394jaeqm"
+  },
+  {
+   "keyword": "гадание на рунах онлайн",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprgn56a1a4irfruh7to"
+  },
+  {
+   "keyword": "значение рун в гадании",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr4r0rlbgirhmhb0at4"
+  },
+  {
+   "keyword": "значение рун при гадании",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr485np32f0ith43o74"
+  },
+  {
+   "keyword": "расклад на рунах онлайн",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spra9hjenuk2inaatjjr"
+  },
+  {
+   "keyword": "руна дня на завтра",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr0lffaaqu4t14fjjua"
+  },
+  {
+   "keyword": "руна дня на сегодня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprdanng2pbuoca47f7k"
+  },
+  {
+   "keyword": "руны значение в гадании",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprb67b8fab6nrffvqsf"
+  },
+  {
+   "keyword": "хагалаз руна дня значение",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr52e702ome1eo977se"
+  },
+  {
+   "keyword": "гадание на рунах на будущее",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprof64rct3hfcdfkgen"
+  },
+  {
+   "keyword": "гадание на рунах на здоровье",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprnk689bt8muslq49da"
+  },
+  {
+   "keyword": "гадание на рунах на любовь",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spru7bru1io1bf1jm8q2"
+  },
+  {
+   "keyword": "гадание на рунах на работу",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr8dclrlnnhl2l4eluu"
+  },
+  {
+   "keyword": "гадание на рунах на сегодня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr9srvi8u589rotumb4"
+  },
+  {
+   "keyword": "гадание на рунах на ситуацию",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr461fc3l6ec11okvh3"
+  },
+  {
+   "keyword": "гадание на рунах онлайн бесплатно",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr01k8jp6tjinerd6vm"
+  },
+  {
+   "keyword": "гадание на рунах старший футарк",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprekisml986u4k3te52"
+  },
+  {
+   "keyword": "значение скандинавских рун при гадании",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spri03l76gtakafjtivc"
+  },
+  {
+   "keyword": "расклад на рунах на отношения",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spruscvsq156id0r0sbi"
+  },
+  {
+   "keyword": "расклад на рунах онлайн бесплатно",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr7740co9rhmjfopeln"
+  },
+  {
+   "keyword": "руна дня дагаз значение совет",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprii7b8npi9cpu20dp3"
+  },
+  {
+   "keyword": "гадание на рунах да или нет",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr0ke8sc6oo1clccc9s"
+  },
+  {
+   "keyword": "гадание на рунах на ближайшее будущее",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprl3jkf3vimr1824kv0"
+  },
+  {
+   "keyword": "гадание на рунах онлайн бесплатно архангел",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprj1g13ucglkquuqc35"
+  },
+  {
+   "keyword": "расклад на рунах на ближайшее будущее",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spro5kco87g52j5oii45"
+  },
+  {
+   "keyword": "руна дня гадание онлайн на сегодня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spr23lvhjksmrl0ogr5d"
+  },
+  {
+   "keyword": "руна дня на сегодня для меня",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "sprnrs39un1j15s1ckin"
+  },
+  {
+   "keyword": "руны и их значение в гадании",
+   "tag": "gadanie.html",
+   "source": "base",
+   "operationId": "spruc8gfn5ebuqhhh8dq"
+  },
+  {
+   "keyword": "рунокод",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprne8p49e8nhj9b775g"
+  },
+  {
+   "keyword": "рассчитать рунокод",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprkd8dksqc5ae4cvvo6"
+  },
+  {
+   "keyword": "расчет рунокода",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprdsnqnea2d7lbfeive"
+  },
+  {
+   "keyword": "рунический код",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprvpbtqq86t4b7uj3i7"
+  },
+  {
+   "keyword": "рунокод онлайн",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprbblfkqbmubj09j71u"
+  },
+  {
+   "keyword": "индивидуальный рунический код",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr6bjl2kgm07bfsfgqo"
+  },
+  {
+   "keyword": "рассчитать рунический код",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprq3tkltblt3o0se0h1"
+  },
+  {
+   "keyword": "как узнать свою руну",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprnbn8t9n76hlhel78f"
+  },
+  {
+   "keyword": "рассчитать индивидуальный рунический код",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprfk6eek7ujt0um2i82"
+  },
+  {
+   "keyword": "руна по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr4b195hie6epv6dae4"
+  },
+  {
+   "keyword": "рунический код рассчитать онлайн",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr9ai6h9i94d0r7m0f7"
+  },
+  {
+   "keyword": "руны по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr88iced24d3gbsie24"
+  },
+  {
+   "keyword": "индивидуальный рунический код расчет онлайн",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprhqqet3j8t4c1lkhd0"
+  },
+  {
+   "keyword": "какая руна по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprt6hptpnoajofkjb6r"
+  },
+  {
+   "keyword": "рассчитать индивидуальный рунический код онлайн",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprpqqvcnrouk3fsccpp"
+  },
+  {
+   "keyword": "руна по дате рождения рассчитать",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr3gmg8g6t94c7h6ngc"
+  },
+  {
+   "keyword": "рунический гороскоп по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprkk1k55bvs50q00ter"
+  },
+  {
+   "keyword": "рунический код по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr626ks5crchdfchrst"
+  },
+  {
+   "keyword": "руны по дате рождения рассчитать",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr34hpac9n8totqt1ar"
+  },
+  {
+   "keyword": "скандинавская руна по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprnpj4tsr3qgl2irnbn"
+  },
+  {
+   "keyword": "скандинавские руны по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr49tbjdi7kg947prgm"
+  },
+  {
+   "keyword": "какая руна подходит по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr0di0h801sa2ssr99v"
+  },
+  {
+   "keyword": "какие руны подходят по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprjoht678vim6ps7kfp"
+  },
+  {
+   "keyword": "руна по дате рождения рассчитать онлайн",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spra5deutl9g83mjgpja"
+  },
+  {
+   "keyword": "рунический код рассчитать онлайн с расшифровкой",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprgkrgl3fl23gpmne8f"
+  },
+  {
+   "keyword": "рунический код: лагуз, райдо, тейваз, расшифровать",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr2av3g6ucjnb8iv36f"
+  },
+  {
+   "keyword": "руны по дате рождения рассчитать онлайн",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "spr5opakgdqqukm9n0n0"
+  },
+  {
+   "keyword": "как узнать свою руну по дате рождения",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprv1d9s77brkrrlkarl"
+  },
+  {
+   "keyword": "руны по дате рождения и знаку зодиака",
+   "tag": "runicheskiy-kod.html",
+   "source": "base",
+   "operationId": "sprfdps6jb3bstddvv5c"
+  },
+  {
+   "keyword": "значение руг",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr3kml7firdiri0s2rk"
+  },
+  {
+   "keyword": "значение рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprjoe94dmst3l1krqci"
+  },
+  {
+   "keyword": "обозначение рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprjeh00jmt0i9fmbi2u"
+  },
+  {
+   "keyword": "расшифровка рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprvmtjj151jp8hva4b7"
+  },
+  {
+   "keyword": "ругы значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprqv0gjeufcb3in2ovc"
+  },
+  {
+   "keyword": "руны обозначение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr0vqjf1ss7ab784o0i"
+  },
+  {
+   "keyword": "руны расшифровка",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprqil0ad9h9mlliuk03"
+  },
+  {
+   "keyword": "руны толкование",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprp44kt1c41cjgdpip9"
+  },
+  {
+   "keyword": "толкование рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spru9t0apgppdrcal0pu"
+  },
+  {
+   "keyword": "значение всех рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprpvbnvigneachd1hp4"
+  },
+  {
+   "keyword": "значение каждой руны",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr1935klg491doagoqh"
+  },
+  {
+   "keyword": "значение рун футарка",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr17hvkiobuotevg0ig"
+  },
+  {
+   "keyword": "значение рунических символов",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprqso0tmisootr4bl2t"
+  },
+  {
+   "keyword": "значение скандинавских рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprq63h17lgd18huciif"
+  },
+  {
+   "keyword": "перевернутые руны значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprol991taj98et5cisc"
+  },
+  {
+   "keyword": "расшифровка рун онлайн",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprpdiuai77952laklcr"
+  },
+  {
+   "keyword": "расшифровка рун скандинавских",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprnbv6d34aikhtd468e"
+  },
+  {
+   "keyword": "расшифровка рунических символов",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr7qrnu4ujn20h5or2u"
+  },
+  {
+   "keyword": "руны значение символов",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr885cutlekvrp2h7ir"
+  },
+  {
+   "keyword": "руны обозначение символов",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr7oe2b3qso865m690k"
+  },
+  {
+   "keyword": "руны расшифровка символов",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprnsgse5g8gac85l9es"
+  },
+  {
+   "keyword": "руны с расшифровкой",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr7oeq9ui0dh7anrjvq"
+  },
+  {
+   "keyword": "руны со значением",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr1jkhkr5sg9k1ljrc4"
+  },
+  {
+   "keyword": "скандинавские руны расшифровка",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprbhr5ruetmmi9gdguh"
+  },
+  {
+   "keyword": "толкование рун скандинавских",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprtsbgq50nunqfu1o70"
+  },
+  {
+   "keyword": "футарк значение рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr0gl7gpo0eef42tbou"
+  },
+  {
+   "keyword": "название и обозначение рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr7rhgqvts2sdr297ia"
+  },
+  {
+   "keyword": "обозначение рун их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprl9b953kbd298sgikg"
+  },
+  {
+   "keyword": "оуны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprdj4qa733eioqm289s"
+  },
+  {
+   "keyword": "руна и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprvso5rai4p7f4srrcv"
+  },
+  {
+   "keyword": "руны значение и толкование",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprm4j19pgln2n6bdmet"
+  },
+  {
+   "keyword": "руны и значение рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr5mbpks4b9bq07q71l"
+  },
+  {
+   "keyword": "руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprerva7hkca30h3f7q9"
+  },
+  {
+   "keyword": "руны и их обозначения",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr4fhquasht7oin49br"
+  },
+  {
+   "keyword": "руны изображение и значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprgfmvvu6taodhoajh2"
+  },
+  {
+   "keyword": "руны картинки и значения",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr48bl88fo0g0ion5sv"
+  },
+  {
+   "keyword": "руны названия и значения",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr65m1vfks5fkdemguq"
+  },
+  {
+   "keyword": "руны описание и значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprjn677rj0vadu0fjq9"
+  },
+  {
+   "keyword": "руны рисунок и значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprgj1938qn1kfoi3fqq"
+  },
+  {
+   "keyword": "старший футарк значение рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprnliev7fqotn705ms1"
+  },
+  {
+   "keyword": "что обозначают руны расшифровка",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr0urvbqu7c04kenmfv"
+  },
+  {
+   "keyword": "24 руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr64s17p27qn822a07k"
+  },
+  {
+   "keyword": "алфавит рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spri75i6tlbsp5mbimlc"
+  },
+  {
+   "keyword": "алфавит руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprept3i0od8i2p6vrro"
+  },
+  {
+   "keyword": "виды рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr9gerq12g3deqp6c0k"
+  },
+  {
+   "keyword": "все руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprhvarsaovntd96c2tr"
+  },
+  {
+   "keyword": "древние руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spranhvaet7n2r8cu362"
+  },
+  {
+   "keyword": "знаки рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprifs5jbramal015p5r"
+  },
+  {
+   "keyword": "знаки руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprdqi401khheh2mbbdj"
+  },
+  {
+   "keyword": "значения рун и их толкования",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprn3t6flfhgdola5q61"
+  },
+  {
+   "keyword": "изображение рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr59oogqdd2ejidmocj"
+  },
+  {
+   "keyword": "картинки руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprb2c83ngbf2b9g2esa"
+  },
+  {
+   "keyword": "названия рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spru6hpvgh7qs99c8a8u"
+  },
+  {
+   "keyword": "обозначения рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr4pnert1iuivoflajo"
+  },
+  {
+   "keyword": "описание рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprlgg1otnau60kbi3nu"
+  },
+  {
+   "keyword": "показать руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr9k8nndpra9af73cob"
+  },
+  {
+   "keyword": "рисунки рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprs82nuit2f963d0ltt"
+  },
+  {
+   "keyword": "рунические символы и их значения",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprh84jhf05qnlbecguf"
+  },
+  {
+   "keyword": "руны ,их обозначения ,их действия",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spravmtmlklcf6v5gn0i"
+  },
+  {
+   "keyword": "руны викингов и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr1k6ocsn8v1poj6dqj"
+  },
+  {
+   "keyword": "руны значение символов и описание",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spria67shjf5vef8d4h2"
+  },
+  {
+   "keyword": "руны и из х значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprddmirmur96meds5o1"
+  },
+  {
+   "keyword": "руны и их значение скандинавские",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprhj64qjcc9qchb471k"
+  },
+  {
+   "keyword": "руны и их значение славянские",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprspckkpdn8qugcil42"
+  },
+  {
+   "keyword": "руны и их значение таблица",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr3pq3qdd3a73lhk40o"
+  },
+  {
+   "keyword": "руны и их значение фото",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprp2i7vp9pb9i8n6oa6"
+  },
+  {
+   "keyword": "руны их значение и толкование",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr693f2qfeaqucp1tth"
+  },
+  {
+   "keyword": "руны названия и значения таблица",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr85q136vk97d88c54a"
+  },
+  {
+   "keyword": "руны расшифровка и толкование символов",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprk5mo9qqqim2oj909j"
+  },
+  {
+   "keyword": "руны футарк и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr1v6eb2tqii7fcbv37"
+  },
+  {
+   "keyword": "руны футарка и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spro2n0vqjudeqm3hotk"
+  },
+  {
+   "keyword": "символы рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr079cjm1dq0g1uc8fb"
+  },
+  {
+   "keyword": "список рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprmqdbh7n79fi46qhtg"
+  },
+  {
+   "keyword": "таблица рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr5cgh4i0rbtrgo2cg9"
+  },
+  {
+   "keyword": "фото рун и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprkjtkl005g85nmrno8"
+  },
+  {
+   "keyword": "значение рун скандинавских описание и значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprtf8lalnc2nifjbmob"
+  },
+  {
+   "keyword": "значение рунических символов и их обозначения",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr4v1ha68usvlkohl66"
+  },
+  {
+   "keyword": "значение скандинавских рун описание и фото",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spreppoa1rjpitpfdn73"
+  },
+  {
+   "keyword": "значения рун скандинавских и их толкование",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprtiref738137ugblpq"
+  },
+  {
+   "keyword": "как выглядят руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr8q87rb01ive7lhaq2"
+  },
+  {
+   "keyword": "какие бывают руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprapufh5gjr2b55k05e"
+  },
+  {
+   "keyword": "какие есть руны и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprqdp79oddrg4chqmrc"
+  },
+  {
+   "keyword": "описание рун и их значение толкование",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spraschm6ar1n8ndqpo5"
+  },
+  {
+   "keyword": "рунический алфавит на русском со значением",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr99mp26cl1d0alo570"
+  },
+  {
+   "keyword": "руны алфавит и значения на русском",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprcnim52qoiijpj79ej"
+  },
+  {
+   "keyword": "руны значение описание и их толкование",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr5h3c0hvjblc5udble"
+  },
+  {
+   "keyword": "руны и их значения с фото",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprfdut6ojughg59u7p6"
+  },
+  {
+   "keyword": "руны название и значение всех рун",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprh5eg0codopo2bpupf"
+  },
+  {
+   "keyword": "руны старшего футарка и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprfnmvmh4oqk1v3b2l2"
+  },
+  {
+   "keyword": "руны старшего футарка таблица и значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprjjep6jldcoul96i6b"
+  },
+  {
+   "keyword": "руны старший футарк и их значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr9cp298ke9qf0ipe41"
+  },
+  {
+   "keyword": "символы руны знаки и их значения",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprlmqclq721koghg0ud"
+  },
+  {
+   "keyword": "что означают руны и их расшифровка",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spratpt46cup95igrl76"
+  },
+  {
+   "keyword": "виды рун и их значение все руны",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprb8ij4ksh3e0fk5l3f"
+  },
+  {
+   "keyword": "все руны и их значение и применение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr73pgb9v4jr5vcs6i5"
+  },
+  {
+   "keyword": "все руны и их названия и значение",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprcslkqapslk1nfv8g6"
+  },
+  {
+   "keyword": "знаки руны и их значение фото картинки",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprhdkj1umtifsnf5j0o"
+  },
+  {
+   "keyword": "руны и их значение фото и описание",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprh1at0l0p0krcq5h1k"
+  },
+  {
+   "keyword": "руны и их значения в картинках скандинавские",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr8khub0jjo8viafgsg"
+  },
+  {
+   "keyword": "руны фото и название и значение всех",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "sprdd97j2ns5o1225cti"
+  },
+  {
+   "keyword": "скандинавские руны и их значение на русском",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr3c54o8ocv8dgn0u19"
+  },
+  {
+   "keyword": "футарк руны значение описание и их толкование",
+   "tag": "runes",
+   "source": "base",
+   "operationId": "spr5hc6u69far895pd9c"
+  },
+  {
+   "keyword": "феху",
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "operationId": "sprmrn0iabf0jt1oktnh"
+  },
+  {
+   "keyword": "руна феху",
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "operationId": "sprrmnuheh6otm36pj7d"
+  },
+  {
+   "keyword": "значение руны феху",
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "operationId": "sprnln1tv3qg3ugde9k0"
+  },
+  {
+   "keyword": "руна феху значение",
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "operationId": "sprg34662c1jdouvab74"
+  },
+  {
+   "keyword": "руна феху перевернутая",
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "operationId": "spr02ehluo3lpv1hr8t4"
+  },
+  {
+   "keyword": "руна феху фото",
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "operationId": "spr7pavf5mp0irome6ap"
+  },
+  {
+   "keyword": "феху как работает",
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "operationId": "sprkv6290j58ququit8a"
+  },
+  {
+   "keyword": "феху уруз) турисаз",
+   "tag": "runes/fehu.html",
+   "source": "base",
+   "operationId": "spr9ct2i2jgbjs0qa3kl"
+  }
+ ],
+ "submittedAtMsk": "2026-11-30T05:23:31.337677"
+}
