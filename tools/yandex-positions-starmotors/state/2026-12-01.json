@@ -23833,6 +23833,156 @@
    "tag": "trade-in",
    "source": "base",
    "operationId": "spri99vb2osn47fc1f5q"
+  },
+  {
+   "keyword": "авто в кредит Владивосток",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprl1ehsbl4nr2808q5f"
+  },
+  {
+   "keyword": "автокредитование Владивосток",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr76aghu9ohqml1poaf"
+  },
+  {
+   "keyword": "взять автокредит Владивосток",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprch81te6jtla5crjce"
+  },
+  {
+   "keyword": "купить машину в кредит",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprsjh57v606tlk58h73"
+  },
+  {
+   "keyword": "автокредит",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr065daj5jupag50lt7"
+  },
+  {
+   "keyword": "автокредит на машину",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr8m1pe9qcsdjb12rri"
+  },
+  {
+   "keyword": "кредит на машину",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr9p3qjtp6j4thkurja"
+  },
+  {
+   "keyword": "авто под заказ в кредит",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spreckgm8uekq8o2bhu5"
+  },
+  {
+   "keyword": "автокредит на авто под заказ",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr1cvtsqa1h07raf03p"
+  },
+  {
+   "keyword": "кредит на авто под заказ",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprjt9m18hcp6fvhib1a"
+  },
+  {
+   "keyword": "купить авто под заказ в кредит",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprtlavlnm8m5po7mcct"
+  },
+  {
+   "keyword": "автокредит во Владивостоке",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr4jgfa12vt1a4rri4j"
+  },
+  {
+   "keyword": "автокредит без первоначального взноса Владивосток",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprb077dv91058ans49r"
+  },
+  {
+   "keyword": "авто в кредит без первоначального взноса",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spruddc5oj6t1kk9h9im"
+  },
+  {
+   "keyword": "кредит на машину 0 взнос",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr7p9j9ls03lch8gqsi"
+  },
+  {
+   "keyword": "кредит на авто без пв",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprvrkvc2tihl06gqg1p"
+  },
+  {
+   "keyword": "автокредит без пв",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprtvpkqk97opmdij352"
+  },
+  {
+   "keyword": "автокредит на б/у авто Владивосток",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr2mdltdaq3bkg0u3s8"
+  },
+  {
+   "keyword": "кредит на авто с пробегом",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spre698ivgqpjb0bsfvv"
+  },
+  {
+   "keyword": "купить подержанный автомобиль в кредит",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprl5e328to3bpbivgh6"
+  },
+  {
+   "keyword": "автокредит за 1 час Владивосток",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprbqtqbmckp2g6avb31"
+  },
+  {
+   "keyword": "автокредит по двум документам (паспорт и ВУ)",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprq2n1gki1v0b79me3g"
+  },
+  {
+   "keyword": "автокредит без подтверждения дохода",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "sprk1r1no19qu5u3929h"
+  },
+  {
+   "keyword": "без каско",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr4ejbi9beagrdedebc"
+  },
+  {
+   "keyword": "автокредит без документов",
+   "tag": "avtokredit",
+   "source": "queue:2026-12-01_avtokredit-dobor",
+   "operationId": "spr57mpm6uppp6jc98bv"
   }
  ],
  "submittedAtMsk": "2026-12-01T00:05:42.414570",
