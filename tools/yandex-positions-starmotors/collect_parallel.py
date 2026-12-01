@@ -72,9 +72,14 @@ def main():
                  "site": positions.SITE_MARKER, "total": 0, "done": 0, "pending": [],
                  "positions": {}})
     results = out["positions"]
-    positions.carry_forward(state, results)
     pending = []
 
+    # ВАЖНО (см. Poziccii_Search_API.md §10.9, баг №2 "заморозки позиций"):
+    # carry_forward должен вызываться ПОСЛЕ обработки реальных операций, иначе
+    # он молча заполняет results устаревшей перенесённой копией ДО того, как
+    # настоящий свежий ответ от API успевает попасть в тот же словарь -- и
+    # свежий ответ (уже оплаченный) теряется, потому что "if kw in results"
+    # ниже видит чужую копию и пропускает реальную операцию целиком.
     todo = [op for op in state["operations"] if op["keyword"] not in results]
     print(f"к опросу: {len(todo)} операций (уже в файле: {len(results)})", flush=True)
 
@@ -106,6 +111,7 @@ def main():
                 print(f"  обработано {n}/{len(todo)} ({rate:.0f}/мин)", flush=True)
                 save()
 
+    positions.carry_forward(state, results)
     save()
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     out.update({"total": positions.state_total(state), "done": len(results), "pending": pending})
