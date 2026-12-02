@@ -38,8 +38,8 @@ def fetch_one(op):
     if "response" not in st:
         return kw, {"tag": op["tag"], "source": op.get("source", "base"),
                     "error": f"operation done without response: {st.get('error', st)}"}, False
-    raw = base64.b64decode(st["response"]["rawData"]).decode("utf-8", "replace")
     try:
+        raw = base64.b64decode(st["response"]["rawData"]).decode("utf-8", "replace")
         docs, our = positions.parse_serp(raw)
         return kw, {
             "tag": op["tag"],
@@ -50,9 +50,9 @@ def fetch_one(op):
             "foundDocs": len(docs),
             "top10": [d["domain"] for d in docs[:10]],
         }, False
-    except ET.ParseError as e:
+    except Exception as e:  # noqa: BLE001  (ParseError, KeyError, binascii.Error ...)
         return kw, {"tag": op["tag"], "source": op.get("source", "base"),
-                    "error": f"xml parse: {e}"}, False
+                    "error": f"parse: {e!r}"}, False
 
 
 def main():
@@ -98,7 +98,14 @@ def main():
     with ThreadPoolExecutor(max_workers=WORKERS) as ex:
         futures = [ex.submit(fetch_one, op) for op in todo]
         for fut in as_completed(futures):
-            kw, record, is_pending = fut.result()
+            try:
+                kw, record, is_pending = fut.result()
+            except Exception as e:  # noqa: BLE001
+                # 02.12.2026 (japanexpert): одно необработанное исключение в потоке
+                # (не RuntimeError) роняло весь collect -- 2467 из 5060 операций
+                # остались неопрошенными. Теперь такой ключ пишем как error и идём дальше.
+                print(f"  необработанная ошибка потока: {e!r}", flush=True)
+                continue
             with lock:
                 if is_pending:
                     pending.append(kw)

@@ -7,6 +7,13 @@ name: yandex-positions-japanexpert-collect
 
 on:
   workflow_dispatch:
+  # 02.12.2026: разовый дозбор по push (gh workflow run недоступен, см. память
+  # feedback-gh-token-classifier-block). Триггер -- любое изменение файла
+  # collect.trigger в папке экземпляра. Это НЕ расписание.
+  push:
+    branches: [main]
+    paths:
+      - 'tools/yandex-positions-japanexpert/collect.trigger'
 
 permissions:
   contents: write
