@@ -34,7 +34,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Trial run (3 keys, DEEP grouping check) — gate for mass submit
+        id: trial
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
+          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        working-directory: tools/yandex-positions-japanexpert
+        run: python trial_check.py
       - name: Submit async position requests
+        id: submit
         env:
           YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
           YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
@@ -51,10 +61,10 @@ jobs:
           git push || (git fetch origin main && git rebase origin/main && git push)
 
       - name: Wait for async processing
-        if: always()
+        if: always() && steps.trial.outcome == 'success'
         run: sleep 300
       - name: Collect results (parallel, early grab)
-        if: always()
+        if: always() && steps.trial.outcome == 'success'
         env:
           YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
           YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
