@@ -84,9 +84,12 @@ def api(path: str, body=None, retries: int = 8):
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             payload = e.read().decode("utf-8", "replace")[:300]
-            if e.code == 429 and attempt < retries - 1:
+            # 02.12.2026 (japanexpert): 5xx и 429 ретраим одинаково -- первый сабмит
+            # ночи упал на ключе 993/5060 с RuntimeError после ретраев, и весь
+            # остаток списка не ушёл. Раньше любой 5xx ронял submit сразу.
+            if e.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
                 wait = 20 * (attempt + 1)
-                print(f"  429, жду {wait}с (попытка {attempt + 1}/{retries})", file=sys.stderr)
+                print(f"  HTTP {e.code}, жду {wait}с (попытка {attempt + 1}/{retries})", file=sys.stderr)
                 time.sleep(wait)
                 continue
             raise RuntimeError(f"HTTP {e.code} for {path}: {payload}")
@@ -249,7 +252,7 @@ def submit():
                 "responseFormat": "FORMAT_XML",
             }
             try:
-                resp = api("/v2/web/searchAsync", body, retries=4)
+                resp = api("/v2/web/searchAsync", body, retries=8)
             except RuntimeError as e:
                 state_file.write_text(json.dumps(state, ensure_ascii=False, indent=1),
                                       encoding="utf-8")
