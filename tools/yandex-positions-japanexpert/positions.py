@@ -243,7 +243,7 @@ def submit():
                     "page": 0,
                 },
                 "groupSpec": {
-                    "groupMode": "GROUP_MODE_FLAT",
+                    "groupMode": "GROUP_MODE_DEEP",
                     "groupsOnPage": GROUPS_ON_PAGE,
                     "docsInGroup": 1,
                 },
@@ -283,7 +283,9 @@ def submit():
 
 
 def parse_serp(xml_text: str):
-    """Позиции по документам (flat): индекс группы + 1. Возвращает (docs, our_best)."""
+    """Позиция = индекс группы + 1. С 02.12.2026 режим GROUP_MODE_DEEP (группа = домен, как в
+    реальной выдаче и Топвизоре). В FLAT один домен (auto.ru, avito) занимал до 10 мест ТОП-10
+    и позиции всех остальных сайтов были занижены. Возвращает (docs, our_best)."""
     root = ET.fromstring(xml_text)
     docs = []
     for group in root.iter("group"):
@@ -380,7 +382,7 @@ def sync_one(query: str):
     """ДОРОГАЯ разовая проверка (0.49 руб) — только для отладки парсинга."""
     body = {
         "query": {"searchType": "SEARCH_TYPE_RU", "queryText": query, "page": 0},
-        "groupSpec": {"groupMode": "GROUP_MODE_FLAT", "groupsOnPage": GROUPS_ON_PAGE,
+        "groupSpec": {"groupMode": "GROUP_MODE_DEEP", "groupsOnPage": GROUPS_ON_PAGE,
                       "docsInGroup": 1},
         "region": REGION, "folderId": FOLDER_ID, "responseFormat": "FORMAT_XML",
     }
