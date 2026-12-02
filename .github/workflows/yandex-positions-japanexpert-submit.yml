@@ -29,6 +29,7 @@ permissions:
 jobs:
   submit:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,7 +51,14 @@ jobs:
           YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
           YP_REGION: '75'
           YP_SITE: 'japanexpert.ru'
-        run: python tools/yandex-positions-japanexpert/positions.py submit
+        # 03.12.2026: автоповтор — 02.12 submit упал на 993/5060 и без сессии никто бы его не перезапустил.
+        # Повторный запуск пропускает уже отправленные ключи (state того же дня). Cutoff 05:58 МСК внутри positions.py.
+        run: |
+          for i in 1 2 3 4; do
+            python tools/yandex-positions-japanexpert/positions.py submit && exit 0
+            echo "submit упал (попытка $i), повтор через 90 с"; sleep 90
+          done
+          exit 1
       - name: Commit state
         if: always()
         run: |
@@ -71,6 +79,28 @@ jobs:
           YP_REGION: '75'
           YP_SITE: 'japanexpert.ru'
         run: python tools/yandex-positions-japanexpert/collect_parallel.py
+      - name: Follow-up collect until complete (no session needed)
+        if: always() && steps.trial.outcome == 'success'
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
+          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        run: |
+          F="tools/yandex-positions-japanexpert/results/$(TZ=Europe/Moscow date +%F).json"
+          for i in 1 2 3 4 5 6; do
+            if [ -f "$F" ] && python -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(0 if d['done']>=d['total'] and not d.get('pending') else 1)" "$F"; then
+              echo "срез полный"; exit 0
+            fi
+            echo "срез неполный, дозбор через 5 мин (попытка $i)"; sleep 300
+            python tools/yandex-positions-japanexpert/collect_parallel.py || true
+          done
+      - name: Slice health check (grouping/completeness) -> results/<date>.check.txt
+        if: always() && steps.trial.outcome == 'success'
+        run: |
+          D=$(TZ=Europe/Moscow date +%F)
+          cd tools/yandex-positions-japanexpert
+          python check_slice.py "results/$D.json" positions.py | tee "results/$D.check.txt" || true
       - name: Commit results
         if: always()
         run: |
