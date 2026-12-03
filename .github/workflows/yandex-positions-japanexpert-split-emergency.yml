@@ -1,0 +1,147 @@
+name: yandex-positions-japanexpert-split-emergency
+
+# Аварийный РАЗОВЫЙ запуск ночью 03.12.2026: основной будильник japanexpert
+# был по ошибке поставлен на следующую ночь (04->05.12), окно 00:00-06:00 МСК
+# этой ночи уже почти закрыто. Делим 5060 ключей на 3 куска по account'ам
+# (rf-konsalt, Anator-rf, старый общий ключ), чтобы успеть собрать максимум
+# за счёт параллельной квоты (1 запрос/сек на каждый ключ). Каждый job сам
+# останавливается на cutoff 05:58 МСК (positions.py), опасности выйти за
+# окно нет. Инстансы *-split-a/b/c — ВРЕМЕННЫЕ, удалить после этой ночи.
+#
+# НЕ recurring: только push, сработавший в момент создания этого файла.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/yandex-positions-japanexpert-split-emergency.yml'
+
+concurrency:
+  group: japanexpert-split-emergency
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  split-a-rfkonsalt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Submit (rf-konsalt)
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
+          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        run: python tools/yandex-positions-japanexpert-split-a/positions.py submit
+      - name: Commit state (a)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/yandex-positions-japanexpert-split-a/state tools/yandex-positions-japanexpert-split-a/queue
+          git commit -m "japanexpert-split-a: submit $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push || (git fetch origin main && git rebase origin/main && git push)
+      - name: Wait
+        if: always()
+        run: sleep 180
+      - name: Collect (a)
+        if: always()
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
+          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        run: python tools/yandex-positions-japanexpert-split-a/collect_parallel.py
+      - name: Commit results (a)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/yandex-positions-japanexpert-split-a/results
+          git commit -m "japanexpert-split-a: collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push || (git fetch origin main && git rebase origin/main && git push)
+
+  split-b-anator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Submit (Anator-rf)
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_ANATOR }}
+          YANDEX_FOLDER_ID: b1gv617qg15rlnphjoil
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        run: python tools/yandex-positions-japanexpert-split-b/positions.py submit
+      - name: Commit state (b)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/yandex-positions-japanexpert-split-b/state tools/yandex-positions-japanexpert-split-b/queue
+          git commit -m "japanexpert-split-b: submit $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push || (git fetch origin main && git rebase origin/main && git push)
+      - name: Wait
+        if: always()
+        run: sleep 180
+      - name: Collect (b)
+        if: always()
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_ANATOR }}
+          YANDEX_FOLDER_ID: b1gv617qg15rlnphjoil
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        run: python tools/yandex-positions-japanexpert-split-b/collect_parallel.py
+      - name: Commit results (b)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/yandex-positions-japanexpert-split-b/results
+          git commit -m "japanexpert-split-b: collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push || (git fetch origin main && git rebase origin/main && git push)
+
+  split-c-oldcommon:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Submit (старый общий ключ)
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY }}
+          YANDEX_FOLDER_ID: b1g4gqlmtd9mncfea3tk
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        run: python tools/yandex-positions-japanexpert-split-c/positions.py submit
+      - name: Commit state (c)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/yandex-positions-japanexpert-split-c/state tools/yandex-positions-japanexpert-split-c/queue
+          git commit -m "japanexpert-split-c: submit $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push || (git fetch origin main && git rebase origin/main && git push)
+      - name: Wait
+        if: always()
+        run: sleep 180
+      - name: Collect (c)
+        if: always()
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY }}
+          YANDEX_FOLDER_ID: b1g4gqlmtd9mncfea3tk
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        run: python tools/yandex-positions-japanexpert-split-c/collect_parallel.py
+      - name: Commit results (c)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/yandex-positions-japanexpert-split-c/results
+          git commit -m "japanexpert-split-c: collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push || (git fetch origin main && git rebase origin/main && git push)
