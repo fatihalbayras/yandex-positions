@@ -1,0 +1,62 @@
+name: yandex-positions-japanexpert-dobor-senatcars
+
+# Разовый временный добор: 133 новых запроса для japanexpert.ru, найденные в
+# списке "Сенат Карс -- хорошие запросы Google" (senatcars.ru\срезы\), которых
+# не было в основном ядре japanexpert (5060). Ключ -- Anator-rf (свободен:
+# основной сбор japanexpert этой ночью идёт на rf-konsalt). Разово, в пределах
+# окна 00:00-06:00 МСК ночи 03->04.12.2026. После сбора -- удалить/архивировать.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/yandex-positions-japanexpert-dobor-senatcars/keywords.txt'
+
+concurrency:
+  group: japanexpert-dobor-senatcars
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Submit (Anator-rf)
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_ANATOR }}
+          YANDEX_FOLDER_ID: b1gv617qg15rlnphjoil
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        run: python tools/yandex-positions-japanexpert-dobor-senatcars/positions.py submit
+      - name: Commit state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/yandex-positions-japanexpert-dobor-senatcars/state tools/yandex-positions-japanexpert-dobor-senatcars/queue
+          git commit -m "japanexpert-dobor-senatcars: submit $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push || (git fetch origin main && git rebase origin/main && git push)
+      - name: Wait
+        if: always()
+        run: sleep 90
+      - name: Collect (Anator-rf)
+        if: always()
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_ANATOR }}
+          YANDEX_FOLDER_ID: b1gv617qg15rlnphjoil
+          YP_REGION: '75'
+          YP_SITE: 'japanexpert.ru'
+        run: python tools/yandex-positions-japanexpert-dobor-senatcars/collect_parallel.py
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/yandex-positions-japanexpert-dobor-senatcars/results
+          git commit -m "japanexpert-dobor-senatcars: collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push || (git fetch origin main && git rebase origin/main && git push)
