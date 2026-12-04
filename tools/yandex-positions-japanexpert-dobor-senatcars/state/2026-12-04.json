@@ -1,0 +1,806 @@
+{
+ "date": "2026-12-04",
+ "region": "75",
+ "operations": [
+  {
+   "keyword": "genesis g70 price",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprtf27eurub4c5vlgv1"
+  },
+  {
+   "keyword": "polestar 2 price",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr1cf129fv4noj2kc22"
+  },
+  {
+   "keyword": "nissan altima price",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprfcoqqh2okji96l0jp"
+  },
+  {
+   "keyword": "daewoo motors",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprdugjfnsts5mio7vg7"
+  },
+  {
+   "keyword": "машины на газу с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr03uiklc2b8b1lv5d9"
+  },
+  {
+   "keyword": "карта аукционов японии",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr64dq1oa1ntnvut1op"
+  },
+  {
+   "keyword": "киа малолитражки",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprgjdu3cjrv29p5j606"
+  },
+  {
+   "keyword": "киа малолитражка",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprm1f7mhvgpvhj0qjhu"
+  },
+  {
+   "keyword": "дизельные авто из кореи",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprbq35a8eroaq6t3vnb"
+  },
+  {
+   "keyword": "авто из кореи на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr4al8fi5b59lmplqq1"
+  },
+  {
+   "keyword": "корейские площадки по продаже авто",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprv491rrlvjq7a9rnr9"
+  },
+  {
+   "keyword": "авто на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spre8vhk63bg0720doj1"
+  },
+  {
+   "keyword": "авто на газу с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprfi47fnauqqkvnfoc0"
+  },
+  {
+   "keyword": "авто на газу из кореи",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprb2oo303flunvu6m60"
+  },
+  {
+   "keyword": "самый надежный корейский двигатель",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprdpff2vs05aanj3vrk"
+  },
+  {
+   "keyword": "корейский пикап",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr3n0kn4c22jjug8cs7"
+  },
+  {
+   "keyword": "корейские пикапы",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprl1omcmhijg38ai5i7"
+  },
+  {
+   "keyword": "растаможка автомобиля из японии",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr93jc3o8d25ktfuns2"
+  },
+  {
+   "keyword": "какие машины ездят на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr1jbcair68kicqqpbh"
+  },
+  {
+   "keyword": "корейские масла для авто",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprsv7i523coact3j1n2"
+  },
+  {
+   "keyword": "hyundai sonata 1.6 turbo проблемы",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprrb7v4ufis8i1ree8k"
+  },
+  {
+   "keyword": "машины на газу марки",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprng5gqrf4ghkafhiv5"
+  },
+  {
+   "keyword": "автомобили на газу с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprk4jgoihe316bukkqb"
+  },
+  {
+   "keyword": "корейские машины на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr2phpj3d1cvf4egagr"
+  },
+  {
+   "keyword": "hyundai на газу с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr7dto0nef31n384cnb"
+  },
+  {
+   "keyword": "на чем ездят корейцы в южной корее",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprl5glu2a8g30oq9jqf"
+  },
+  {
+   "keyword": "корейские дизельные автомобили",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprs24l8g3itndapj4nh"
+  },
+  {
+   "keyword": "какие машины лучше японские или немецкие",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr2ia1lr0968v0s78v1"
+  },
+  {
+   "keyword": "моторное масло для корейских автомобилей",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprc1c38hehuhpoiotng"
+  },
+  {
+   "keyword": "масло для корейских авто",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr8gqj6qtoohnj0bt5l"
+  },
+  {
+   "keyword": "карта японских аукционов",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprr3n8t7ueerrref9qu"
+  },
+  {
+   "keyword": "моторное масло из кореи рейтинг лучших",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprq233k1gepfkhc4dfh"
+  },
+  {
+   "keyword": "масло для корейских автомобилей",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprbajh16eh2buo74mik"
+  },
+  {
+   "keyword": "хендай на газу с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprdsu2q495iscvhepve"
+  },
+  {
+   "keyword": "какие машины на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprjaaidq3un11s7fuaj"
+  },
+  {
+   "keyword": "дизельные машины из кореи",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprclkgatcfl8cf9as0h"
+  },
+  {
+   "keyword": "киа форд",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprn1bra5t3vr23nvcou"
+  },
+  {
+   "keyword": "машина на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprfrguvn6cfbi4tl0oo"
+  },
+  {
+   "keyword": "kia малолитражка",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr2nmd2e881kn4mqo9t"
+  },
+  {
+   "keyword": "машина на газу с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spri4c7bhp41f3n2jsmt"
+  },
+  {
+   "keyword": "киа маленькие модели",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr7vaqh6a15dn5hg24d"
+  },
+  {
+   "keyword": "jetta 1.5 tsi",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spri3ia8t5tkfdugjihq"
+  },
+  {
+   "keyword": "дизельные корейские авто",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spruq3mi9tbr6bheh5m9"
+  },
+  {
+   "keyword": "японские или немецкие автомобили что лучше",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr0bakgev910p4o3pm6"
+  },
+  {
+   "keyword": "корейские автомобили на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprqlm94t5tdplaeb4ac"
+  },
+  {
+   "keyword": "caa chubu на карте",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprt4i8ui7lv907atb12"
+  },
+  {
+   "keyword": "kia sportage lpg",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprqp9m28lvlutdvbu2f"
+  },
+  {
+   "keyword": "машины на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprje4kq6486nqsluef6"
+  },
+  {
+   "keyword": "авто с заводским гбо",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr3ekp00s1vrjb2c8j3"
+  },
+  {
+   "keyword": "форд фокус или киа сид",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr0dogcmppf7l0e0h4i"
+  },
+  {
+   "keyword": "кабриолет из кореи",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spreuhs1ctvil85fk1l4"
+  },
+  {
+   "keyword": "авто с гбо с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprt8n33qhq300dkri1o"
+  },
+  {
+   "keyword": "почему японские машины надежные",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr730edunqbjcnass0p"
+  },
+  {
+   "keyword": "kia k5 1.6 turbo характеристики",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr0lr0jgc2o1f2u88ls"
+  },
+  {
+   "keyword": "автомобиль",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr0dq0n53tojg48pmva"
+  },
+  {
+   "keyword": "дизельные автомобили из кореи",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprdpabe47m09eirh0nh"
+  },
+  {
+   "keyword": "taa tohoku на карте",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprbdppa31t2jg3ifjad"
+  },
+  {
+   "keyword": "малолитражка киа",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr3o2fnmtr3tlm91k05"
+  },
+  {
+   "keyword": "пикап корейский",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spre88lc3td3ov7plca3"
+  },
+  {
+   "keyword": "arai bayside где находится",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprr0brr8qu5k4l5m9vo"
+  },
+  {
+   "keyword": "авто на газу с завода купить",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprbsmmktb2ggioe7p26"
+  },
+  {
+   "keyword": "масло корейское автомобильное",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprtj81u9t9bc4nsvscq"
+  },
+  {
+   "keyword": "японский автопроизводитель",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprtk5vssbmbhm8nv7gq"
+  },
+  {
+   "keyword": "корейские авто на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spru1skhc2vqnll179tt"
+  },
+  {
+   "keyword": "маленькие машины киа",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr4e0gn25esnuk6smug"
+  },
+  {
+   "keyword": "06 42984530",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr5uihdln5irltaq9kj"
+  },
+  {
+   "keyword": "машины с заводским гбо",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprrdufbn76eg365pu5f"
+  },
+  {
+   "keyword": "лучшие корейские моторные масла",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprlr356kg9a91dt9uar"
+  },
+  {
+   "keyword": "taa kinki на карте",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spre4l3ajfoevv8tnbav"
+  },
+  {
+   "keyword": "киа малолитражка модельный ряд",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr113kqdl3mv8gnau4m"
+  },
+  {
+   "keyword": "39917636",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spri415jqaulpn02s9ot"
+  },
+  {
+   "keyword": "kia ceed или ford focus",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr980296uo63lrgsuhd"
+  },
+  {
+   "keyword": "корейские авто на газу с завода отзывы",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprd319eks7l2nttqtko"
+  },
+  {
+   "keyword": "uss jaa где находится",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprmqfij7jlsbgm8q5o9"
+  },
+  {
+   "keyword": "uss haa kobe на карте",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprnsi216eq1l6njollm"
+  },
+  {
+   "keyword": "киа маленькие машины",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprfncq27n1oi5vrr96t"
+  },
+  {
+   "keyword": "kia sportage 2.0 lpg",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr7akug1h54skddm843"
+  },
+  {
+   "keyword": "хюндай на газу с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprd1ojrb96b2e8ms18f"
+  },
+  {
+   "keyword": "машины с завода на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprqeuppt7ilk2jnko5q"
+  },
+  {
+   "keyword": "моторное масло корейского производства рейтинг лучших",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprdr8kvd513v8469too"
+  },
+  {
+   "keyword": "\"wbs3u910xh5g42983\"",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spreaoi1bfkmult4nk7v"
+  },
+  {
+   "keyword": "audi a6 35 tdi",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spres9h2lvh7vgf8kuqf"
+  },
+  {
+   "keyword": "корейские пикапы фото",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprkmef72hd5tufgh1pt"
+  },
+  {
+   "keyword": "2.0 lpg",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprqp598qsn3erl5ojsv"
+  },
+  {
+   "keyword": "kia sportage lpg 2.0",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprm873jhcq4bu4h7pe8"
+  },
+  {
+   "keyword": "sportage lpg",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spraa03nq77b401ijaot"
+  },
+  {
+   "keyword": "лексус немец или японец",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprcdoq84eeii53t3rgp"
+  },
+  {
+   "keyword": "\"16오8271\" bmw m4",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprsfj8hiq936gf4qdis"
+  },
+  {
+   "keyword": "uss nagoya на карте",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprk50aev4hirqbmmkti"
+  },
+  {
+   "keyword": "газовые машины",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprmbcc7m04ge1sq7ivp"
+  },
+  {
+   "keyword": "тойота немец или японец",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sproumlr53htv9evqqb3"
+  },
+  {
+   "keyword": "kia k5 1.7 diesel",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprl3n2u5vqunmg9kfmm"
+  },
+  {
+   "keyword": "малолитражки киа",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr69mie947ttd7od8uf"
+  },
+  {
+   "keyword": "что лучше форд фокус или киа сид",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprjkb0ltuph71qu3pgl"
+  },
+  {
+   "keyword": "hyundai avante 1.6 turbo",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr05mpt58isks9k50v1"
+  },
+  {
+   "keyword": "как получить сбктс на автомобиль из кореи",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr7i8lfhtaurm5ghv8p"
+  },
+  {
+   "keyword": "киа маленькая модель",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprj1hu3njeojv6ivvd1"
+  },
+  {
+   "keyword": "растаможка с кореи в россию",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr5hesp63rngimbcd6n"
+  },
+  {
+   "keyword": "сколько стоит русификация авто из кореи",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprrf3g0vmlhnj9tr9vi"
+  },
+  {
+   "keyword": "автомобили с заводским гбо",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprrg0emrn7i394ooihs"
+  },
+  {
+   "keyword": "hyundai tucson inspiration",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprdv2ag7fgh102i2mt7"
+  },
+  {
+   "keyword": "какие машины ездят на газе",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprogevfkp8brl0m99pf"
+  },
+  {
+   "keyword": "киа сид или форд фокус 3",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr6um848621vbgte4ks"
+  },
+  {
+   "keyword": "uss kyushu на карте",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprbsna95h4u39fdlc5l"
+  },
+  {
+   "keyword": "киа сид или форд фокус",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprvcpusprrvmp69oecs"
+  },
+  {
+   "keyword": "кия из кореи под заказ",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprr5hi6ah3ipucoma8g"
+  },
+  {
+   "keyword": "машины на газе",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprqsmmlouujc4ilnvmn"
+  },
+  {
+   "keyword": "модели део",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprrtiu1iq42haoifi5g"
+  },
+  {
+   "keyword": "vw jetta 1.5 tsi",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr6re2pv04equm0v4ml"
+  },
+  {
+   "keyword": "какие машины на газу с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprq4jnljdshajq7ek9h"
+  },
+  {
+   "keyword": "k5 1.6 turbo",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprmgttr1cv58q8l0jdm"
+  },
+  {
+   "keyword": "kia k5 1.6 turbo",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr533kk22fa4lm5n3hv"
+  },
+  {
+   "keyword": "kia morning gt line",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprmrj80mi68l56avo6g"
+  },
+  {
+   "keyword": "taa chubu где находится",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr4plu4oc9g96k5208p"
+  },
+  {
+   "keyword": "машины из кореи б у цена",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr2bn65n8b3b412te4m"
+  },
+  {
+   "keyword": "растаможка из японии",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprbm0b1e6pttdh73rb5"
+  },
+  {
+   "keyword": "сайты авто в корее",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr8oscsnh2c8ns6qiq9"
+  },
+  {
+   "keyword": "авто на пропане с завода",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprtchfd764iaqp0ccru"
+  },
+  {
+   "keyword": "дизельный авто из кореи",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprse8n9nbb44lmkfdtg"
+  },
+  {
+   "keyword": "gls500",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr88oe6cbumsn9kb5b1"
+  },
+  {
+   "keyword": "hyundai avante lpi",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr5soflplclct4opitc"
+  },
+  {
+   "keyword": "jaguar xf 25t",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr0rkaf55jg459cc57i"
+  },
+  {
+   "keyword": "taa hyogo где находится",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprjtthp02t4bj5h5ri7"
+  },
+  {
+   "keyword": "taa hyogo на карте",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprgjllse9e49uq78lv8"
+  },
+  {
+   "keyword": "volkswagen jetta 1.5 tsi",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr1vqqlaqf8duasncs9"
+  },
+  {
+   "keyword": "маленькая kia",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spronju31od8g5q8k3d2"
+  },
+  {
+   "keyword": "маленькая киа машина",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprlq77o74m7h2m4q2lk"
+  },
+  {
+   "keyword": "хюндай туксон 1.6 дизель",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr93tqc3qi4vatabpc6"
+  },
+  {
+   "keyword": "машины из кореи на газу",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprqt325peblin4j4idj"
+  },
+  {
+   "keyword": "да",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprkd20l6ss5f11q6l91"
+  },
+  {
+   "keyword": "cla45",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "spr9g7ndp6nsvk3smcel"
+  },
+  {
+   "keyword": "sonata the edge",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprle61oq1v30ojlkljq"
+  },
+  {
+   "keyword": "taa kinki где находится",
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "operationId": "sprpi4ngkfb10etfl7fc"
+  }
+ ],
+ "submittedAtMsk": "2026-12-04T04:56:58.480467",
+ "carried": {}
+}
