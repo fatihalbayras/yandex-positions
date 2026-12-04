@@ -1,0 +1,2667 @@
+{
+ "date": "2026-12-04",
+ "region": "75",
+ "site": "japanexpert.ru",
+ "total": 133,
+ "done": 133,
+ "pending": [],
+ "positions": {
+  "daewoo motors": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 95,
+   "top10": [
+    "www.autodoc.ru",
+    "ru.wikipedia.org",
+    "auto.ru",
+    "koleso.ru",
+    "euroauto.ru",
+    "www.daewoo-shop.com",
+    "www.drom.ru",
+    "daewoo-power.ru",
+    "xn--h1ajim.xn--p1ai",
+    "wiki.zr.ru"
+   ]
+  },
+  "киа малолитражка": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 98,
+   "top10": [
+    "www.kia.ru",
+    "auto.ru",
+    "auto.drom.ru",
+    "www.avito.ru",
+    "yandex.ru",
+    "ru.wikipedia.org",
+    "auto.mail.ru",
+    "www.avtogermes.ru",
+    "adom.ru",
+    "rutube.ru"
+   ]
+  },
+  "polestar 2 price": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 49,
+   "url": "https://japanexpert.ru/avto-iz-kitaya/polestar/2/",
+   "inTop100": true,
+   "foundDocs": 94,
+   "top10": [
+    "yandex.ru",
+    "auto.ru",
+    "jptrade.ru",
+    "www.avito.ru",
+    "carskorea.shop",
+    "auto.drom.ru",
+    "encarrus.ru",
+    "importdare.ru",
+    "gogetcar.ru",
+    "plc.auction"
+   ]
+  },
+  "nissan altima price": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 98,
+   "top10": [
+    "auto.ru",
+    "auto.drom.ru",
+    "www.avito.ru",
+    "autosender.ru",
+    "encarrus.ru",
+    "www.farpost.ru",
+    "carskorea.shop",
+    "jptrade.ru",
+    "e-n-cars.ru",
+    "japancar.ru"
+   ]
+  },
+  "корейские площадки по продаже авто": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 94,
+   "url": "https://japanexpert.ru/avto-iz-korei/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "car.encar.com",
+    "carskorea.shop",
+    "korean.sferacar.ru",
+    "m.auctionwini.com",
+    "encarrus.ru",
+    "korea-auto.pro",
+    "www.autowini.com",
+    "encar-russia.ru",
+    "encar.ab-korea.ru",
+    "jpkorea.ru"
+   ]
+  },
+  "карта аукционов японии": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 65,
+   "url": "https://japanexpert.ru/auction/",
+   "inTop100": true,
+   "foundDocs": 98,
+   "top10": [
+    "islandauto.ru",
+    "yandex.ru",
+    "sferacar.ru",
+    "jplife.ru",
+    "ru.aaajapan.com",
+    "ak-opt.ru",
+    "jet-auto.org",
+    "e-motorscorp.com",
+    "batyaprignal.ru",
+    "vtransim.ru"
+   ]
+  },
+  "машины на газу с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 93,
+   "top10": [
+    "auto.ru",
+    "www.lada.ru",
+    "www.autonews.ru",
+    "yandex.ru",
+    "www.avito.ru",
+    "gmt.gazprom.ru",
+    "www.kp.ru",
+    "uralaz.ru",
+    "moskvich.ru",
+    "agnks.com"
+   ]
+  },
+  "киа малолитражки": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.kia.ru",
+    "auto.ru",
+    "www.drom.ru",
+    "www.avito.ru",
+    "ru.wikipedia.org",
+    "auto.mail.ru",
+    "yandex.ru",
+    "adom.ru",
+    "www.avtogermes.ru",
+    "rutube.ru"
+   ]
+  },
+  "дизельные авто из кореи": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 23,
+   "url": "https://japanexpert.ru/avto-iz-korei/?engine_type=%D0%B4%D0%B8%D0%B7%D0%B5%D0%BB%D1%8C",
+   "inTop100": true,
+   "foundDocs": 98,
+   "top10": [
+    "carskorea.shop",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "westmotors.ru",
+    "www.avito.ru",
+    "auto.ru",
+    "vlad-truck.ru",
+    "plc.auction",
+    "autoelysium.ru",
+    "www.drive2.ru"
+   ]
+  },
+  "авто на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 93,
+   "top10": [
+    "www.vtb-leasing.ru",
+    "avtocod.ru",
+    "auto.ru",
+    "yandex.ru",
+    "media.halvacard.ru",
+    "auto.mail.ru",
+    "sberbankins.ru",
+    "t-j.ru",
+    "www.avito.ru",
+    "www.drive2.ru"
+   ]
+  },
+  "авто на газу с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 97,
+   "top10": [
+    "www.lada.ru",
+    "auto.ru",
+    "www.autonews.ru",
+    "www.avito.ru",
+    "dzen.ru",
+    "yandex.ru",
+    "www.kp.ru",
+    "moskvich.ru",
+    "agnks.com",
+    "sport24.ru"
+   ]
+  },
+  "авто на газу из кореи": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 31,
+   "url": "https://japanexpert.ru/avto-iz-korei/?engine_type=%D0%B3%D0%B0%D0%B7",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "www.drive2.ru",
+    "senatcars.ru",
+    "dzen.ru",
+    "kcl-group.ru",
+    "www.avito.ru",
+    "auto.drom.ru",
+    "noharaauto.com",
+    "carskorea.shop"
+   ]
+  },
+  "корейский пикап": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 34,
+   "url": "https://japanexpert.ru/avto-iz-korei/?kuzov=%D0%9F%D0%B8%D0%BA%D0%B0%D0%BF",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "yandex.ru",
+    "auto.ru",
+    "korea.jpstar.ru",
+    "www.avito.ru",
+    "korean.sferacar.ru",
+    "encarrus.ru",
+    "auto.drom.ru",
+    "akira-auto.ru",
+    "carskorea.shop",
+    "vlad-truck.ru"
+   ]
+  },
+  "самый надежный корейский двигатель": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.zr.ru",
+    "dzen.ru",
+    "koreetc.ru",
+    "www.drive2.ru",
+    "xn--80aaagkscw6aak8a.xn--p1ai",
+    "auto.ru",
+    "rg.ru",
+    "vkvideo.ru",
+    "www.ingos.ru",
+    "www.autonews.ru"
+   ]
+  },
+  "корейские пикапы": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 37,
+   "url": "https://japanexpert.ru/avto-iz-korei/?kuzov=%D0%9F%D0%B8%D0%BA%D0%B0%D0%BF",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "auto.ru",
+    "korea.jpstar.ru",
+    "www.avito.ru",
+    "korean.sferacar.ru",
+    "carskorea.shop",
+    "vlad-truck.ru",
+    "akira-auto.ru",
+    "yandex.ru",
+    "encarrus.ru",
+    "regionauto.org"
+   ]
+  },
+  "растаможка автомобиля из японии": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 64,
+   "url": "https://japanexpert.ru/calc/",
+   "inTop100": true,
+   "foundDocs": 95,
+   "top10": [
+    "amgamma.ru",
+    "www.drom.ru",
+    "jpstar.ru",
+    "api.vlb-broker.ru",
+    "starmotors.biz",
+    "ngt-auto.ru",
+    "www.tks.ru",
+    "whitebrokerdv.ru",
+    "importex.pro",
+    "xn--80aaxaicthc3bf1bt6c.xn--p1ai"
+   ]
+  },
+  "hyundai sonata 1.6 turbo проблемы": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "g4ke.ru",
+    "hyundai-info.vercel.app",
+    "kia-optima-forum.ru",
+    "hyundai-com.ru",
+    "yandex.ru",
+    "inycar.ru",
+    "kupit-dvigatel.ru",
+    "www.drive2.ru",
+    "otoba.ru",
+    "dzen.ru"
+   ]
+  },
+  "машины на газу марки": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 98,
+   "top10": [
+    "auto.ru",
+    "gmt.gazprom.ru",
+    "www.avito.ru",
+    "yandex.ru",
+    "www.avtogermes.ru",
+    "dzen.ru",
+    "tr-page.yandex.ru",
+    "elitegas.ru",
+    "gazprom-agnks.ru",
+    "www.autonews.ru"
+   ]
+  },
+  "корейские масла для авто": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 97,
+   "top10": [
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "www.farpost.ru",
+    "vladivostok.euroauto.ru",
+    "nskoil.ru",
+    "www.vseinstrumenti.ru",
+    "oil-city.ru",
+    "koreashop.ru",
+    "www.drive2.ru",
+    "market.yandex.ru"
+   ]
+  },
+  "какие машины ездят на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.avito.ru",
+    "cars.avtocod.ru",
+    "tr-page.yandex.ru",
+    "auto.ru",
+    "media.halvacard.ru",
+    "www.autonews.ru",
+    "auto.mail.ru",
+    "www.drive2.ru",
+    "sberbankins.ru",
+    "www.vtb-leasing.ru"
+   ]
+  },
+  "автомобили на газу с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 94,
+   "top10": [
+    "www.lada.ru",
+    "auto.ru",
+    "moskvich.ru",
+    "www.avito.ru",
+    "yandex.ru",
+    "www.autonews.ru",
+    "dzen.ru",
+    "noharaauto.com",
+    "uralaz.ru",
+    "agnks.com"
+   ]
+  },
+  "корейские машины на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "www.drive2.ru",
+    "www.avito.ru",
+    "noharaauto.com",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "dzen.ru",
+    "asia-pod-klyuch.ru",
+    "abw.by",
+    "auto.drom.ru",
+    "carsvibe.ru"
+   ]
+  },
+  "hyundai на газу с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "dzen.ru",
+    "carsvibe.ru",
+    "limcars.ru",
+    "www.drive2.ru",
+    "yandex.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "abw.by",
+    "www.avito.ru",
+    "vk.ru",
+    "noharaauto.com"
+   ]
+  },
+  "корейские дизельные автомобили": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 43,
+   "url": "https://japanexpert.ru/avto-iz-korei/?engine_type=%D0%B4%D0%B8%D0%B7%D0%B5%D0%BB%D1%8C",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "www.avito.ru",
+    "dzen.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "mycarjp.ru",
+    "batareyka25.ru",
+    "noharaauto.com",
+    "carskorea.shop",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "westmotors.ru"
+   ]
+  },
+  "моторное масло для корейских автомобилей": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 95,
+   "top10": [
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "www.farpost.ru",
+    "koreashop.ru",
+    "www.vseinstrumenti.ru",
+    "vladivostok.euroauto.ru",
+    "www.motul-ishop.ru",
+    "www.shinservice.ru",
+    "www.drive2.ru",
+    "yandex.ru"
+   ]
+  },
+  "карта японских аукционов": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 63,
+   "url": "https://japanexpert.ru/auction/",
+   "inTop100": true,
+   "foundDocs": 95,
+   "top10": [
+    "yandex.ru",
+    "islandauto.ru",
+    "jplife.ru",
+    "ru.aaajapan.com",
+    "sferacar.ru",
+    "ak-opt.ru",
+    "jet-auto.org",
+    "batyaprignal.ru",
+    "e-motorscorp.com",
+    "vtransim.ru"
+   ]
+  },
+  "на чем ездят корейцы в южной корее": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "dzen.ru",
+    "www.avito.ru",
+    "kolesa.kz",
+    "podcasts.apple.com",
+    "yandex.ru",
+    "www.youtube.com",
+    "www.drom.ru",
+    "favorit-motors.ru",
+    "kz.kursiv.media",
+    "batareyka25.ru"
+   ]
+  },
+  "масло для корейских авто": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "market.yandex.ru",
+    "www.vseinstrumenti.ru",
+    "koreashop.ru",
+    "www.farpost.ru",
+    "vladivostok.euroauto.ru",
+    "www.motul-ishop.ru",
+    "yandex.ru",
+    "www.autodoc.ru"
+   ]
+  },
+  "какие машины лучше японские или немецкие": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "da-motors-msk.ru",
+    "dzen.ru",
+    "auto.ru",
+    "jpstar.ru",
+    "plc.auction",
+    "www.drive2.ru",
+    "life.ru",
+    "driveclick.cy",
+    "www.wigo.by",
+    "senatcars.ru"
+   ]
+  },
+  "моторное масло из кореи рейтинг лучших": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "dzen.ru",
+    "maslo-wiki.vercel.app",
+    "auto.rambler.ru",
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "www.drive2.ru",
+    "www.kolesa.ru",
+    "vc.ru",
+    "dtf.ru",
+    "auto.ru"
+   ]
+  },
+  "хендай на газу с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "yandex.ru",
+    "www.drive2.ru",
+    "dzen.ru",
+    "abw.by",
+    "auto.ru",
+    "carsvibe.ru",
+    "noharaauto.com",
+    "www.avito.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "asia-pod-klyuch.ru"
+   ]
+  },
+  "киа форд": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "auto.ru",
+    "www.drom.ru",
+    "yandex.ru",
+    "www.avito.ru",
+    "www.zr.ru",
+    "tr-page.yandex.ru",
+    "auto.mail.ru",
+    "westmotors.ru",
+    "dynamica-trade.ru",
+    "www.drive2.ru"
+   ]
+  },
+  "масло для корейских автомобилей": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 99,
+   "top10": [
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "koreashop.ru",
+    "www.farpost.ru",
+    "www.vseinstrumenti.ru",
+    "market.yandex.ru",
+    "intern-market.ru",
+    "vladivostok.euroauto.ru",
+    "yandex.ru",
+    "www.motul-ishop.ru"
+   ]
+  },
+  "какие машины на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.avito.ru",
+    "auto.ru",
+    "cars.avtocod.ru",
+    "gmt.gazprom.ru",
+    "tr-page.yandex.ru",
+    "www.avtogermes.ru",
+    "yandex.ru",
+    "www.autonews.ru",
+    "garant-gaz.ru",
+    "www.drive2.ru"
+   ]
+  },
+  "дизельные машины из кореи": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 33,
+   "url": "https://japanexpert.ru/avto-iz-korei/?engine_type=%D0%B4%D0%B8%D0%B7%D0%B5%D0%BB%D1%8C",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "carskorea.shop",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "auto.ru",
+    "www.avito.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "plc.auction",
+    "batareyka25.ru",
+    "vlad-truck.ru",
+    "autoelysium.ru",
+    "encarrus.ru"
+   ]
+  },
+  "машина на газу с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 93,
+   "top10": [
+    "www.lada.ru",
+    "auto.ru",
+    "dzen.ru",
+    "yandex.ru",
+    "agnks.com",
+    "gmt.gazprom.ru",
+    "sport24.ru",
+    "www.autonews.ru",
+    "moskvich.ru",
+    "www.kp.ru"
+   ]
+  },
+  "машина на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 93,
+   "top10": [
+    "www.vtb-leasing.ru",
+    "avtocod.ru",
+    "yandex.ru",
+    "media.halvacard.ru",
+    "auto.mail.ru",
+    "auto.ru",
+    "sberbankins.ru",
+    "www.drive2.ru",
+    "t-j.ru",
+    "ru.wikipedia.org"
+   ]
+  },
+  "kia малолитражка": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 98,
+   "top10": [
+    "auto.ru",
+    "www.kia.ru",
+    "auto.drom.ru",
+    "www.avito.ru",
+    "adom.ru",
+    "ru.wikipedia.org",
+    "yandex.ru",
+    "auto.mail.ru",
+    "rutube.ru",
+    "www.avtogermes.ru"
+   ]
+  },
+  "киа маленькие модели": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.kia.ru",
+    "auto.ru",
+    "auto.drom.ru",
+    "yandex.ru",
+    "www.avito.ru",
+    "ru.wikipedia.org",
+    "www.avtogermes.ru",
+    "auto.mail.ru",
+    "avantaauto.ru",
+    "rutube.ru"
+   ]
+  },
+  "jetta 1.5 tsi": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "www.avito.ru",
+    "carskorea.shop",
+    "jpkorea.ru",
+    "av.by",
+    "autoreview.ru",
+    "inycar.ru",
+    "autosender.ru",
+    "romanscars.ru"
+   ]
+  },
+  "дизельные корейские авто": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "www.avito.ru",
+    "dzen.ru",
+    "mycarjp.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "carskorea.shop",
+    "batareyka25.ru",
+    "westmotors.ru",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "www.drive2.ru"
+   ]
+  },
+  "корейские автомобили на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 39,
+   "url": "https://japanexpert.ru/avto-iz-korei/?engine_type=%D0%B1%D0%B5%D0%BD%D0%B7%D0%B8%D0%BD%2F%D0%B3%D0%B0%D0%B7",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "www.drive2.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "www.avito.ru",
+    "noharaauto.com",
+    "dzen.ru",
+    "asia-pod-klyuch.ru",
+    "abw.by",
+    "auto.drom.ru",
+    "carsvibe.ru"
+   ]
+  },
+  "caa chubu на карте": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 49,
+   "url": "https://japanexpert.ru/blog/obzor-avtomobilnyh-aukcionov-yaponii.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "yandex.ru",
+    "batyaprignal.ru",
+    "islandauto.ru",
+    "vtransim.ru",
+    "sferacar.ru",
+    "jet-auto.org",
+    "ak-opt.ru",
+    "jplife.ru",
+    "jptrade.ru",
+    "reelauto.ru"
+   ]
+  },
+  "kia sportage lpg": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "carskorea.shop",
+    "www.avito.ru",
+    "noharaauto.com",
+    "auto.ru",
+    "asia-pod-klyuch.ru",
+    "limcars.ru",
+    "www.drive2.ru",
+    "autoreview.ru",
+    "encarrus.ru"
+   ]
+  },
+  "японские или немецкие автомобили что лучше": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "da-motors-msk.ru",
+    "jpstar.ru",
+    "driveclick.cy",
+    "auto.ru",
+    "dzen.ru",
+    "life.ru",
+    "www.drive2.ru",
+    "rg.ru",
+    "www.wigo.by",
+    "plc.auction"
+   ]
+  },
+  "машины на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 95,
+   "top10": [
+    "www.vtb-leasing.ru",
+    "avtocod.ru",
+    "media.halvacard.ru",
+    "auto.ru",
+    "auto.mail.ru",
+    "sberbankins.ru",
+    "t-j.ru",
+    "auto.drom.ru",
+    "www.drive2.ru",
+    "ru.wikipedia.org"
+   ]
+  },
+  "форд фокус или киа сид": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "www.zr.ru",
+    "www.drive2.ru",
+    "auto.mail.ru",
+    "dss-g.ru",
+    "autoboom.co.il",
+    "autoreview.ru",
+    "car.ms",
+    "abw.by"
+   ]
+  },
+  "кабриолет из кореи": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "encarrus.ru",
+    "www.drive2.ru",
+    "korean.sferacar.ru",
+    "westmotors.ru",
+    "mikado-auto.ru",
+    "yandex.ru",
+    "carskorea.shop",
+    "www.avito.ru",
+    "plc.auction",
+    "ngt-auto.ru"
+   ]
+  },
+  "авто с заводским гбо": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "www.avito.ru",
+    "www.drive2.ru",
+    "www.autonews.ru",
+    "www.lada.ru",
+    "agnks.com",
+    "abw.by",
+    "noharaauto.com",
+    "elitegas.ru",
+    "sport24.ru"
+   ]
+  },
+  "авто с гбо с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "auto.ru",
+    "www.autonews.ru",
+    "www.lada.ru",
+    "moskvich.ru",
+    "yandex.ru",
+    "www.avito.ru",
+    "agnks.com",
+    "www.kp.ru",
+    "sport24.ru",
+    "noharaauto.com"
+   ]
+  },
+  "автомобиль": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 91,
+   "top10": [
+    "auto.drom.ru",
+    "auto.ru",
+    "ru.wikipedia.org",
+    "www.avito.ru",
+    "znanierussia.ru",
+    "market.yandex.ru",
+    "auto.mail.ru",
+    "quto.ru",
+    "megamarket.ru",
+    "www.ozon.ru"
+   ]
+  },
+  "почему японские машины надежные": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drive2.ru",
+    "dzen.ru",
+    "onteco.ru",
+    "china.sferacar.ru",
+    "favorit-motors.ru",
+    "senatcars.ru",
+    "avtocod.ru",
+    "www.vesti.ru",
+    "jpstar.ru",
+    "mado.group"
+   ]
+  },
+  "kia k5 1.6 turbo характеристики": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "www.avito.ru",
+    "korean.sferacar.ru",
+    "av.by",
+    "quto.ru",
+    "www.youtube.com",
+    "inycar.ru",
+    "azway.ru"
+   ]
+  },
+  "дизельные автомобили из кореи": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 62,
+   "url": "https://japanexpert.ru/avto-iz-korei/",
+   "inTop100": true,
+   "foundDocs": 99,
+   "top10": [
+    "carskorea.shop",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "westmotors.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "www.avito.ru",
+    "auto.ru",
+    "plc.auction",
+    "vlad-truck.ru",
+    "autoelysium.ru",
+    "azway.ru"
+   ]
+  },
+  "малолитражка киа": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 97,
+   "top10": [
+    "yandex.ru",
+    "www.kia.ru",
+    "auto.ru",
+    "www.avito.ru",
+    "www.drom.ru",
+    "ru.wikipedia.org",
+    "www.avtogermes.ru",
+    "rutube.ru",
+    "auto.mail.ru",
+    "adom.ru"
+   ]
+  },
+  "пикап корейский": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 33,
+   "url": "https://japanexpert.ru/avto-iz-korei/?kuzov=%D0%9F%D0%B8%D0%BA%D0%B0%D0%BF",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "www.avito.ru",
+    "korea.jpstar.ru",
+    "encarrus.ru",
+    "carskorea.shop",
+    "regionauto.org",
+    "korean.sferacar.ru",
+    "vlad-truck.ru",
+    "vladivostok.drom.ru",
+    "korea.estransit.ru"
+   ]
+  },
+  "taa tohoku на карте": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 54,
+   "url": "https://japanexpert.ru/auction/",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "islandauto.ru",
+    "batyaprignal.ru",
+    "sferacar.ru",
+    "yandex.ru",
+    "yandex.ru",
+    "jplife.ru",
+    "jet-auto.org",
+    "senatcars.ru",
+    "vtransim.ru",
+    "ak-opt.ru"
+   ]
+  },
+  "arai bayside где находится": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 96,
+   "url": "https://japanexpert.ru/stat/",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "batyaprignal.ru",
+    "www.araiaa.jp",
+    "yandex.ru",
+    "jctrek.ru",
+    "sferacar.ru",
+    "vtransim.ru",
+    "islandauto.ru",
+    "tonari-japan.ru",
+    "jet-auto.org",
+    "sempermoto.ru"
+   ]
+  },
+  "авто на газу с завода купить": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 97,
+   "top10": [
+    "www.avito.ru",
+    "www.lada.ru",
+    "www.autonews.ru",
+    "atc-avto.ru",
+    "moskvich.ru",
+    "auto.drom.ru",
+    "auto.ru",
+    "www.avtogermes.ru",
+    "elitegas.ru",
+    "www.drive2.ru"
+   ]
+  },
+  "масло корейское автомобильное": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.ozon.ru",
+    "www.wildberries.ru",
+    "rossko.ru",
+    "www.vseinstrumenti.ru",
+    "www.farpost.ru",
+    "yandex.ru",
+    "market.yandex.ru",
+    "vladivostok.euroauto.ru",
+    "hyperauto.ru",
+    "nskoil.ru"
+   ]
+  },
+  "маленькие машины киа": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 99,
+   "top10": [
+    "auto.ru",
+    "www.kia.ru",
+    "auto.drom.ru",
+    "www.avito.ru",
+    "ru.wikipedia.org",
+    "dzen.ru",
+    "cars.avtocod.ru",
+    "rutube.ru",
+    "yandex.ru",
+    "www.avtogermes.ru"
+   ]
+  },
+  "06 42984530": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.tellows.it",
+    "autosender.ru",
+    "www.wildberries.ru",
+    "avtozakazkorea.ru",
+    "www.newsvl.ru",
+    "baza.drom.ru",
+    "www.farpost.ru",
+    "akira-auto.ru",
+    "worldautoimport.ru",
+    "vl.etagi.com"
+   ]
+  },
+  "японский автопроизводитель": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 98,
+   "top10": [
+    "auto.ru",
+    "ru.wikipedia.org",
+    "koleso.ru",
+    "yandex.ru",
+    "tokidoki.su",
+    "www.avito.ru",
+    "bravomotorrs.com",
+    "rad-star.ru",
+    "jpstar.ru",
+    "sferacar.ru"
+   ]
+  },
+  "корейские авто на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 39,
+   "url": "https://japanexpert.ru/avto-iz-korei/?engine_type=%D0%B1%D0%B5%D0%BD%D0%B7%D0%B8%D0%BD%2F%D0%B3%D0%B0%D0%B7",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "www.drive2.ru",
+    "www.avito.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "noharaauto.com",
+    "korean.sferacar.ru",
+    "senatcars.ru",
+    "asia-pod-klyuch.ru",
+    "gazomarket.ru",
+    "auto.drom.ru"
+   ]
+  },
+  "39917636": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 67,
+   "top10": [
+    "izap24.kz",
+    "cars.autopartner.by",
+    "carcheck.by",
+    "www.ebay.co.uk",
+    "import-motor.com",
+    "www.livemaster.by",
+    "b2bhint.com",
+    "www.arabam.com",
+    "www.ncbi.nlm.nih.gov",
+    "checkcar.kz"
+   ]
+  },
+  "лучшие корейские моторные масла": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "dzen.ru",
+    "www.ozon.ru",
+    "maslo-wiki.vercel.app",
+    "www.drive2.ru",
+    "auto.rambler.ru",
+    "rutube.ru",
+    "www.mersmotors.ru",
+    "5koleso.ru",
+    "www.avtovzglyad.ru",
+    "www.wildberries.ru"
+   ]
+  },
+  "taa kinki на карте": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 53,
+   "url": "https://japanexpert.ru/auction/",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "yandex.ru",
+    "islandauto.ru",
+    "batyaprignal.ru",
+    "sferacar.ru",
+    "dzen.ru",
+    "tokai-auto.ru",
+    "www.drive2.ru",
+    "www.donnews.ru",
+    "ak-opt.ru",
+    "jet-auto.org"
+   ]
+  },
+  "киа малолитражка модельный ряд": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "auto.ru",
+    "www.kia.ru",
+    "www.avito.ru",
+    "yandex.ru",
+    "www.drom.ru",
+    "auto.mail.ru",
+    "quto.ru",
+    "kia.com.kz",
+    "tr-page.yandex.ru",
+    "abw.by"
+   ]
+  },
+  "машины с заводским гбо": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "www.avito.ru",
+    "www.autonews.ru",
+    "www.drive2.ru",
+    "agnks.com",
+    "dzen.ru",
+    "noharaauto.com",
+    "abw.by",
+    "www.lada.ru",
+    "elitegas.ru"
+   ]
+  },
+  "kia ceed или ford focus": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 96,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "www.zr.ru",
+    "www.drive2.ru",
+    "auto.mail.ru",
+    "autoreview.ru",
+    "car.ms",
+    "dss-g.ru",
+    "master-kia.vercel.app",
+    "autoboom.co.il"
+   ]
+  },
+  "\"wbs3u910xh5g42983\"": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 7,
+   "top10": [
+    "import-motor.com",
+    "cars.autopartner.by",
+    "avtokorea.by",
+    "kmgexport.com",
+    "prigonim.by",
+    "carcheck.by",
+    "emavto.by"
+   ]
+  },
+  "корейские авто на газу с завода отзывы": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 97,
+   "top10": [
+    "www.drive2.ru",
+    "dzen.ru",
+    "inycar.ru",
+    "abw.by",
+    "asia-pod-klyuch.ru",
+    "auto.ru",
+    "onlinebrest.by",
+    "noharaauto.com",
+    "m.vkvideo.ru",
+    "www.youtube.com"
+   ]
+  },
+  "uss jaa где находится": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 35,
+   "url": "https://japanexpert.ru/blog/obzor-avtomobilnyh-aukcionov-yaponii.html",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "auto.mysakura.ru",
+    "yandex.ru",
+    "jplife.ru",
+    "batyaprignal.ru",
+    "sferacar.ru",
+    "dzen.ru",
+    "tonari-japan.ru",
+    "japanexport55.ru",
+    "japautobuy.ru",
+    "www.donnews.ru"
+   ]
+  },
+  "киа маленькие машины": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.kia.ru",
+    "auto.ru",
+    "auto.drom.ru",
+    "www.avito.ru",
+    "ru.wikipedia.org",
+    "kia-sumotori-auto.ru",
+    "www.sravni.ru",
+    "auto.mail.ru",
+    "yandex.ru",
+    "rutube.ru"
+   ]
+  },
+  "uss haa kobe на карте": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 30,
+   "url": "https://japanexpert.ru/blog/obzor-avtomobilnyh-aukcionov-yaponii.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "batyaprignal.ru",
+    "islandauto.ru",
+    "sferacar.ru",
+    "www.donnews.ru",
+    "vtransim.ru",
+    "www.drive2.ru",
+    "jplife.ru",
+    "jet-auto.org",
+    "dzen.ru",
+    "reelauto.ru"
+   ]
+  },
+  "kia sportage 2.0 lpg": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 99,
+   "top10": [
+    "www.drom.ru",
+    "carskorea.shop",
+    "www.avito.ru",
+    "noharaauto.com",
+    "limcars.ru",
+    "rutube.ru",
+    "auto.ru",
+    "azway.ru",
+    "asia-pod-klyuch.ru",
+    "av.by"
+   ]
+  },
+  "хюндай на газу с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.drive2.ru",
+    "abw.by",
+    "auto.ru",
+    "www.avito.ru",
+    "yandex.ru",
+    "dzen.ru",
+    "dzen.ru",
+    "noharaauto.com",
+    "carsvibe.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai"
+   ]
+  },
+  "машины с завода на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 93,
+   "top10": [
+    "auto.ru",
+    "www.lada.ru",
+    "www.autonews.ru",
+    "www.avito.ru",
+    "gmt.gazprom.ru",
+    "www.kp.ru",
+    "sport24.ru",
+    "agnks.com",
+    "dzen.ru",
+    "noharaauto.com"
+   ]
+  },
+  "моторное масло корейского производства рейтинг лучших": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.ozon.ru",
+    "dzen.ru",
+    "www.drive2.ru",
+    "auto.rambler.ru",
+    "maslo-wiki.vercel.app",
+    "www.wildberries.ru",
+    "www.mersmotors.ru",
+    "www.avtovzglyad.ru",
+    "vc.ru",
+    "auto.ru"
+   ]
+  },
+  "audi a6 35 tdi": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "carskorea.shop",
+    "av.by",
+    "www.ultimatespecs.com",
+    "carexpert.ru",
+    "www.avito.ru",
+    "quto.ru",
+    "www.auto-data.net",
+    "autosender.ru"
+   ]
+  },
+  "корейские пикапы фото": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 36,
+   "url": "https://japanexpert.ru/avto-iz-korei/?kuzov=%D0%9F%D0%B8%D0%BA%D0%B0%D0%BF",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "yandex.ru",
+    "auto.ru",
+    "korea.jpstar.ru",
+    "www.avito.ru",
+    "korean.sferacar.ru",
+    "auto.drom.ru",
+    "carskorea.shop",
+    "encarrus.ru",
+    "auto.ironhorse.ru",
+    "vlad-truck.ru"
+   ]
+  },
+  "2.0 lpg": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "noharaauto.com",
+    "carskorea.shop",
+    "asia-pod-klyuch.ru",
+    "www.avito.ru",
+    "limcars.ru",
+    "azway.ru",
+    "koreacars.me",
+    "auto.ru",
+    "dzen.ru"
+   ]
+  },
+  "sportage lpg": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "carskorea.shop",
+    "www.avito.ru",
+    "auto.ru",
+    "noharaauto.com",
+    "limcars.ru",
+    "trust-encar.ru",
+    "encarrus.ru",
+    "rutube.ru",
+    "asia-pod-klyuch.ru"
+   ]
+  },
+  "kia sportage lpg 2.0": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "carskorea.shop",
+    "www.avito.ru",
+    "noharaauto.com",
+    "limcars.ru",
+    "trust-encar.ru",
+    "rutube.ru",
+    "encarrus.ru",
+    "korean.sferacar.ru",
+    "asia-pod-klyuch.ru"
+   ]
+  },
+  "лексус немец или японец": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "tr-page.yandex.ru",
+    "skad.ru",
+    "crossdrive.vercel.app",
+    "otvet.mail.ru",
+    "web.archive.org",
+    "auto.ru",
+    "www.avito.ru",
+    "kz.kursiv.media",
+    "koleso.ru",
+    "ru.ruwiki.ru"
+   ]
+  },
+  "газовые машины": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 95,
+   "top10": [
+    "gmenergo.ru",
+    "rostec.ru",
+    "yartpp.ru",
+    "www.rusprofile.ru",
+    "yandex.ru",
+    "uralaz.ru",
+    "auto.drom.ru",
+    "media.halvacard.ru",
+    "tr-page.yandex.ru",
+    "dzen.ru"
+   ]
+  },
+  "\"16오8271\" bmw m4": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 99,
+   "top10": [
+    "www.ozon.ru",
+    "vk.ru",
+    "bid.cars",
+    "auto.ru",
+    "www.avito.ru",
+    "www.drive2.ru",
+    "izap24.ru",
+    "www.farpost.ru",
+    "www.allcarz.ru",
+    "carskorea.shop"
+   ]
+  },
+  "uss nagoya на карте": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 42,
+   "url": "https://japanexpert.ru/blog/obzor-avtomobilnyh-aukcionov-yaponii.html",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "yandex.ru",
+    "islandauto.ru",
+    "sferacar.ru",
+    "batyaprignal.ru",
+    "jplife.ru",
+    "jet-auto.org",
+    "jptrade.ru",
+    "ak-opt.ru",
+    "senatcars.ru",
+    "vtransim.ru"
+   ]
+  },
+  "kia k5 1.7 diesel": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 73,
+   "url": "https://japanexpert.ru/avto-iz-korei/kia/k5/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "www.avito.ru",
+    "auto.ru",
+    "carskorea.shop",
+    "www.drive2.ru",
+    "ru.wikipedia.org",
+    "jpkorea.ru",
+    "autosender.ru",
+    "romanscars.ru",
+    "www.zr.ru"
+   ]
+  },
+  "тойота немец или японец": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 94,
+   "top10": [
+    "da-motors-msk.ru",
+    "www.zr.ru",
+    "dzen.ru",
+    "jpstar.ru",
+    "rg.ru",
+    "www.drive2.ru",
+    "life.ru",
+    "abw.by",
+    "auto.ru",
+    "avto-blogger.ru"
+   ]
+  },
+  "что лучше форд фокус или киа сид": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "www.zr.ru",
+    "www.drive2.ru",
+    "auto.mail.ru",
+    "dss-g.ru",
+    "autoboom.co.il",
+    "car.ms",
+    "abw.by",
+    "autoreview.ru"
+   ]
+  },
+  "малолитражки киа": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.kia.ru",
+    "auto.ru",
+    "www.drom.ru",
+    "www.avito.ru",
+    "ru.wikipedia.org",
+    "yandex.ru",
+    "dzen.ru",
+    "xn--h1ajim.xn--p1ai",
+    "www.drive2.ru",
+    "auto.mail.ru"
+   ]
+  },
+  "hyundai avante 1.6 turbo": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "vkvideo.ru",
+    "auto.ru",
+    "yandex.ru",
+    "carskorea.shop",
+    "asia-pod-klyuch.ru",
+    "korean.sferacar.ru",
+    "www.youtube.com",
+    "www.avito.ru",
+    "www.drive2.ru"
+   ]
+  },
+  "как получить сбктс на автомобиль из кореи": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 92,
+   "top10": [
+    "epts-operator.ru",
+    "xn--80aaagkscw6aak8a.xn--p1ai",
+    "tdkpk.ru",
+    "fts-service.ru",
+    "auto.ru",
+    "carexkorea.ru",
+    "autohubexport.com",
+    "encarrus.ru",
+    "sbkts.sfcars.ru",
+    "auto-import-rating.ru"
+   ]
+  },
+  "киа маленькая модель": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "auto.ru",
+    "yandex.ru",
+    "www.kia.ru",
+    "auto.drom.ru",
+    "www.avito.ru",
+    "ru.wikipedia.org",
+    "kia-major.ru",
+    "www.avtogermes.ru",
+    "www.pragmaticar.ru",
+    "xn--h1ajim.xn--p1ai"
+   ]
+  },
+  "сколько стоит русификация авто из кореи": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 90,
+   "top10": [
+    "vladivostok.fastmb.ru",
+    "www.avito.ru",
+    "importdare.ru",
+    "autoin25.ru",
+    "www.farpost.ru",
+    "dzen.ru",
+    "vladivostok.rusifix.ru",
+    "autoprofiasia.ru",
+    "mmbrussia.ru",
+    "www.drive2.ru"
+   ]
+  },
+  "genesis g70 price": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 46,
+   "url": "https://japanexpert.ru/avto-iz-kitaya/genesis/g70/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "auto.ru",
+    "www.avito.ru",
+    "encarrus.ru",
+    "carskorea.shop",
+    "autosender.ru",
+    "genesis-avilon.ru",
+    "sberauto.com",
+    "koreacars.me",
+    "jpkorea.ru"
+   ]
+  },
+  "растаможка с кореи в россию": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 96,
+   "top10": [
+    "amgamma.ru",
+    "www.drom.ru",
+    "baikalvl.ru",
+    "jpstar.ru",
+    "api.vlb-broker.ru",
+    "encarrus.ru",
+    "export-motors.com",
+    "www.tks.ru",
+    "korean.sferacar.ru",
+    "vc.ru"
+   ]
+  },
+  "авто из кореи на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 31,
+   "url": "https://japanexpert.ru/avto-iz-korei/?engine_type=%D0%B3%D0%B0%D0%B7",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.drive2.ru",
+    "auto.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "www.avito.ru",
+    "dzen.ru",
+    "korean.sferacar.ru",
+    "senatcars.ru",
+    "asiaavto.pro",
+    "noharaauto.com",
+    "carskorea.shop"
+   ]
+  },
+  "hyundai tucson inspiration": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 99,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "encarrus.ru",
+    "carscom.ru",
+    "www.youtube.com",
+    "noharaauto.com",
+    "trust-encar.ru",
+    "ngt-auto.ru",
+    "severdv.online",
+    "limcars.ru"
+   ]
+  },
+  "автомобили с заводским гбо": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.avito.ru",
+    "auto.ru",
+    "www.drive2.ru",
+    "www.autonews.ru",
+    "agnks.com",
+    "5koleso.ru",
+    "elitegas.ru",
+    "www.lada.ru",
+    "abw.by",
+    "noharaauto.com"
+   ]
+  },
+  "какие машины ездят на газе": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "cars.avtocod.ru",
+    "auto.ru",
+    "www.avito.ru",
+    "tr-page.yandex.ru",
+    "sberbankins.ru",
+    "www.autonews.ru",
+    "media.halvacard.ru",
+    "www.digitronicgas.ru",
+    "www.vtb-leasing.ru",
+    "t-j.ru"
+   ]
+  },
+  "киа сид или форд фокус 3": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drive2.ru",
+    "www.drom.ru",
+    "www.zr.ru",
+    "auto.ru",
+    "dss-g.ru",
+    "auto.mail.ru",
+    "kia-ceed.net",
+    "autotest.pro",
+    "vk.ru",
+    "autoboom.co.il"
+   ]
+  },
+  "uss kyushu на карте": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 53,
+   "url": "https://japanexpert.ru/blog/obzor-avtomobilnyh-aukcionov-yaponii.html",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "yandex.ru",
+    "yandex.ru",
+    "islandauto.ru",
+    "batyaprignal.ru",
+    "sferacar.ru",
+    "tokai-auto.ru",
+    "jplife.ru",
+    "jet-auto.org",
+    "senatcars.ru",
+    "reelauto.ru"
+   ]
+  },
+  "киа сид или форд фокус": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "www.zr.ru",
+    "www.drive2.ru",
+    "auto.mail.ru",
+    "dss-g.ru",
+    "autoboom.co.il",
+    "autoreview.ru",
+    "abw.by",
+    "car.ms"
+   ]
+  },
+  "кия из кореи под заказ": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 50,
+   "url": "https://japanexpert.ru/avto-iz-korei/kia/k8/",
+   "inTop100": true,
+   "foundDocs": 99,
+   "top10": [
+    "encarrus.ru",
+    "auto.drom.ru",
+    "carskorea.shop",
+    "koreacars.me",
+    "jpkorea.ru",
+    "autosender.ru",
+    "dss-g.com",
+    "regionauto.org",
+    "bravomotorrs.com",
+    "korex-auto.com"
+   ]
+  },
+  "машины на газе": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 96,
+   "top10": [
+    "www.vtb-leasing.ru",
+    "avtocod.ru",
+    "media.halvacard.ru",
+    "auto.mail.ru",
+    "auto.ru",
+    "sberbankins.ru",
+    "ru.wikipedia.org",
+    "www.avito.ru",
+    "www.lada.ru",
+    "t-j.ru"
+   ]
+  },
+  "модели део": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 70,
+   "url": "https://japanexpert.ru/avto-iz-korei/daewoo/damas/",
+   "inTop100": true,
+   "foundDocs": 98,
+   "top10": [
+    "auto.ru",
+    "yandex.ru",
+    "www.drom.ru",
+    "www.avito.ru",
+    "tr-page.yandex.ru",
+    "auto.mail.ru",
+    "quto.ru",
+    "abw.by",
+    "bycars.ru",
+    "carsweek.ru"
+   ]
+  },
+  "vw jetta 1.5 tsi": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 99,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "www.avito.ru",
+    "inycar.ru",
+    "autoreview.ru",
+    "carskorea.shop",
+    "autosender.ru",
+    "rutube.ru",
+    "www.drive2.ru",
+    "fastestlaps.com"
+   ]
+  },
+  "k5 1.6 turbo": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "inycar.ru",
+    "www.drive2.ru",
+    "auto.ru",
+    "carskorea.shop",
+    "www.avito.ru",
+    "rutube.ru",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "korean.sferacar.ru",
+    "xn--90anbmbbnbp0k.xn--p1ai"
+   ]
+  },
+  "какие машины на газу с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.autonews.ru",
+    "auto.ru",
+    "gmt.gazprom.ru",
+    "yandex.ru",
+    "www.lada.ru",
+    "www.avito.ru",
+    "cars.avtocod.ru",
+    "dzen.ru",
+    "elitegas.ru",
+    "1gai.ru"
+   ]
+  },
+  "kia k5 1.6 turbo": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "inycar.ru",
+    "auto.ru",
+    "www.youtube.com",
+    "carskorea.shop",
+    "www.avito.ru",
+    "korean.sferacar.ru",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "www.drive2.ru",
+    "rutube.ru"
+   ]
+  },
+  "kia morning gt line": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.drom.ru",
+    "limcars.ru",
+    "encarrus.ru",
+    "yandex.ru",
+    "www.zr.ru",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "galaxytransit.ru",
+    "www.avito.ru",
+    "carscom.ru",
+    "ngt-auto.ru"
+   ]
+  },
+  "taa chubu где находится": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 56,
+   "url": "https://japanexpert.ru/blog/obzor-avtomobilnyh-aukcionov-yaponii.html",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "yandex.ru",
+    "batyaprignal.ru",
+    "sferacar.ru",
+    "yandex.ru",
+    "jctrek.ru",
+    "kimuracars.com",
+    "jet-auto.org",
+    "vc.ru",
+    "yume-auto.ru",
+    "islandauto.ru"
+   ]
+  },
+  "сайты авто в корее": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 99,
+   "top10": [
+    "car.encar.com",
+    "www.autowini.com",
+    "m.auctionwini.com",
+    "carskorea.shop",
+    "encarrus.ru",
+    "korean.sferacar.ru",
+    "www.kcar.com",
+    "m.lotte-autoglobal.net",
+    "korex-auto.com",
+    "korea-auto.pro"
+   ]
+  },
+  "растаможка из японии": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 59,
+   "url": "https://japanexpert.ru/calc/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "jpstar.ru",
+    "amgamma.ru",
+    "vlb-broker.ru",
+    "starmotors.biz",
+    "ngt-auto.ru",
+    "atletauto.ru",
+    "whitebrokerdv.ru",
+    "www.tks.ru",
+    "baikalvl.ru"
+   ]
+  },
+  "машины из кореи б у цена": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 40,
+   "url": "https://japanexpert.ru/avto-iz-korei/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "www.avito.ru",
+    "japantransit.ru",
+    "autosender.ru",
+    "jpkorea.ru",
+    "sunrise-auto.ru",
+    "korean.sferacar.ru",
+    "auto.ru",
+    "korex-auto.com",
+    "koreacars.me"
+   ]
+  },
+  "gls500": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 99,
+   "top10": [
+    "auto.ru",
+    "www.drom.ru",
+    "www.avito.ru",
+    "auto.mail.ru",
+    "quto.ru",
+    "www.youtube.com",
+    "www.ileasing.ru",
+    "ru.wikipedia.org",
+    "carexpert.ru",
+    "motor.ru"
+   ]
+  },
+  "дизельный авто из кореи": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 8,
+   "url": "https://japanexpert.ru/avto-iz-korei/?engine_type=%D0%B4%D0%B8%D0%B7%D0%B5%D0%BB%D1%8C",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "carskorea.shop",
+    "xn--80ajmbrnhegd6cwc.xn--p1ai",
+    "westmotors.ru",
+    "plc.auction",
+    "vlad-truck.ru",
+    "autoelysium.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "japanexpert.ru",
+    "www.avito.ru",
+    "auto.ru"
+   ]
+  },
+  "авто на пропане с завода": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 99,
+   "top10": [
+    "www.lada.ru",
+    "auto.ru",
+    "news.drom.ru",
+    "dzen.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "www.avito.ru",
+    "sport24.ru",
+    "www.autonews.ru",
+    "www.drive2.ru",
+    "rg.ru"
+   ]
+  },
+  "hyundai avante lpi": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.drive2.ru",
+    "www.drom.ru",
+    "carskorea.shop",
+    "encarrus.ru",
+    "autoreview.ru",
+    "asia-pod-klyuch.ru",
+    "www.avito.ru",
+    "yandex.ru",
+    "korean.sferacar.ru",
+    "dzen.ru"
+   ]
+  },
+  "jaguar xf 25t": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "www.drom.ru",
+    "www.ultimatespecs.com",
+    "carsweek.ru",
+    "yandex.ru",
+    "av.by",
+    "bid.cars",
+    "www.autotrader.ca",
+    "noharaauto.com",
+    "www.youtube.com",
+    "www.avito.ru"
+   ]
+  },
+  "taa hyogo где находится": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "yandex.ru",
+    "yandex.ru",
+    "tr-page.yandex.ru",
+    "web.archive.org",
+    "batyaprignal.ru",
+    "www.ru.emb-japan.go.jp",
+    "mapcarta.com",
+    "visitjapan.ru",
+    "dzen.ru",
+    "www.google.com"
+   ]
+  },
+  "taa hyogo на карте": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "yandex.ru",
+    "batyaprignal.ru",
+    "yandex.ru",
+    "mapcarta.com",
+    "ru.wikipedia.org",
+    "www.google.com",
+    "www.drom.ru",
+    "jet-auto.org",
+    "dzen.ru",
+    "rutube.ru"
+   ]
+  },
+  "маленькая kia": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 95,
+   "top10": [
+    "www.kia.ru",
+    "yandex.ru",
+    "auto.ru",
+    "auto.drom.ru",
+    "www.avito.ru",
+    "ru.wikipedia.org",
+    "rutube.ru",
+    "auto.mail.ru",
+    "www.avtogermes.ru",
+    "kia-sumotori-auto.ru"
+   ]
+  },
+  "volkswagen jetta 1.5 tsi": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "auto.ru",
+    "www.avito.ru",
+    "autoreview.ru",
+    "inycar.ru",
+    "av.by",
+    "senatcars.ru",
+    "romanscars.ru",
+    "www.drive2.ru",
+    "rutube.ru"
+   ]
+  },
+  "маленькая киа машина": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "yandex.ru",
+    "auto.ru",
+    "www.kia.ru",
+    "auto.drom.ru",
+    "www.avito.ru",
+    "ru.wikipedia.org",
+    "kia-major.ru",
+    "dzen.ru",
+    "rutube.ru",
+    "www.avtogermes.ru"
+   ]
+  },
+  "хюндай туксон 1.6 дизель": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "www.drom.ru",
+    "www.avito.ru",
+    "carskorea.shop",
+    "auto.ru",
+    "noharaauto.com",
+    "dzen.ru",
+    "encarrus.ru",
+    "av.by",
+    "autosender.ru",
+    "quto.ru"
+   ]
+  },
+  "cla45": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 95,
+   "top10": [
+    "auto.ru",
+    "www.avito.ru",
+    "www.mercedes-amg.com",
+    "www.drom.ru",
+    "www.autonews.ru",
+    "yandex.ru",
+    "dzen.ru",
+    "autoreview.ru",
+    "www.drive2.ru",
+    "www.youtube.com"
+   ]
+  },
+  "машины из кореи на газу": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 35,
+   "url": "https://japanexpert.ru/avto-iz-korei/?engine_type=%D0%B3%D0%B0%D0%B7",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.ru",
+    "www.drive2.ru",
+    "www.avito.ru",
+    "dzen.ru",
+    "xn--80abesebhgg1b5b.xn--p1ai",
+    "korean.sferacar.ru",
+    "noharaauto.com",
+    "auto.drom.ru",
+    "autoelysium.ru",
+    "asiaavto.pro"
+   ]
+  },
+  "да": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "market-da.ru",
+    "gramota.ru",
+    "ru.wiktionary.org",
+    "kartaslov.ru",
+    "ru.wikipedia.org",
+    "www.culture.ru",
+    "xn--h1ajim.xn--p1ai",
+    "cyclowiki.org",
+    "ok.ru",
+    "wordhelp.org"
+   ]
+  },
+  "sonata the edge": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "trust-encar.ru",
+    "www.hyundai.com",
+    "clickoncar.ru",
+    "yandex.ru",
+    "www.drom.ru",
+    "limcars.ru",
+    "www.hyundaimotorgroup.com",
+    "www.youtube.com",
+    "www.kolesa.ru",
+    "rutube.ru"
+   ]
+  },
+  "taa kinki где находится": {
+   "tag": "добор-senatcars-google",
+   "source": "base",
+   "position": 51,
+   "url": "https://japanexpert.ru/auction/",
+   "inTop100": true,
+   "foundDocs": 101,
+   "top10": [
+    "batyaprignal.ru",
+    "dzen.ru",
+    "yandex.ru",
+    "jplife.ru",
+    "jctrek.ru",
+    "sferacar.ru",
+    "islandauto.ru",
+    "jet-auto.org",
+    "satauto.ru",
+    "tokai-auto.ru"
+   ]
+  }
+ }
+}
