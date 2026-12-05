@@ -17,6 +17,17 @@ on:
     paths:
       - 'tools/yandex-positions-onlineastrolog/queue/**'
       - 'tools/yandex-positions-onlineastrolog/keywords.txt'
+  # repository_dispatch добавлен 06.12.2026 — без него внешний будильник
+  # cron-job.org (разовая задача на конкретную ночь, см. Poziccii_Search_API.md
+  # §11/§4.4/§11.9) не мог достучаться до этого сайта: событие уходило в репозиторий,
+  # но ни один workflow его не слушал. Найдено после ночи 05→06.12, когда дневная
+  # команда «запусти проверку» не привела к сбору именно по этой причине.
+  repository_dispatch:
+    types: [onlineastrolog-nightly-submit]
+
+concurrency:
+  group: onlineastrolog-submit
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -31,8 +42,12 @@ jobs:
           python-version: '3.12'
       - name: Submit async position requests
         env:
-          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY }}
-          YANDEX_FOLDER_ID: b1g4gqlmtd9mncfea3tk
+          # 06.12.2026: переведено с секрета YANDEX_SEARCH_API_KEY / folder
+          # b1g4gqlmtd9mncfea3tk ("старый общий" аккаунт obedenenie.vl) — он
+          # сломан (падает на первом запросе, 0 операций), см. Poziccii_Search_API.md
+          # §11.8. Рабочий аккаунт на эту дату — rf-konsalt.
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
+          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
           YP_REGION: '213'
           YP_SITE: 'onlineastrolog.ru'
         run: python tools/yandex-positions-onlineastrolog/positions.py submit
@@ -51,8 +66,8 @@ jobs:
       - name: Collect results (parallel, early grab)
         if: always()
         env:
-          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY }}
-          YANDEX_FOLDER_ID: b1g4gqlmtd9mncfea3tk
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
+          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
           YP_REGION: '213'
           YP_SITE: 'onlineastrolog.ru'
         run: python tools/yandex-positions-onlineastrolog/collect_parallel.py
