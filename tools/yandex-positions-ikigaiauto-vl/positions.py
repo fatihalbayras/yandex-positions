@@ -211,7 +211,7 @@ def submit():
                     "page": 0,
                 },
                 "groupSpec": {
-                    "groupMode": "GROUP_MODE_FLAT",
+                    "groupMode": "GROUP_MODE_DEEP",
                     "groupsOnPage": GROUPS_ON_PAGE,
                     "docsInGroup": 1,
                 },
@@ -280,7 +280,6 @@ def collect(date: str | None = None):
                  "site": SITE_MARKER, "total": 0, "done": 0, "pending": [],
                  "positions": {}})
     results = out["positions"]
-    carry_forward(state, results)
     pending = []
     for i, op in enumerate(state["operations"], 1):
         if op["keyword"] in results:
@@ -325,6 +324,7 @@ def collect(date: str | None = None):
             (RESULTS_DIR / f"{state['date']}.json").write_text(
                 json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
         time.sleep(0.2)
+    carry_forward(state, results)
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     out.update({
         "total": state_total(state),
@@ -344,7 +344,7 @@ def sync_one(query: str):
     """ДОРОГАЯ разовая проверка (0.49 руб) — только для отладки парсинга."""
     body = {
         "query": {"searchType": "SEARCH_TYPE_RU", "queryText": query, "page": 0},
-        "groupSpec": {"groupMode": "GROUP_MODE_FLAT", "groupsOnPage": GROUPS_ON_PAGE,
+        "groupSpec": {"groupMode": "GROUP_MODE_DEEP", "groupsOnPage": GROUPS_ON_PAGE,
                       "docsInGroup": 1},
         "region": REGION, "folderId": FOLDER_ID, "responseFormat": "FORMAT_XML",
     }
