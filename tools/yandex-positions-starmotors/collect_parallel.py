@@ -80,6 +80,12 @@ def main():
     # настоящий свежий ответ от API успевает попасть в тот же словарь -- и
     # свежий ответ (уже оплаченный) теряется, потому что "if kw in results"
     # ниже видит чужую копию и пропускает реальную операцию целиком.
+    if not state["operations"] and not results:
+        print("collect parallel: в state 0 операций и нет перенесённых позиций — submit, видимо, "
+              "упал; results/latest.json НЕ перезаписываю, чтобы не стереть прошлый срез "
+              "(грабля 09.12: падший ys-submit затёр latest.json пустышкой)", flush=True)
+        return
+
     todo = [op for op in state["operations"] if op["keyword"] not in results]
     print(f"к опросу: {len(todo)} операций (уже в файле: {len(results)})", flush=True)
 

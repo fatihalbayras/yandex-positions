@@ -1,0 +1,64 @@
+{
+ "unquoted": {
+  "totalCount": "188567",
+  "results": [
+   {
+    "phrase": "лилит",
+    "count": "188567"
+   },
+   {
+    "phrase": "тайна лилит",
+    "count": "22208"
+   },
+   {
+    "phrase": "лилит сериал",
+    "count": "15063"
+   },
+   {
+    "phrase": "тайна лилит сериал",
+    "count": "14090"
+   },
+   {
+    "phrase": "лилит смотреть",
+    "count": "10779"
+   }
+  ],
+  "associations": [
+   {
+    "phrase": "лоботомия это",
+    "count": "13160"
+   },
+   {
+    "phrase": "некромант",
+    "count": "199930"
+   }
+  ]
+ },
+ "quoted": {
+  "totalCount": "8372",
+  "results": [
+   {
+    "phrase": "лилит",
+    "count": "188567"
+   },
+   {
+    "phrase": "лилита",
+    "count": "6801"
+   },
+   {
+    "phrase": "лилим",
+    "count": "2067"
+   }
+  ],
+  "associations": [
+   {
+    "phrase": "лоботомия это",
+    "count": "13160"
+   },
+   {
+    "phrase": "некромант",
+    "count": "199930"
+   }
+  ]
+ }
+}

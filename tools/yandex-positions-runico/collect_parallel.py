@@ -74,6 +74,12 @@ def main():
     results = out["positions"]
     pending = []
 
+    if not state["operations"] and not results:
+        print("collect parallel: в state 0 операций и нет перенесённых позиций — submit, видимо, "
+              "упал; results/latest.json НЕ перезаписываю, чтобы не стереть прошлый срез "
+              "(грабля 09.12: падший ys-submit затёр latest.json пустышкой)", flush=True)
+        return
+
     todo = [op for op in state["operations"] if op["keyword"] not in results]
     print(f"к опросу: {len(todo)} операций (уже в файле: {len(results)})", flush=True)
 

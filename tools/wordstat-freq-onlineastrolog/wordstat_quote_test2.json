@@ -1,0 +1,44 @@
+{
+ "натальная карта": {
+  "totalCount": "723447",
+  "first_result": {
+   "phrase": "натальная карта",
+   "count": "723447"
+  }
+ },
+ "\"натальная карта\"": {
+  "totalCount": "158293",
+  "first_result": {
+   "phrase": "натальная карта",
+   "count": "723447"
+  }
+ },
+ "соляр": {
+  "totalCount": "93809",
+  "first_result": {
+   "phrase": "соляр",
+   "count": "93809"
+  }
+ },
+ "\"соляр\"": {
+  "totalCount": "5458",
+  "first_result": {
+   "phrase": "соляр",
+   "count": "93809"
+  }
+ },
+ "стеллиум": {
+  "totalCount": "2513",
+  "first_result": {
+   "phrase": "стеллиум в натальной карте",
+   "count": "376"
+  }
+ },
+ "\"стеллиум\"": {
+  "totalCount": "84",
+  "first_result": {
+   "phrase": "стеллиум",
+   "count": "2513"
+  }
+ }
+}
