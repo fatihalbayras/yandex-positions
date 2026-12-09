@@ -7,6 +7,11 @@ on:
   # # 06:10 МСК = 03:10 UTC (async обрабатывается 5+ минут, результаты живут 8-12 ч)
   # - cron: '10 3 * * *'
   workflow_dispatch:
+  # 09.12.2026: добавлен repository_dispatch, чтобы внешний будильник
+  # cron-job.org мог дёрнуть дозбор (железное правило: submit без collect
+  # не оставлять, результаты async живут ~12 ч). Это НЕ расписание.
+  repository_dispatch:
+    types: [ikigaiauto-ys-collect]
 
 permissions:
   contents: write
