@@ -1,27 +1,23 @@
 name: yandex-positions-onlineastrolog-submit
 
+# Разовый запуск. Постоянный schedule: НЕ добавлять без явной команды
+# пользователя именно на постоянную автоматику (Poziccii_Search_API.md §11.5,
+# ПРОЧТИ-МЕНЯ §21). Расписание было убрано 22.11.2026.
+#
+# 10.12.2026: переведено на шаблон §2.6 (пробный гейт trial_check.py — только
+# структурная проверка, автоповтор submit, доборный collect до полного среза,
+# check_slice.py -> results/<дата>.check.txt) и GROUP_MODE_DEEP в positions.py
+# (§12, ПРОЧТИ-МЕНЯ §23). Срезы до 10.12.2026 сняты в FLAT — с новыми напрямую
+# не сравнивать.
 on:
-  # Расписание убрано 22.11.2026 — задача (641 ключ LSI-находки), из-за которой
-  # cron включали 20.11, полностью закрыта (results: done=2308/2308, pending=0
-  # на 21.11). Забыли выключить вовремя — сработало само без команды пользователя,
-  # хотя правило проекта: повторные сборы — только по прямой команде. Вернуть
-  # строку ниже, когда появится новая задача (новые ключи в keywords.txt/queue):
-  # schedule:
-  #   - cron: '10 21 * * *'  # 00:10 МСК
-  workflow_dispatch:
-  # Push-триггер по очереди (27.11.2026): запускает сбор только когда реально
-  # запушены новые ключи в queue/ или keywords.txt — это и есть "по команде
-  # пользователя" через git push, без gh workflow run (который для этого токена
-  # блокируется классификатором) и без постоянного schedule-cron.
+  # Push-триггер по очереди (27.11.2026): сбор только когда запушены новые ключи.
   push:
+    branches: [main]
     paths:
       - 'tools/yandex-positions-onlineastrolog/queue/**'
       - 'tools/yandex-positions-onlineastrolog/keywords.txt'
-  # repository_dispatch добавлен 06.12.2026 — без него внешний будильник
-  # cron-job.org (разовая задача на конкретную ночь, см. Poziccii_Search_API.md
-  # §11/§4.4/§11.9) не мог достучаться до этого сайта: событие уходило в репозиторий,
-  # но ни один workflow его не слушал. Найдено после ночи 05→06.12, когда дневная
-  # команда «запусти проверку» не привела к сбору именно по этой причине.
+  workflow_dispatch:
+  # Разовый будильник cron-job.org по дневной команде (§4.4/§11.9).
   repository_dispatch:
     types: [onlineastrolog-nightly-submit]
 
@@ -35,22 +31,38 @@ permissions:
 jobs:
   submit:
     runs-on: ubuntu-latest
+    timeout-minutes: 355   # запас внутри окна 00:00-06:00 МСК
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Submit async position requests
+
+      - name: Trial run (3 keys, structural check only) — gate for mass submit
+        id: trial
         env:
-          # 06.12.2026: переведено с секрета YANDEX_SEARCH_API_KEY / folder
-          # b1g4gqlmtd9mncfea3tk ("старый общий" аккаунт obedenenie.vl) — он
-          # сломан (падает на первом запросе, 0 операций), см. Poziccii_Search_API.md
-          # §11.8. Рабочий аккаунт на эту дату — rf-konsalt.
+          # Рабочий аккаунт rf-konsalt (старый общий ключ сломан, §11.8).
           YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
           YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
           YP_REGION: '213'
           YP_SITE: 'onlineastrolog.ru'
-        run: python tools/yandex-positions-onlineastrolog/positions.py submit
+        working-directory: tools/yandex-positions-onlineastrolog
+        run: python trial_check.py
+
+      - name: Submit async position requests (auto-retry)
+        id: submit
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
+          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
+          YP_REGION: '213'
+          YP_SITE: 'onlineastrolog.ru'
+        # Повторный запуск пропускает уже отправленные ключи (state того же дня).
+        run: |
+          for i in 1 2 3 4; do
+            python tools/yandex-positions-onlineastrolog/positions.py submit && exit 0
+            echo "submit упал (попытка $i), повтор через 90 с"; sleep 90
+          done
+          exit 1
       - name: Commit state
         if: always()
         run: |
@@ -61,21 +73,43 @@ jobs:
           git push || (git fetch origin main && git rebase origin/main && git push)
 
       - name: Wait for async processing
-        if: always()
+        if: always() && steps.trial.outcome == 'success'
         run: sleep 300
       - name: Collect results (parallel, early grab)
-        if: always()
+        if: always() && steps.trial.outcome == 'success'
         env:
           YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
           YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
           YP_REGION: '213'
           YP_SITE: 'onlineastrolog.ru'
         run: python tools/yandex-positions-onlineastrolog/collect_parallel.py
+      - name: Follow-up collect until complete (no session needed)
+        if: always() && steps.trial.outcome == 'success'
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
+          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
+          YP_REGION: '213'
+          YP_SITE: 'onlineastrolog.ru'
+        run: |
+          F="tools/yandex-positions-onlineastrolog/results/$(TZ=Europe/Moscow date +%F).json"
+          for i in 1 2 3 4 5 6; do
+            if [ -f "$F" ] && python -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(0 if d['done']>=d['total'] and not d.get('pending') else 1)" "$F"; then
+              echo "срез полный"; exit 0
+            fi
+            echo "срез неполный, дозбор через 5 мин (попытка $i)"; sleep 300
+            python tools/yandex-positions-onlineastrolog/collect_parallel.py || true
+          done
+      - name: Slice health check (grouping/completeness) -> results/<date>.check.txt
+        if: always() && steps.trial.outcome == 'success'
+        run: |
+          D=$(TZ=Europe/Moscow date +%F)
+          cd tools/yandex-positions-onlineastrolog
+          python check_slice.py "results/$D.json" positions.py | tee "results/$D.check.txt" || true
       - name: Commit results
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tools/yandex-positions-onlineastrolog/results
-          git commit -m "onlineastrolog positions: early collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git commit -m "onlineastrolog positions: collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
           git push || (git fetch origin main && git rebase origin/main && git push)
