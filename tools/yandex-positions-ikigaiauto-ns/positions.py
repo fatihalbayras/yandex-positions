@@ -240,7 +240,7 @@ def submit():
                     "page": 0,
                 },
                 "groupSpec": {
-                    "groupMode": "GROUP_MODE_FLAT",
+                    "groupMode": "GROUP_MODE_DEEP",
                     "groupsOnPage": GROUPS_ON_PAGE,
                     "docsInGroup": 1,
                 },
@@ -377,7 +377,7 @@ def sync_one(query: str):
     """ДОРОГАЯ разовая проверка (0.49 руб) — только для отладки парсинга."""
     body = {
         "query": {"searchType": "SEARCH_TYPE_RU", "queryText": query, "page": 0},
-        "groupSpec": {"groupMode": "GROUP_MODE_FLAT", "groupsOnPage": GROUPS_ON_PAGE,
+        "groupSpec": {"groupMode": "GROUP_MODE_DEEP", "groupsOnPage": GROUPS_ON_PAGE,
                       "docsInGroup": 1},
         "region": REGION, "folderId": FOLDER_ID, "responseFormat": "FORMAT_XML",
     }

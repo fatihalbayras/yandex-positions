@@ -25,8 +25,8 @@ jobs:
       - name: Collect async position results (parallel)
         if: always()
         env:
-          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY }}
-          YANDEX_FOLDER_ID: b1g4gqlmtd9mncfea3tk
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_ANATOR }}
+          YANDEX_FOLDER_ID: b1gv617qg15rlnphjoil
           YP_REGION: '63'
           YP_SITE: 'vladdiler.ru'
         run: python tools/yandex-positions-ikigaiauto-ir/collect_parallel.py
