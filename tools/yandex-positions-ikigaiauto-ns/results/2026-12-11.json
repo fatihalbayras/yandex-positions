@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-11",
+ "region": "65",
+ "site": "vladdiler.ru",
+ "total": 29,
+ "done": 29,
+ "pending": [],
+ "positions": {
+  "авто из японии": {
+   "tag": "misc",
+   "source": "base",
+   "position": 38,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 95,
+   "top10": [
+    "auto.drom.ru",
+    "jptrade.ru",
+    "carwin.ru",
+    "xn--80aafj7bfd1a.xn--p1ai",
+    "japantransit.ru",
+    "sferacar.ru",
+    "noharaauto.com",
+    "avtoimport-group.ru",
+    "auto.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто из японии без пробега": {
+   "tag": "misc",
+   "source": "base",
+   "position": 67,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 99,
+   "top10": [
+    "auto.drom.ru",
+    "www.avito.ru",
+    "jplife.ru",
+    "novosibirsk.autosender.ru",
+    "novosibirsk.antaresjp.ru",
+    "akira-auto.ru",
+    "sferacar.ru",
+    "tokidoki.su",
+    "auto.ru",
+    "jptrade.ru"
+   ]
+  },
+  "авто заказ привоз авто из японии": {
+   "tag": "misc",
+   "source": "base",
+   "position": 30,
+   "url": "https://vladdiler.ru/novosibirsk/",
+   "inTop100": true,
+   "foundDocs": 98,
+   "top10": [
+    "jptrade.ru",
+    "novosibirsk.drom.ru",
+    "japantransit.ru",
+    "tokidoki.su",
+    "2gis.ru",
+    "autoelysium.ru",
+    "noharaauto.com",
+    "automania.team",
+    "avtoimport-group.ru",
+    "akira-auto.ru"
+   ]
+  },
+  "авто заказ из японии и кореи": {
+   "tag": "misc",
+   "source": "base",
+   "position": 7,
+   "url": "https://vladdiler.ru/novosibirsk/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto-auc.online",
+    "jptrade.ru",
+    "japantransit.ru",
+    "jplife.ru",
+    "mycarjp.ru",
+    "hotcar.online",
+    "vladdiler.ru",
+    "regionauto.org",
+    "asiaavto.pro",
+    "korex-auto.com"
+   ]
+  },
+  "авто из японии в россию": {
+   "tag": "misc",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 98,
+   "top10": [
+    "jptrade.ru",
+    "auto.drom.ru",
+    "mycarjp.ru",
+    "novosibirsk.autosender.ru",
+    "avtoimport-group.ru",
+    "ginzatrade.ru",
+    "japantransit.ru",
+    "jplife.ru",
+    "www.avito.ru",
+    "cars-from-japan.ru"
+   ]
+  },
+  "авто из японии в наличии": {
+   "tag": "misc",
+   "source": "base",
+   "position": 35,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 99,
+   "top10": [
+    "estransit.ru",
+    "redpandamotors.ru",
+    "veles-auto-dv.ru",
+    "novosibirsk.drom.ru",
+    "jptrade.ru",
+    "noharaauto.com",
+    "severdv.online",
+    "akira-auto.ru",
+    "novosibirsk.autosender.ru",
+    "asiaexpressauto.ru"
+   ]
+  },
+  "икигай": {
+   "tag": "misc",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 101,
+   "top10": [
+    "ru.wikipedia.org",
+    "yandex.ru",
+    "lib.dulaty.kz",
+    "skillbox.ru",
+    "www.litres.ru",
+    "dzen.ru",
+    "media.halvacard.ru",
+    "www.b17.ru",
+    "www.ikigain.org",
+    "habr.com"
+   ]
+  },
+  "авто из японии каталог": {
+   "tag": "misc",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 95,
+   "top10": [
+    "auto.drom.ru",
+    "novosibirsk.autosender.ru",
+    "jpstar.ru",
+    "noharaauto.com",
+    "auto.ru",
+    "jptrade.ru",
+    "asiaexpressauto.ru",
+    "redpandamotors.ru",
+    "sferacar.ru",
+    "mycarjp.ru"
+   ]
+  },
+  "авто без пробега по россии из японии": {
+   "tag": "misc",
+   "source": "base",
+   "position": 27,
+   "url": "https://vladdiler.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "www.avito.ru",
+    "auto.ru",
+    "novosibirsk.autosender.ru",
+    "jplife.ru",
+    "tokai-auto.ru",
+    "sferacar.ru",
+    "akira-auto.ru",
+    "tokidoki.su",
+    "vlad-truck.ru"
+   ]
+  },
+  "авто из японии заказ": {
+   "tag": "misc",
+   "source": "base",
+   "position": 72,
+   "url": "https://vladdiler.ru/novosibirsk/",
+   "inTop100": true,
+   "foundDocs": 97,
+   "top10": [
+    "jptrade.ru",
+    "novosibirsk.drom.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "noharaauto.com",
+    "avtoimport-group.ru",
+    "asiaexpressauto.ru",
+    "mycarjp.ru",
+    "akira-auto.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто из японии на заказ каталог": {
+   "tag": "misc",
+   "source": "base",
+   "position": 18,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "noharaauto.com",
+    "jptrade.ru",
+    "jpstar.ru",
+    "auto.ru",
+    "akira-auto.ru",
+    "www.japantrek.ru",
+    "batareyka25.ru",
+    "autosender.ru",
+    "jplife.ru"
+   ]
+  },
+  "авто из японии под заказ компаний": {
+   "tag": "misc",
+   "source": "base",
+   "position": 65,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "noharaauto.com",
+    "jptrade.ru",
+    "akira-auto.ru",
+    "avtoimport-group.ru",
+    "estransit.ru",
+    "auto.drom.ru",
+    "autoelysium.ru",
+    "japantransit.ru",
+    "jpstar.ru",
+    "specavtotradedv.ru"
+   ]
+  },
+  "авто из японии купить": {
+   "tag": "misc",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 95,
+   "top10": [
+    "jptrade.ru",
+    "auto.drom.ru",
+    "novosibirsk.autosender.ru",
+    "mycarjp.ru",
+    "tokidoki.su",
+    "avtoimport-group.ru",
+    "novosibirsk.antaresjp.ru",
+    "japantransit.ru",
+    "carwin.ru",
+    "auto.ru"
+   ]
+  },
+  "авто на заказ": {
+   "tag": "misc",
+   "source": "base",
+   "position": 22,
+   "url": "https://vladdiler.ru/novosibirsk/",
+   "inTop100": true,
+   "foundDocs": 97,
+   "top10": [
+    "auto.ru",
+    "www.avito.ru",
+    "auto.drom.ru",
+    "chiauto.shop",
+    "autoelysium.ru",
+    "2gis.ru",
+    "avtoimport-group.ru",
+    "autozakaz.ru",
+    "novosibirsk.lab-td.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто из японии под заказ с доставкой": {
+   "tag": "misc",
+   "source": "base",
+   "position": 77,
+   "url": "https://vladdiler.ru/novosibirsk/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "sferacar.ru",
+    "jpstar.ru",
+    "akira-auto.ru",
+    "jptrade.ru",
+    "estransit.ru",
+    "tokai-auto.ru",
+    "novosibirsk.drom.ru",
+    "avtoimport-group.ru",
+    "tokidoki.su",
+    "noharaauto.com"
+   ]
+  },
+  "авто из японии под заказ цены": {
+   "tag": "misc",
+   "source": "base",
+   "position": 32,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "novosibirsk.drom.ru",
+    "redpandamotors.ru",
+    "mycarjp.ru",
+    "novosibirsk.autosender.ru",
+    "akira-auto.ru",
+    "asiaexpressauto.ru",
+    "sferacar.ru",
+    "estransit.ru",
+    "auto.ru",
+    "severdv.online"
+   ]
+  },
+  "авто под заказ из японии": {
+   "tag": "misc",
+   "source": "base",
+   "position": 31,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 96,
+   "top10": [
+    "jptrade.ru",
+    "novosibirsk.drom.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "mycarjp.ru",
+    "tokai-auto.ru",
+    "avtoimport-group.ru",
+    "akira-auto.ru",
+    "autoelysium.ru",
+    "asiaexpressauto.ru"
+   ]
+  },
+  "авто из японии под заказ в россию с растаможкой": {
+   "tag": "misc",
+   "source": "base",
+   "position": 42,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "jpstar.ru",
+    "tokai-auto.ru",
+    "asiapk.ru",
+    "antaresjp.ru",
+    "jptrade.ru",
+    "novosibirsk.autosender.ru",
+    "japantransit.ru",
+    "avtoimport-group.ru",
+    "mycarjp.ru"
+   ]
+  },
+  "авто из японии цены": {
+   "tag": "misc",
+   "source": "base",
+   "position": 14,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "carwin.ru",
+    "akira-auto.ru",
+    "novosibirsk.autosender.ru",
+    "auto.ru",
+    "jptrade.ru",
+    "sferacar.ru",
+    "tokidoki.su",
+    "mycarjp.ru",
+    "japantransit.ru"
+   ]
+  },
+  "авто под заказ": {
+   "tag": "misc",
+   "source": "base",
+   "position": 26,
+   "url": "https://vladdiler.ru/novosibirsk/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "auto.ru",
+    "sferacar.ru",
+    "jpstar.ru",
+    "avtoimport-group.ru",
+    "jptrade.ru",
+    "encarrus.ru",
+    "asiaexpressauto.ru",
+    "nsk.carexkorea.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто японии": {
+   "tag": "misc",
+   "source": "base",
+   "position": 61,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 97,
+   "top10": [
+    "auto.drom.ru",
+    "jptrade.ru",
+    "carwin.ru",
+    "sferacar.ru",
+    "auto.ru",
+    "akira-auto.ru",
+    "jpstar.ru",
+    "tokidoki.su",
+    "japantransit.ru",
+    "jpn-auto.ru"
+   ]
+  },
+  "авто с пробегом из японии": {
+   "tag": "misc",
+   "source": "base",
+   "position": 55,
+   "url": "https://vladdiler.ru/statistika/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "japancar.ru",
+    "novosibirsk.autosender.ru",
+    "auto.ru",
+    "tokidoki.su",
+    "www.avito.ru",
+    "autocj.co.jp",
+    "redpandamotors.ru",
+    "mycarjp.ru",
+    "sferacar.ru"
+   ]
+  },
+  "авто с японии под заказ с документами цена": {
+   "tag": "misc",
+   "source": "base",
+   "position": 40,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "akira-auto.ru",
+    "asiaexpressauto.ru",
+    "novosibirsk.autosender.ru",
+    "jpstar.ru",
+    "auto.ru",
+    "jptrade.ru",
+    "redpandamotors.ru",
+    "cars-from-japan.ru",
+    "noharaauto.com"
+   ]
+  },
+  "авто япония": {
+   "tag": "misc",
+   "source": "base",
+   "position": 71,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "auto.drom.ru",
+    "jptrade.ru",
+    "carwin.ru",
+    "jpstar.ru",
+    "akira-auto.ru",
+    "sferacar.ru",
+    "japantransit.ru",
+    "auto.ru",
+    "jpn-auto.ru",
+    "tokidoki.su"
+   ]
+  },
+  "авто с доставкой": {
+   "tag": "misc",
+   "source": "base",
+   "position": 6,
+   "url": "https://vladdiler.ru/novosibirsk/",
+   "inTop100": true,
+   "foundDocs": 99,
+   "top10": [
+    "auto.wildberries.ru",
+    "www.ozon.ru",
+    "novosibirsk.antaresjp.ru",
+    "justauto.pro",
+    "www.avito.ru",
+    "vladdiler.ru",
+    "chiauto.shop",
+    "chinesecars.sale",
+    "54.freshauto.ru",
+    "netcars.ru"
+   ]
+  },
+  "авто с японии": {
+   "tag": "misc",
+   "source": "base",
+   "position": 84,
+   "url": "https://vladdiler.ru/catalog/",
+   "inTop100": true,
+   "foundDocs": 97,
+   "top10": [
+    "auto.drom.ru",
+    "jptrade.ru",
+    "carwin.ru",
+    "akira-auto.ru",
+    "sferacar.ru",
+    "jpstar.ru",
+    "japantransit.ru",
+    "tokidoki.su",
+    "auto.ru",
+    "avtoimport-group.ru"
+   ]
+  },
+  "авто с юга японии": {
+   "tag": "misc",
+   "source": "base",
+   "position": 34,
+   "url": "https://vladdiler.ru/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "autobarnhk.ru",
+    "tonari-japan.ru",
+    "tokito-auto.ru",
+    "sferacar.ru",
+    "dzen.ru",
+    "www.pakdv.ru",
+    "pikabu.ru",
+    "akira-auto.ru",
+    "saitama-auto.ru",
+    "vk.ru"
+   ]
+  },
+  "икигай авто": {
+   "tag": "misc",
+   "source": "base",
+   "position": null,
+   "url": null,
+   "inTop100": false,
+   "foundDocs": 100,
+   "top10": [
+    "ikigaiauto.ru",
+    "ikigaiauto.ru",
+    "2gis.ru",
+    "www.avito.ru",
+    "auto.ru",
+    "t.me",
+    "auto.drom.ru",
+    "yandex.ru",
+    "www.youtube.com",
+    "ikigaj-avto.clients.site"
+   ]
+  },
+  "авто заказ": {
+   "tag": "misc",
+   "source": "base",
+   "position": 18,
+   "url": "https://vladdiler.ru/novosibirsk/",
+   "inTop100": true,
+   "foundDocs": 100,
+   "top10": [
+    "autozakaz.ru",
+    "auctions.autozakaz.ru",
+    "avtoimport-group.ru",
+    "auto.ru",
+    "tokidoki.su",
+    "rutube.ru",
+    "noharaauto.com",
+    "auto-auc.online",
+    "jpstar.ru",
+    "www.rafimport.ru"
+   ]
+  }
+ }
+}
