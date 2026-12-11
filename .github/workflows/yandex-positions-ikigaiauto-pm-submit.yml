@@ -35,9 +35,6 @@ jobs:
           YP_REGION: '50'
           YP_SITE: 'ikigaiauto.ru'
           # РАЗОВО 09.12.2026: переход GROUP_MODE_FLAT->DEEP, иначе недавние FLAT-результаты
-          # посчитаются "свежими" и не переснимутся (см. Poziccii_Search_API.md §12.3.6).
-          # Убрать эту строку после сегодняшней ночи, постоянно не оставлять.
-          YP_FRESH_DAYS: '0'
         run: python tools/yandex-positions-ikigaiauto-pm/positions.py submit
       - name: Commit state
         if: always()
