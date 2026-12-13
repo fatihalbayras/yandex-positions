@@ -1,0 +1,4933 @@
+{
+ "date": "2026-12-13",
+ "region": "213",
+ "operations": [
+  {
+   "keyword": "курсы таро",
+   "tag": "ВЧ:Главная",
+   "source": "base",
+   "operationId": "spr0kra7jarbnvp28htn"
+  },
+  {
+   "keyword": "обучение таро онлайн",
+   "tag": "ВЧ:Главная",
+   "source": "base",
+   "operationId": "sprns7mp6f29sbug9uer"
+  },
+  {
+   "keyword": "школа таро онлайн",
+   "tag": "ВЧ:Главная",
+   "source": "base",
+   "operationId": "sprp2akvdqn7vbh852q8"
+  },
+  {
+   "keyword": "таро обучение с нуля",
+   "tag": "ВЧ:Главная",
+   "source": "base",
+   "operationId": "sprmqr1h8169d92hdo2v"
+  },
+  {
+   "keyword": "онлайн школа тарологии",
+   "tag": "СЧ:Главная",
+   "source": "base",
+   "operationId": "spro6o09jggvaum9qf9h"
+  },
+  {
+   "keyword": "обучение на таролога",
+   "tag": "СЧ:Главная",
+   "source": "base",
+   "operationId": "sprfv66lp9m8rn38vcql"
+  },
+  {
+   "keyword": "курс таро онлайн",
+   "tag": "СЧ:Главная",
+   "source": "base",
+   "operationId": "sprj74aeuvd7r0qes5hl"
+  },
+  {
+   "keyword": "лучшие курсы таро",
+   "tag": "СЧ:Главная",
+   "source": "base",
+   "operationId": "sprratptkqu03b7v53fb"
+  },
+  {
+   "keyword": "таро курсы для начинающих",
+   "tag": "СЧ:Главная",
+   "source": "base",
+   "operationId": "spro5g8vn98blhi9ji1v"
+  },
+  {
+   "keyword": "таролог обучение онлайн",
+   "tag": "СЧ:Главная",
+   "source": "base",
+   "operationId": "sprmnsl7qov9t9utmu4j"
+  },
+  {
+   "keyword": "изучить таро онлайн",
+   "tag": "СЧ:Главная",
+   "source": "base",
+   "operationId": "spre9nlvakmrjdj1bf6h"
+  },
+  {
+   "keyword": "онлайн курс таро",
+   "tag": "ВЧ:Курсы_Раздел",
+   "source": "base",
+   "operationId": "sprn9hpd6m8gtke2n65i"
+  },
+  {
+   "keyword": "курсы по таро",
+   "tag": "ВЧ:Курсы_Раздел",
+   "source": "base",
+   "operationId": "sprh3jj3m1gabo3p35o1"
+  },
+  {
+   "keyword": "курсы таро онлайн",
+   "tag": "ВЧ:Курсы_Раздел",
+   "source": "base",
+   "operationId": "spro5ebth7ghbssvil8h"
+  },
+  {
+   "keyword": "программы обучения таро",
+   "tag": "СЧ:Курсы_Раздел",
+   "source": "base",
+   "operationId": "spr3k69q1p2kip1bv9ke"
+  },
+  {
+   "keyword": "курсы таро с нуля онлайн",
+   "tag": "СЧ:Курсы_Раздел",
+   "source": "base",
+   "operationId": "sprtjhfuhnkp4a6tu43e"
+  },
+  {
+   "keyword": "таро для начинающих",
+   "tag": "ВЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "spruc1b9idj3nbmsnq57"
+  },
+  {
+   "keyword": "курс таро для начинающих",
+   "tag": "ВЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "spru8a5jk6hc2leo567c"
+  },
+  {
+   "keyword": "таро с нуля курс",
+   "tag": "ВЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "spr0gke4nu1j4li1md93"
+  },
+  {
+   "keyword": "обучение таро с нуля",
+   "tag": "ВЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "spr26poa17tvuqmc5kjt"
+  },
+  {
+   "keyword": "таро для новичков онлайн",
+   "tag": "СЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "sprtvtk4c7g4fi0j8b1g"
+  },
+  {
+   "keyword": "как научиться таро с нуля",
+   "tag": "СЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "sprdgehaqjnut50cngn5"
+  },
+  {
+   "keyword": "онлайн курс таро для начинающих",
+   "tag": "СЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "spr5be901btlcbl4mkht"
+  },
+  {
+   "keyword": "основы таро онлайн",
+   "tag": "СЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "spr8ntk6ql2tttlma41s"
+  },
+  {
+   "keyword": "базовый курс таро",
+   "tag": "СЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "spr96rspvf1nnhgpgkg7"
+  },
+  {
+   "keyword": "научиться читать карты таро",
+   "tag": "СЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "spr50mkga8lepb6d9ej8"
+  },
+  {
+   "keyword": "таро обучение для новичков",
+   "tag": "СЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "sprgu3dn5nselsf61sba"
+  },
+  {
+   "keyword": "карты таро обучение с нуля",
+   "tag": "ВЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "sprqmsqm5ts9vjrne8kt"
+  },
+  {
+   "keyword": "таро самоучитель онлайн",
+   "tag": "СЧ:Курс_Начинающим",
+   "source": "base",
+   "operationId": "spr3cp0nb2b4af79c5q3"
+  },
+  {
+   "keyword": "продвинутый курс таро",
+   "tag": "СЧ:Курс_Углубленный",
+   "source": "base",
+   "operationId": "sprh3q6jmq3g7ljkn7m1"
+  },
+  {
+   "keyword": "углубленный курс таро",
+   "tag": "СЧ:Курс_Углубленный",
+   "source": "base",
+   "operationId": "spr96jf20l1na60ul9il"
+  },
+  {
+   "keyword": "таро продвинутый уровень",
+   "tag": "СЧ:Курс_Углубленный",
+   "source": "base",
+   "operationId": "spr6eadq00bqgqeruqes"
+  },
+  {
+   "keyword": "мастер таро курс",
+   "tag": "СЧ:Курс_Углубленный",
+   "source": "base",
+   "operationId": "sprk6v0hqjt2pdsi5v58"
+  },
+  {
+   "keyword": "практика таро онлайн",
+   "tag": "СЧ:Курс_Углубленный",
+   "source": "base",
+   "operationId": "sprnkvjo3oqcckc4evu6"
+  },
+  {
+   "keyword": "расклады таро курс",
+   "tag": "СЧ:Курс_Углубленный",
+   "source": "base",
+   "operationId": "spreq2t0s6e4n6924b8j"
+  },
+  {
+   "keyword": "стать тарологом онлайн",
+   "tag": "СЧ:Курс_Профессионал",
+   "source": "base",
+   "operationId": "spr2umljp3rlvrp8ljq4"
+  },
+  {
+   "keyword": "профессия таролог обучение",
+   "tag": "СЧ:Курс_Профессионал",
+   "source": "base",
+   "operationId": "spr7o1tchqrkph6pp2dd"
+  },
+  {
+   "keyword": "обучение на таролога онлайн",
+   "tag": "ВЧ:Курс_Профессионал",
+   "source": "base",
+   "operationId": "sprotguh807roptjqcct"
+  },
+  {
+   "keyword": "курс профессионального таролога",
+   "tag": "СЧ:Курс_Профессионал",
+   "source": "base",
+   "operationId": "spru066p93i5194mp4lh"
+  },
+  {
+   "keyword": "таролог как профессия",
+   "tag": "СЧ:Курс_Профессионал",
+   "source": "base",
+   "operationId": "spr3sefjqedt8ja975gl"
+  },
+  {
+   "keyword": "заработать на таро",
+   "tag": "СЧ:Курс_Профессионал",
+   "source": "base",
+   "operationId": "spr985h2td9sl4uvn2cd"
+  },
+  {
+   "keyword": "таролог обучение с нуля",
+   "tag": "ВЧ:Курс_Профессионал",
+   "source": "base",
+   "operationId": "sprf1p1pdbthng4iufgo"
+  },
+  {
+   "keyword": "работа тарологом онлайн",
+   "tag": "СЧ:Курс_Профессионал",
+   "source": "base",
+   "operationId": "sprn0jun9s5lo50rbb4p"
+  },
+  {
+   "keyword": "практикующий таролог обучение",
+   "tag": "СЧ:Курс_Профессионал",
+   "source": "base",
+   "operationId": "sprs717bvatqa2uto3ge"
+  },
+  {
+   "keyword": "индивидуальные занятия таро",
+   "tag": "СЧ:Курс_Индивид",
+   "source": "base",
+   "operationId": "spra9fij8203bcfi064s"
+  },
+  {
+   "keyword": "обучение таро индивидуально",
+   "tag": "СЧ:Курс_Индивид",
+   "source": "base",
+   "operationId": "sprhfbm8m8p1sgj02s0p"
+  },
+  {
+   "keyword": "персональные уроки таро",
+   "tag": "СЧ:Курс_Индивид",
+   "source": "base",
+   "operationId": "sprh0f8uu99akcka57gm"
+  },
+  {
+   "keyword": "занятия с тарологом онлайн",
+   "tag": "СЧ:Курс_Индивид",
+   "source": "base",
+   "operationId": "spr1ue5sei5pm7qqvsb1"
+  },
+  {
+   "keyword": "таро бесплатно обучение",
+   "tag": "ВЧ:Курс_Бесплатный",
+   "source": "base",
+   "operationId": "sprgf7haafn255r69jk0"
+  },
+  {
+   "keyword": "бесплатный курс таро",
+   "tag": "ВЧ:Курс_Бесплатный",
+   "source": "base",
+   "operationId": "spr43736soij139f3vmr"
+  },
+  {
+   "keyword": "таро обучение бесплатно онлайн",
+   "tag": "ВЧ:Курс_Бесплатный",
+   "source": "base",
+   "operationId": "sprtm5o4rtc4bsrisglk"
+  },
+  {
+   "keyword": "бесплатные уроки таро онлайн",
+   "tag": "СЧ:Курс_Бесплатный",
+   "source": "base",
+   "operationId": "spr7alhpvomn8iifdcat"
+  },
+  {
+   "keyword": "таро с нуля бесплатно",
+   "tag": "ВЧ:Курс_Бесплатный",
+   "source": "base",
+   "operationId": "spri22no7j37tnm58q39"
+  },
+  {
+   "keyword": "учить таро бесплатно",
+   "tag": "СЧ:Курс_Бесплатный",
+   "source": "base",
+   "operationId": "sprp45turv4tn9fe9ba4"
+  },
+  {
+   "keyword": "видео уроки таро бесплатно",
+   "tag": "СЧ:Курс_Бесплатный",
+   "source": "base",
+   "operationId": "sprlemcj5m9avif5nqgq"
+  },
+  {
+   "keyword": "таро бесплатные уроки для начинающих",
+   "tag": "СЧ:Курс_Бесплатный",
+   "source": "base",
+   "operationId": "sprciflm3hb825g5miil"
+  },
+  {
+   "keyword": "таро бесплатно онлайн с нуля",
+   "tag": "СЧ:Курс_Бесплатный",
+   "source": "base",
+   "operationId": "sprlk75uqmubqs01njt3"
+  },
+  {
+   "keyword": "значение карт таро",
+   "tag": "ВЧ:Карты_Раздел",
+   "source": "base",
+   "operationId": "spr64qkvrg63ggb6m1ed"
+  },
+  {
+   "keyword": "все карты таро значения",
+   "tag": "ВЧ:Карты_Раздел",
+   "source": "base",
+   "operationId": "spro1v2075vefnetr2pg"
+  },
+  {
+   "keyword": "карты таро расшифровка",
+   "tag": "ВЧ:Карты_Раздел",
+   "source": "base",
+   "operationId": "spr14ig01v1hvipdc5no"
+  },
+  {
+   "keyword": "карты таро значения описание",
+   "tag": "ВЧ:Карты_Раздел",
+   "source": "base",
+   "operationId": "spr5bcdsoa5eerfka6o2"
+  },
+  {
+   "keyword": "таро карты и их значение",
+   "tag": "ВЧ:Карты_Раздел",
+   "source": "base",
+   "operationId": "spru1lmbccmc156n82te"
+  },
+  {
+   "keyword": "значение карт таро полный список",
+   "tag": "СЧ:Карты_Раздел",
+   "source": "base",
+   "operationId": "sprba3v6aa4i014utmto"
+  },
+  {
+   "keyword": "значения карт таро обучение",
+   "tag": "СЧ:Карты_Раздел",
+   "source": "base",
+   "operationId": "spr4seldhid0fiorahhk"
+  },
+  {
+   "keyword": "энциклопедия карт таро",
+   "tag": "СЧ:Карты_Раздел",
+   "source": "base",
+   "operationId": "spr9caitqtatv7iqtob4"
+  },
+  {
+   "keyword": "карты таро описание всех карт",
+   "tag": "СЧ:Карты_Раздел",
+   "source": "base",
+   "operationId": "sprkjcn8beqve9jifuh6"
+  },
+  {
+   "keyword": "старшие арканы таро значение",
+   "tag": "ВЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spr7t8n214pvae9o68b2"
+  },
+  {
+   "keyword": "арканы таро значение",
+   "tag": "ВЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprv2uvl5m4hpcdpqhec"
+  },
+  {
+   "keyword": "значение старших арканов таро",
+   "tag": "ВЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spr0h9mr43m2ffqc55pd"
+  },
+  {
+   "keyword": "22 аркана таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprvb8d223bn7k4fqpks"
+  },
+  {
+   "keyword": "старшие арканы таро список",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprq2mecanb74cruh93t"
+  },
+  {
+   "keyword": "старший аркан таро",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spr6nh9nic6refs5e9vo"
+  },
+  {
+   "keyword": "дурак таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprkoo3au4lc66dn9di9"
+  },
+  {
+   "keyword": "маг таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprnd9on8db06n62mbue"
+  },
+  {
+   "keyword": "верховная жрица таро",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprv65nv6qv8nj1oril7"
+  },
+  {
+   "keyword": "императрица таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprg43tkcdk24j88fq95"
+  },
+  {
+   "keyword": "иерофант таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spr1hp56gcvn34gi49nb"
+  },
+  {
+   "keyword": "влюбленные таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spr96r02g9nfvpiseflh"
+  },
+  {
+   "keyword": "колесница таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprigblfbbrf7g1f9b26"
+  },
+  {
+   "keyword": "сила таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprrfr9n9070milfi8gn"
+  },
+  {
+   "keyword": "отшельник таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprjn4h69sfnhpq1538c"
+  },
+  {
+   "keyword": "колесо фортуны таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprhcpf30o5ftscokclu"
+  },
+  {
+   "keyword": "справедливость таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprgpglk5olcht4qoq4v"
+  },
+  {
+   "keyword": "повешенный таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spr7priqtb6p5dld8er8"
+  },
+  {
+   "keyword": "смерть таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spr841itto5ugqkglunk"
+  },
+  {
+   "keyword": "дьявол таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprbqvk906u4ap5t0tpt"
+  },
+  {
+   "keyword": "башня таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprrtodg3j9mumvgaqc6"
+  },
+  {
+   "keyword": "звезда таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "sprr4vqg9gu9ec609e70"
+  },
+  {
+   "keyword": "луна таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spr0fobnntmu8m1a1ffe"
+  },
+  {
+   "keyword": "солнце таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spronbnu35sk9lueanit"
+  },
+  {
+   "keyword": "мир таро значение",
+   "tag": "СЧ:Старшие_Арканы",
+   "source": "base",
+   "operationId": "spre0dek0jvq2i3okr8d"
+  },
+  {
+   "keyword": "младшие арканы таро значение",
+   "tag": "ВЧ:Младшие_Арканы",
+   "source": "base",
+   "operationId": "sprfo9trgetff88p81is"
+  },
+  {
+   "keyword": "56 карт таро значение",
+   "tag": "СЧ:Младшие_Арканы",
+   "source": "base",
+   "operationId": "spr25232jlu60cbnh9b0"
+  },
+  {
+   "keyword": "масти таро значение",
+   "tag": "СЧ:Младшие_Арканы",
+   "source": "base",
+   "operationId": "sprf6e5heu08buto52tm"
+  },
+  {
+   "keyword": "младшие арканы таро обучение",
+   "tag": "СЧ:Младшие_Арканы",
+   "source": "base",
+   "operationId": "spr6e2sq4d8vjvr6257c"
+  },
+  {
+   "keyword": "числовые карты таро",
+   "tag": "СЧ:Младшие_Арканы",
+   "source": "base",
+   "operationId": "sprbjlkg1nmgt5tadcc9"
+  },
+  {
+   "keyword": "туз таро значение",
+   "tag": "СЧ:Младшие_Арканы",
+   "source": "base",
+   "operationId": "sprufr6a8i9bns8mulm2"
+  },
+  {
+   "keyword": "кубки таро значение",
+   "tag": "ВЧ:Масть_Кубков",
+   "source": "base",
+   "operationId": "spr3v6kuh7c7rekceahg"
+  },
+  {
+   "keyword": "масть кубков таро",
+   "tag": "ВЧ:Масть_Кубков",
+   "source": "base",
+   "operationId": "spr9p69db5fiulf64akr"
+  },
+  {
+   "keyword": "чаши таро значение",
+   "tag": "СЧ:Масть_Кубков",
+   "source": "base",
+   "operationId": "sprnf0uuvm3cu0e91ps8"
+  },
+  {
+   "keyword": "кубки таро обучение",
+   "tag": "СЧ:Масть_Кубков",
+   "source": "base",
+   "operationId": "spr4lj481ldpgbggkhb6"
+  },
+  {
+   "keyword": "туз кубков таро",
+   "tag": "СЧ:Масть_Кубков",
+   "source": "base",
+   "operationId": "sprf9cgdf24dsep6pffr"
+  },
+  {
+   "keyword": "королева кубков таро",
+   "tag": "СЧ:Масть_Кубков",
+   "source": "base",
+   "operationId": "spr4hnmrrhbbtjp0edon"
+  },
+  {
+   "keyword": "кубки таро любовь",
+   "tag": "СЧ:Масть_Кубков",
+   "source": "base",
+   "operationId": "sprp7rgsvqohop7akadp"
+  },
+  {
+   "keyword": "жезлы таро значение",
+   "tag": "ВЧ:Масть_Жезлов",
+   "source": "base",
+   "operationId": "sprccp025svu3rkib0es"
+  },
+  {
+   "keyword": "масть жезлов таро",
+   "tag": "ВЧ:Масть_Жезлов",
+   "source": "base",
+   "operationId": "sprg1b3ukjam0a6dg88f"
+  },
+  {
+   "keyword": "посохи таро значение",
+   "tag": "СЧ:Масть_Жезлов",
+   "source": "base",
+   "operationId": "spr21johb4vovv2m58ts"
+  },
+  {
+   "keyword": "туз жезлов таро значение",
+   "tag": "СЧ:Масть_Жезлов",
+   "source": "base",
+   "operationId": "spr8fhlp3o1445v50d2j"
+  },
+  {
+   "keyword": "жезлы таро обучение",
+   "tag": "СЧ:Масть_Жезлов",
+   "source": "base",
+   "operationId": "spr6b2gt8hrbpin3e70f"
+  },
+  {
+   "keyword": "мечи таро значение",
+   "tag": "ВЧ:Масть_Мечей",
+   "source": "base",
+   "operationId": "sprbicimb13s8f0f2hjt"
+  },
+  {
+   "keyword": "масть мечей таро",
+   "tag": "ВЧ:Масть_Мечей",
+   "source": "base",
+   "operationId": "sprcobfmjn89nie7p5mh"
+  },
+  {
+   "keyword": "туз мечей таро значение",
+   "tag": "СЧ:Масть_Мечей",
+   "source": "base",
+   "operationId": "spr84bfl4g3gmb16b3t1"
+  },
+  {
+   "keyword": "мечи таро обучение",
+   "tag": "СЧ:Масть_Мечей",
+   "source": "base",
+   "operationId": "sprfsn3a42smjgbc1612"
+  },
+  {
+   "keyword": "тройка мечей таро значение",
+   "tag": "СЧ:Масть_Мечей",
+   "source": "base",
+   "operationId": "sprpmhg2n15t7saasv37"
+  },
+  {
+   "keyword": "пентакли таро значение",
+   "tag": "ВЧ:Масть_Пентаклей",
+   "source": "base",
+   "operationId": "spr2tk8tnfrnc0rurmfo"
+  },
+  {
+   "keyword": "монеты таро значение",
+   "tag": "ВЧ:Масть_Пентаклей",
+   "source": "base",
+   "operationId": "sprijb8d41c77a5fthnp"
+  },
+  {
+   "keyword": "масть пентаклей таро",
+   "tag": "ВЧ:Масть_Пентаклей",
+   "source": "base",
+   "operationId": "sprulitneq1chpo4dmhq"
+  },
+  {
+   "keyword": "пентакли таро обучение",
+   "tag": "СЧ:Масть_Пентаклей",
+   "source": "base",
+   "operationId": "sprnnkruc6e6f7agf2ns"
+  },
+  {
+   "keyword": "туз пентаклей таро значение",
+   "tag": "СЧ:Масть_Пентаклей",
+   "source": "base",
+   "operationId": "sprk7uoco4db51o5qdkf"
+  },
+  {
+   "keyword": "пентакли таро деньги",
+   "tag": "СЧ:Масть_Пентаклей",
+   "source": "base",
+   "operationId": "sprcuqekr76c7vnde25f"
+  },
+  {
+   "keyword": "расклады таро",
+   "tag": "ВЧ:Расклады_Раздел",
+   "source": "base",
+   "operationId": "sprqupvuqd3lgdjtq5r7"
+  },
+  {
+   "keyword": "расклад на таро",
+   "tag": "ВЧ:Расклады_Раздел",
+   "source": "base",
+   "operationId": "sprkskhq1nv4nj2jkigo"
+  },
+  {
+   "keyword": "таро расклады онлайн",
+   "tag": "ВЧ:Расклады_Раздел",
+   "source": "base",
+   "operationId": "sprf7pp3oq6ul1qjgg7q"
+  },
+  {
+   "keyword": "как делать расклад на таро",
+   "tag": "СЧ:Расклады_Раздел",
+   "source": "base",
+   "operationId": "sprf95kqticrven50aao"
+  },
+  {
+   "keyword": "расклады таро для начинающих",
+   "tag": "СЧ:Расклады_Раздел",
+   "source": "base",
+   "operationId": "sprmv93nrkp6hdo7gh9a"
+  },
+  {
+   "keyword": "виды раскладов таро",
+   "tag": "СЧ:Расклады_Раздел",
+   "source": "base",
+   "operationId": "sprdb3qkgjjjakebg6qb"
+  },
+  {
+   "keyword": "расклады на картах таро",
+   "tag": "ВЧ:Расклады_Раздел",
+   "source": "base",
+   "operationId": "sprvkpqbl0cd2nc44sq6"
+  },
+  {
+   "keyword": "обучение раскладам таро",
+   "tag": "СЧ:Расклады_Раздел",
+   "source": "base",
+   "operationId": "sprqeks1onqoio8ntid8"
+  },
+  {
+   "keyword": "простые расклады на таро",
+   "tag": "ВЧ:Расклады_Новичок",
+   "source": "base",
+   "operationId": "sprgmhknfjvfnai3n1hv"
+  },
+  {
+   "keyword": "расклад на одну карту таро",
+   "tag": "СЧ:Расклады_Новичок",
+   "source": "base",
+   "operationId": "spr19hbsv4n9kg3rp756"
+  },
+  {
+   "keyword": "расклад три карты таро",
+   "tag": "СЧ:Расклады_Новичок",
+   "source": "base",
+   "operationId": "sprtddrie9pbo9ga2rvs"
+  },
+  {
+   "keyword": "легкие расклады на таро",
+   "tag": "СЧ:Расклады_Новичок",
+   "source": "base",
+   "operationId": "sprggjprrl3iikfhao0l"
+  },
+  {
+   "keyword": "расклады таро начинающим обучение",
+   "tag": "СЧ:Расклады_Новичок",
+   "source": "base",
+   "operationId": "sprtij2hff74liq1uhlo"
+  },
+  {
+   "keyword": "расклад да нет таро",
+   "tag": "СЧ:Расклады_Новичок",
+   "source": "base",
+   "operationId": "sprealnummo4lpvug27f"
+  },
+  {
+   "keyword": "расклад карта дня таро",
+   "tag": "СЧ:Расклады_Новичок",
+   "source": "base",
+   "operationId": "sprdu0snqibij3qv1b6j"
+  },
+  {
+   "keyword": "расклад таро на любовь",
+   "tag": "ВЧ:Расклады_Любовь",
+   "source": "base",
+   "operationId": "sprg719r2fls79k03uo9"
+  },
+  {
+   "keyword": "таро на отношения расклад",
+   "tag": "ВЧ:Расклады_Любовь",
+   "source": "base",
+   "operationId": "sproop7qk8up84mle2rl"
+  },
+  {
+   "keyword": "расклад таро на чувства",
+   "tag": "ВЧ:Расклады_Любовь",
+   "source": "base",
+   "operationId": "spr8v8e9fjvv30h84nic"
+  },
+  {
+   "keyword": "таро любовный расклад",
+   "tag": "ВЧ:Расклады_Любовь",
+   "source": "base",
+   "operationId": "spr0kid154m57afc9v3m"
+  },
+  {
+   "keyword": "расклад на парня таро",
+   "tag": "СЧ:Расклады_Любовь",
+   "source": "base",
+   "operationId": "sprtq36scg7d1fkkdnnd"
+  },
+  {
+   "keyword": "расклад на девушку таро",
+   "tag": "СЧ:Расклады_Любовь",
+   "source": "base",
+   "operationId": "spr5h3lrh7l78hdmoa4h"
+  },
+  {
+   "keyword": "таро расклад на совместимость",
+   "tag": "СЧ:Расклады_Любовь",
+   "source": "base",
+   "operationId": "spre2rjcmg8o56alhkao"
+  },
+  {
+   "keyword": "расклад таро на будущее отношений",
+   "tag": "СЧ:Расклады_Любовь",
+   "source": "base",
+   "operationId": "spr6uutqi5rf0pr8cnpt"
+  },
+  {
+   "keyword": "расклад на бывшего таро",
+   "tag": "СЧ:Расклады_Любовь",
+   "source": "base",
+   "operationId": "sprn89a7n246pagghatn"
+  },
+  {
+   "keyword": "расклад таро на карьеру",
+   "tag": "ВЧ:Расклады_Карьера",
+   "source": "base",
+   "operationId": "sprm5ejd2s867s7d9r71"
+  },
+  {
+   "keyword": "таро на работу расклад",
+   "tag": "ВЧ:Расклады_Карьера",
+   "source": "base",
+   "operationId": "spri9fm9rll44aj64tbl"
+  },
+  {
+   "keyword": "расклад таро на бизнес",
+   "tag": "СЧ:Расклады_Карьера",
+   "source": "base",
+   "operationId": "sprda4go4l8j88e2i3vk"
+  },
+  {
+   "keyword": "таро на деньги расклад",
+   "tag": "СЧ:Расклады_Карьера",
+   "source": "base",
+   "operationId": "spr88fh9gfvft4njep5h"
+  },
+  {
+   "keyword": "расклад таро на финансы",
+   "tag": "СЧ:Расклады_Карьера",
+   "source": "base",
+   "operationId": "sprs08u2ai6sqlo937d3"
+  },
+  {
+   "keyword": "таро карьера расклад онлайн",
+   "tag": "СЧ:Расклады_Карьера",
+   "source": "base",
+   "operationId": "sprkccc429h5elmhnbu8"
+  },
+  {
+   "keyword": "расклад таро на успех",
+   "tag": "СЧ:Расклады_Карьера",
+   "source": "base",
+   "operationId": "spri2nedvij9v2rik70l"
+  },
+  {
+   "keyword": "расклад таро на год",
+   "tag": "ВЧ:Расклады_Год",
+   "source": "base",
+   "operationId": "spr083btofeljulqjeb9"
+  },
+  {
+   "keyword": "расклады таро на будущее",
+   "tag": "ВЧ:Расклады_Год",
+   "source": "base",
+   "operationId": "sprnsbofj8mk07k8e8ra"
+  },
+  {
+   "keyword": "расклад таро на месяц",
+   "tag": "СЧ:Расклады_Год",
+   "source": "base",
+   "operationId": "spr264l14e2dlcte1424"
+  },
+  {
+   "keyword": "таро на новый год расклад",
+   "tag": "СЧ:Расклады_Год",
+   "source": "base",
+   "operationId": "spr3c6vil76ihu8os50c"
+  },
+  {
+   "keyword": "годовой расклад таро",
+   "tag": "СЧ:Расклады_Год",
+   "source": "base",
+   "operationId": "spru7ssi4h21dn07832c"
+  },
+  {
+   "keyword": "прогноз на год таро",
+   "tag": "СЧ:Расклады_Год",
+   "source": "base",
+   "operationId": "spr1jholtsgabtuf87pj"
+  },
+  {
+   "keyword": "кельтский крест таро",
+   "tag": "ВЧ:Расклад_КельтКрест",
+   "source": "base",
+   "operationId": "sprvsqq59amjms4kjsq3"
+  },
+  {
+   "keyword": "расклад кельтский крест таро значение",
+   "tag": "ВЧ:Расклад_КельтКрест",
+   "source": "base",
+   "operationId": "spriejpincqkfe345jue"
+  },
+  {
+   "keyword": "как делать кельтский крест таро",
+   "tag": "СЧ:Расклад_КельтКрест",
+   "source": "base",
+   "operationId": "sprivr8ac56l0q8o5fb5"
+  },
+  {
+   "keyword": "кельтский крест таро интерпретация",
+   "tag": "СЧ:Расклад_КельтКрест",
+   "source": "base",
+   "operationId": "sprde7jjj2mlk46n0i7j"
+  },
+  {
+   "keyword": "блог о таро",
+   "tag": "СЧ:Блог_Раздел",
+   "source": "base",
+   "operationId": "sprravl1pngh12nodr7k"
+  },
+  {
+   "keyword": "статьи о таро",
+   "tag": "СЧ:Блог_Раздел",
+   "source": "base",
+   "operationId": "spr3baso5obei5l09mas"
+  },
+  {
+   "keyword": "таро информация для начинающих",
+   "tag": "СЧ:Блог_Раздел",
+   "source": "base",
+   "operationId": "spr78cu91a5aev2b3bhu"
+  },
+  {
+   "keyword": "таро обучение статьи",
+   "tag": "СЧ:Блог_Раздел",
+   "source": "base",
+   "operationId": "sprhljek4rivk4702qb6"
+  },
+  {
+   "keyword": "как выбрать колоду таро",
+   "tag": "ВЧ:Блог_Выбор_Колоды",
+   "source": "base",
+   "operationId": "sprs2p2dp3532hs09fit"
+  },
+  {
+   "keyword": "колода таро для начинающих какую выбрать",
+   "tag": "ВЧ:Блог_Выбор_Колоды",
+   "source": "base",
+   "operationId": "sprtjaupp8mg7tevi945"
+  },
+  {
+   "keyword": "лучшая колода таро",
+   "tag": "ВЧ:Блог_Выбор_Колоды",
+   "source": "base",
+   "operationId": "spr0ttr2g9k67j4ounk1"
+  },
+  {
+   "keyword": "таро уэйта для начинающих",
+   "tag": "СЧ:Блог_Выбор_Колоды",
+   "source": "base",
+   "operationId": "sprfvlo5nb8spiogkgoj"
+  },
+  {
+   "keyword": "таро для новичка колода",
+   "tag": "СЧ:Блог_Выбор_Колоды",
+   "source": "base",
+   "operationId": "sprdv71o1qlkhms972bc"
+  },
+  {
+   "keyword": "купить колоду таро",
+   "tag": "СЧ:Блог_Выбор_Колоды",
+   "source": "base",
+   "operationId": "sprvi6nfjtmk43so734d"
+  },
+  {
+   "keyword": "рейтинг колод таро",
+   "tag": "СЧ:Блог_Выбор_Колоды",
+   "source": "base",
+   "operationId": "sprtg785qlf00eckvs9n"
+  },
+  {
+   "keyword": "популярные колоды таро",
+   "tag": "СЧ:Блог_Выбор_Колоды",
+   "source": "base",
+   "operationId": "spr8bv003dg485i2erol"
+  },
+  {
+   "keyword": "история таро",
+   "tag": "СЧ:Блог_История",
+   "source": "base",
+   "operationId": "sprclsso74qc1mctdh84"
+  },
+  {
+   "keyword": "происхождение карт таро",
+   "tag": "СЧ:Блог_История",
+   "source": "base",
+   "operationId": "spr7v0ecdlil2pvkmenc"
+  },
+  {
+   "keyword": "история гадания таро",
+   "tag": "СЧ:Блог_История",
+   "source": "base",
+   "operationId": "spr3d9bhlqhqt23vf8h0"
+  },
+  {
+   "keyword": "таро и психология",
+   "tag": "СЧ:Блог_Психология",
+   "source": "base",
+   "operationId": "spr63c0iedqkl7agcj5v"
+  },
+  {
+   "keyword": "психологическое таро",
+   "tag": "СЧ:Блог_Психология",
+   "source": "base",
+   "operationId": "sprldtbkn83oak8lcka6"
+  },
+  {
+   "keyword": "карты таро психология",
+   "tag": "СЧ:Блог_Психология",
+   "source": "base",
+   "operationId": "sprtrhp6p81m29og3dm1"
+  },
+  {
+   "keyword": "таро метафорические карты",
+   "tag": "СЧ:Блог_Психология",
+   "source": "base",
+   "operationId": "spra6dq8kafr84h5381o"
+  },
+  {
+   "keyword": "таро для саморазвития",
+   "tag": "СЧ:Блог_Саморазвитие",
+   "source": "base",
+   "operationId": "sprcp873af0l00q78uh3"
+  },
+  {
+   "keyword": "таро для личностного роста",
+   "tag": "СЧ:Блог_Саморазвитие",
+   "source": "base",
+   "operationId": "spre1v8hdt2ucrap1v5i"
+  },
+  {
+   "keyword": "таро как инструмент развития",
+   "tag": "СЧ:Блог_Саморазвитие",
+   "source": "base",
+   "operationId": "sprh08o3p8548e829sjk"
+  },
+  {
+   "keyword": "как самостоятельно научиться таро",
+   "tag": "ВЧ:Блог_Самообучение",
+   "source": "base",
+   "operationId": "sprgc3ko5qi118adktl8"
+  },
+  {
+   "keyword": "самостоятельное обучение таро",
+   "tag": "ВЧ:Блог_Самообучение",
+   "source": "base",
+   "operationId": "sprs9f4j469jbfqr78ar"
+  },
+  {
+   "keyword": "изучить таро самому",
+   "tag": "СЧ:Блог_Самообучение",
+   "source": "base",
+   "operationId": "spro8t2ldnt41k68fe6f"
+  },
+  {
+   "keyword": "таро самоучитель",
+   "tag": "СЧ:Блог_Самообучение",
+   "source": "base",
+   "operationId": "spr40k8755ju8u0hsu6p"
+  },
+  {
+   "keyword": "книги для обучения таро",
+   "tag": "СЧ:Блог_Самообучение",
+   "source": "base",
+   "operationId": "sprhkhr149nqaoasl81n"
+  },
+  {
+   "keyword": "с чего начать изучение таро",
+   "tag": "СЧ:Блог_Самообучение",
+   "source": "base",
+   "operationId": "sprgm9uk1v6j57bb3e7t"
+  },
+  {
+   "keyword": "как запомнить значения карт таро",
+   "tag": "СЧ:Блог_Самообучение",
+   "source": "base",
+   "operationId": "sprnajehp8mommt6rih1"
+  },
+  {
+   "keyword": "отзывы о курсах таро",
+   "tag": "ВЧ:Отзывы",
+   "source": "base",
+   "operationId": "spr3i880h3o18l8og7ol"
+  },
+  {
+   "keyword": "отзывы об обучении таро",
+   "tag": "ВЧ:Отзывы",
+   "source": "base",
+   "operationId": "sprgg0oit1mbeu6ik1ej"
+  },
+  {
+   "keyword": "курсы таро отзывы студентов",
+   "tag": "СЧ:Отзывы",
+   "source": "base",
+   "operationId": "sprt58om6tra6s298e7b"
+  },
+  {
+   "keyword": "отзывы таролога обучение",
+   "tag": "СЧ:Отзывы",
+   "source": "base",
+   "operationId": "sprqsr91j15d375cp4fi"
+  },
+  {
+   "keyword": "вопросы об обучении таро",
+   "tag": "СЧ:FAQ",
+   "source": "base",
+   "operationId": "sprno8a207j0huj391g8"
+  },
+  {
+   "keyword": "можно ли научиться таро самостоятельно",
+   "tag": "СЧ:FAQ",
+   "source": "base",
+   "operationId": "sprt877affcqmi4uf6m2"
+  },
+  {
+   "keyword": "сколько времени нужно учить таро",
+   "tag": "СЧ:FAQ",
+   "source": "base",
+   "operationId": "spr1kt36tv8mrjc1aetb"
+  },
+  {
+   "keyword": "что нужно чтобы стать тарологом",
+   "tag": "СЧ:FAQ",
+   "source": "base",
+   "operationId": "sprjpg9rep6ialv714v8"
+  },
+  {
+   "keyword": "можно ли гадать себе на таро",
+   "tag": "СЧ:FAQ",
+   "source": "base",
+   "operationId": "sprfb0pnrl1pqpeo85qh"
+  },
+  {
+   "keyword": "стоимость курса таро",
+   "tag": "СЧ:FAQ",
+   "source": "base",
+   "operationId": "spr1ojo43i1er1m4sfrm"
+  },
+  {
+   "keyword": "консультация таролога",
+   "tag": "ВЧ:Консультация",
+   "source": "base",
+   "operationId": "spr1rspgqq1gtml13o6j"
+  },
+  {
+   "keyword": "личная консультация таро онлайн",
+   "tag": "ВЧ:Консультация",
+   "source": "base",
+   "operationId": "spr5eniqailcroeqec20"
+  },
+  {
+   "keyword": "гадание таро онлайн консультация",
+   "tag": "ВЧ:Консультация",
+   "source": "base",
+   "operationId": "spr8sds45eabuf272dmu"
+  },
+  {
+   "keyword": "расклад таро онлайн платно",
+   "tag": "СЧ:Консультация",
+   "source": "base",
+   "operationId": "sprrdlklpeednfovpr38"
+  },
+  {
+   "keyword": "таролог онлайн сеанс",
+   "tag": "СЧ:Консультация",
+   "source": "base",
+   "operationId": "sprfflirjvnhit28rs59"
+  },
+  {
+   "keyword": "записаться к тарологу онлайн",
+   "tag": "СЧ:Консультация",
+   "source": "base",
+   "operationId": "spr7pl6tquci098ejckr"
+  },
+  {
+   "keyword": "цена консультации таролога",
+   "tag": "СЧ:Консультация",
+   "source": "base",
+   "operationId": "spr78td4dvpchvjer5v4"
+  },
+  {
+   "keyword": "бесплатные материалы по таро",
+   "tag": "СЧ:Бесплатные_Мат",
+   "source": "base",
+   "operationId": "spr70kmvsghted4l6ouk"
+  },
+  {
+   "keyword": "гайд по таро бесплатно",
+   "tag": "СЧ:Бесплатные_Мат",
+   "source": "base",
+   "operationId": "spr23kbc4govur3urj6t"
+  },
+  {
+   "keyword": "бесплатные видеоуроки таро",
+   "tag": "СЧ:Бесплатные_Мат",
+   "source": "base",
+   "operationId": "spr3lbdac3uq006lr44h"
+  },
+  {
+   "keyword": "таро мини курс бесплатно",
+   "tag": "СЧ:Бесплатные_Мат",
+   "source": "base",
+   "operationId": "sprfj3i32l8n1rd0uaed"
+  },
+  {
+   "keyword": "записаться на курс таро",
+   "tag": "СЧ:Контакты",
+   "source": "base",
+   "operationId": "spr2l9f9ejkbav6v362p"
+  },
+  {
+   "keyword": "аркан дурак",
+   "tag": "ВЧ:Durak",
+   "source": "base",
+   "operationId": "spr5km8j9babehhad2m5"
+  },
+  {
+   "keyword": "дурак карта таро",
+   "tag": "ВЧ:Durak",
+   "source": "base",
+   "operationId": "spri916ftfjkne65re8c"
+  },
+  {
+   "keyword": "значение карты дурак в раскладе",
+   "tag": "СЧ:Durak",
+   "source": "base",
+   "operationId": "sprlipjbnlpu9atsds36"
+  },
+  {
+   "keyword": "дурак таро интерпретация",
+   "tag": "СЧ:Durak",
+   "source": "base",
+   "operationId": "spr6aiitfgqmrof7jpnb"
+  },
+  {
+   "keyword": "дурак в отношениях таро",
+   "tag": "СЧ:Durak",
+   "source": "base",
+   "operationId": "spr6fj068s3e8bdpktd0"
+  },
+  {
+   "keyword": "дурак перевернутый таро",
+   "tag": "СЧ:Durak",
+   "source": "base",
+   "operationId": "sprc7tln0kri1qr10lc4"
+  },
+  {
+   "keyword": "аркан маг",
+   "tag": "ВЧ:Mag",
+   "source": "base",
+   "operationId": "spr93gak5dprdbneomae"
+  },
+  {
+   "keyword": "маг карта таро",
+   "tag": "ВЧ:Mag",
+   "source": "base",
+   "operationId": "spr8csbatn9tare804g3"
+  },
+  {
+   "keyword": "маг в раскладе таро",
+   "tag": "СЧ:Mag",
+   "source": "base",
+   "operationId": "sprgde9irmv1d9i5e7c6"
+  },
+  {
+   "keyword": "маг таро интерпретация",
+   "tag": "СЧ:Mag",
+   "source": "base",
+   "operationId": "sprs1vamltajokc046c5"
+  },
+  {
+   "keyword": "маг в отношениях таро",
+   "tag": "СЧ:Mag",
+   "source": "base",
+   "operationId": "spr5ll7beu40huamau2f"
+  },
+  {
+   "keyword": "маг в работе значение",
+   "tag": "СЧ:Mag",
+   "source": "base",
+   "operationId": "sprjeqqp05bdan1fr7rk"
+  },
+  {
+   "keyword": "маг перевернутый таро",
+   "tag": "СЧ:Mag",
+   "source": "base",
+   "operationId": "sprol7n340bv40ffr8ib"
+  },
+  {
+   "keyword": "верховная жрица таро значение",
+   "tag": "ВЧ:Verhovnaya_Zhrica",
+   "source": "base",
+   "operationId": "sprko2tgn8lgmn8loeel"
+  },
+  {
+   "keyword": "жрица карта таро",
+   "tag": "ВЧ:Verhovnaya_Zhrica",
+   "source": "base",
+   "operationId": "sprsnde1n2hj1h0qcqne"
+  },
+  {
+   "keyword": "верховная жрица в раскладе",
+   "tag": "СЧ:Verhovnaya_Zhrica",
+   "source": "base",
+   "operationId": "spr0iuvdckii1p238gde"
+  },
+  {
+   "keyword": "жрица таро интерпретация",
+   "tag": "СЧ:Verhovnaya_Zhrica",
+   "source": "base",
+   "operationId": "sprcun1nt9ueub2ti5du"
+  },
+  {
+   "keyword": "жрица в любви таро",
+   "tag": "СЧ:Verhovnaya_Zhrica",
+   "source": "base",
+   "operationId": "sprhrs7ovh5cvp2l75iu"
+  },
+  {
+   "keyword": "верховная жрица перевернутая",
+   "tag": "СЧ:Verhovnaya_Zhrica",
+   "source": "base",
+   "operationId": "spr4q6jms44vpduhrtk4"
+  },
+  {
+   "keyword": "интуиция жрица таро",
+   "tag": "СЧ:Verhovnaya_Zhrica",
+   "source": "base",
+   "operationId": "sprn4600smhccnq10es5"
+  },
+  {
+   "keyword": "императрица карта таро",
+   "tag": "ВЧ:Imperatrica",
+   "source": "base",
+   "operationId": "sprup1ajtt60cjpqv0eb"
+  },
+  {
+   "keyword": "императрица в раскладе",
+   "tag": "СЧ:Imperatrica",
+   "source": "base",
+   "operationId": "sprnq8d06shmi0ohclbf"
+  },
+  {
+   "keyword": "императрица в отношениях",
+   "tag": "СЧ:Imperatrica",
+   "source": "base",
+   "operationId": "sprrhne3cnqicsr1qsme"
+  },
+  {
+   "keyword": "императрица беременность таро",
+   "tag": "СЧ:Imperatrica",
+   "source": "base",
+   "operationId": "sprat8o2dgci873gdgl4"
+  },
+  {
+   "keyword": "императрица материнство",
+   "tag": "СЧ:Imperatrica",
+   "source": "base",
+   "operationId": "spric3t4hqdlmmta53vs"
+  },
+  {
+   "keyword": "императрица перевернутая",
+   "tag": "СЧ:Imperatrica",
+   "source": "base",
+   "operationId": "sprp0h44p56t0n3lp463"
+  },
+  {
+   "keyword": "император таро значение",
+   "tag": "ВЧ:Imperator",
+   "source": "base",
+   "operationId": "sprd4omgsshhgfnp4op5"
+  },
+  {
+   "keyword": "император карта таро",
+   "tag": "ВЧ:Imperator",
+   "source": "base",
+   "operationId": "sprbalgr67evhhhnlbmo"
+  },
+  {
+   "keyword": "император в раскладе",
+   "tag": "СЧ:Imperator",
+   "source": "base",
+   "operationId": "sprunm6ml0mefb9q8e2i"
+  },
+  {
+   "keyword": "император власть и авторитет",
+   "tag": "СЧ:Imperator",
+   "source": "base",
+   "operationId": "sprkf01k2ncrafbsk25u"
+  },
+  {
+   "keyword": "император в работе таро",
+   "tag": "СЧ:Imperator",
+   "source": "base",
+   "operationId": "spr5tuuhcgv33djo62ts"
+  },
+  {
+   "keyword": "император перевернутый",
+   "tag": "СЧ:Imperator",
+   "source": "base",
+   "operationId": "sprgsom3cc0nrttcn2n7"
+  },
+  {
+   "keyword": "иерофант карта таро",
+   "tag": "ВЧ:Ierofant",
+   "source": "base",
+   "operationId": "sprm3b0610ad7pjnregh"
+  },
+  {
+   "keyword": "иерофант в раскладе",
+   "tag": "СЧ:Ierofant",
+   "source": "base",
+   "operationId": "sprqjn85cm6qmut1gff0"
+  },
+  {
+   "keyword": "иерофант в отношениях",
+   "tag": "СЧ:Ierofant",
+   "source": "base",
+   "operationId": "sprjmrob6p5p6cq3fp40"
+  },
+  {
+   "keyword": "иерофант брак свадьба",
+   "tag": "СЧ:Ierofant",
+   "source": "base",
+   "operationId": "sprf4jddn8aobvrf1e5d"
+  },
+  {
+   "keyword": "иерофант традиции религия",
+   "tag": "СЧ:Ierofant",
+   "source": "base",
+   "operationId": "sprtglu9itq2rh2ooh20"
+  },
+  {
+   "keyword": "иерофант перевернутый",
+   "tag": "СЧ:Ierofant",
+   "source": "base",
+   "operationId": "spr4hcqki8osnjf2avj8"
+  },
+  {
+   "keyword": "влюбленные карта таро",
+   "tag": "ВЧ:Vlyublennye",
+   "source": "base",
+   "operationId": "sprdc2mtipb6uuhjqluo"
+  },
+  {
+   "keyword": "влюбленные в раскладе",
+   "tag": "СЧ:Vlyublennye",
+   "source": "base",
+   "operationId": "spr63pc1irh8tb1kaqbn"
+  },
+  {
+   "keyword": "влюбленные в любви таро",
+   "tag": "ВЧ:Vlyublennye",
+   "source": "base",
+   "operationId": "sprblb4m2fv5v63madmu"
+  },
+  {
+   "keyword": "влюбленные выбор решение",
+   "tag": "СЧ:Vlyublennye",
+   "source": "base",
+   "operationId": "sprl3nbaltflm3c7ovn7"
+  },
+  {
+   "keyword": "влюбленные перевернутые",
+   "tag": "СЧ:Vlyublennye",
+   "source": "base",
+   "operationId": "spra73aqrlbri301e013"
+  },
+  {
+   "keyword": "колесница карта таро",
+   "tag": "ВЧ:Kolesnica",
+   "source": "base",
+   "operationId": "sprk0d0lvq9ev59betkb"
+  },
+  {
+   "keyword": "колесница в раскладе",
+   "tag": "СЧ:Kolesnica",
+   "source": "base",
+   "operationId": "sprp210to3su4rulm82m"
+  },
+  {
+   "keyword": "колесница движение вперед",
+   "tag": "СЧ:Kolesnica",
+   "source": "base",
+   "operationId": "spr4sh00m2dd24jnoqev"
+  },
+  {
+   "keyword": "колесница в работе",
+   "tag": "СЧ:Kolesnica",
+   "source": "base",
+   "operationId": "sprmpsbi9h1du00n786r"
+  },
+  {
+   "keyword": "колесница путешествие",
+   "tag": "СЧ:Kolesnica",
+   "source": "base",
+   "operationId": "sprc8qnjebanjk7pncqv"
+  },
+  {
+   "keyword": "колесница перевернутая",
+   "tag": "СЧ:Kolesnica",
+   "source": "base",
+   "operationId": "sprog4dpbm8kqnoiuu9p"
+  },
+  {
+   "keyword": "сила карта таро",
+   "tag": "ВЧ:Sila",
+   "source": "base",
+   "operationId": "sprb4j7gnsbplfl2heoc"
+  },
+  {
+   "keyword": "сила в раскладе",
+   "tag": "СЧ:Sila",
+   "source": "base",
+   "operationId": "spr2ga6l84ep0jk9cu4l"
+  },
+  {
+   "keyword": "сила уверенность таро",
+   "tag": "СЧ:Sila",
+   "source": "base",
+   "operationId": "spribe119qqsve1n3qlq"
+  },
+  {
+   "keyword": "сила в отношениях",
+   "tag": "СЧ:Sila",
+   "source": "base",
+   "operationId": "sprmgda6ium1e1e8v2bd"
+  },
+  {
+   "keyword": "сила льва и мужества",
+   "tag": "СЧ:Sila",
+   "source": "base",
+   "operationId": "spr6i3h55tmemj2lreit"
+  },
+  {
+   "keyword": "сила перевернутая",
+   "tag": "СЧ:Sila",
+   "source": "base",
+   "operationId": "sprss7ooon1oli7k1sc1"
+  },
+  {
+   "keyword": "отшельник карта таро",
+   "tag": "ВЧ:Otshelnik",
+   "source": "base",
+   "operationId": "sprdode5u7e2llgmrcp9"
+  },
+  {
+   "keyword": "отшельник в раскладе",
+   "tag": "СЧ:Otshelnik",
+   "source": "base",
+   "operationId": "sprh4so5fj8v3vkrd7t8"
+  },
+  {
+   "keyword": "отшельник одиночество",
+   "tag": "СЧ:Otshelnik",
+   "source": "base",
+   "operationId": "spr4b7tpr7aled30hehe"
+  },
+  {
+   "keyword": "отшельник мудрость",
+   "tag": "СЧ:Otshelnik",
+   "source": "base",
+   "operationId": "spreg45in3rj5soakjsq"
+  },
+  {
+   "keyword": "отшельник в отношениях",
+   "tag": "СЧ:Otshelnik",
+   "source": "base",
+   "operationId": "sprlfpq2u51d6v9ccbgr"
+  },
+  {
+   "keyword": "отшельник поиск истины",
+   "tag": "СЧ:Otshelnik",
+   "source": "base",
+   "operationId": "sprofcmhcjgrfov0ru0b"
+  },
+  {
+   "keyword": "отшельник перевернутый",
+   "tag": "СЧ:Otshelnik",
+   "source": "base",
+   "operationId": "sprnr8i6o4d6s5asclsv"
+  },
+  {
+   "keyword": "колесо фортуны карта",
+   "tag": "ВЧ:Koleso_Fortuny",
+   "source": "base",
+   "operationId": "sprc07re5h4ln47ood90"
+  },
+  {
+   "keyword": "колесо фортуны в раскладе",
+   "tag": "СЧ:Koleso_Fortuny",
+   "source": "base",
+   "operationId": "spr67un1p698q6kn397d"
+  },
+  {
+   "keyword": "судьба и удача колесо",
+   "tag": "СЧ:Koleso_Fortuny",
+   "source": "base",
+   "operationId": "sprkf40mb4hlcsk4e972"
+  },
+  {
+   "keyword": "колесо фортуны удача",
+   "tag": "ВЧ:Koleso_Fortuny",
+   "source": "base",
+   "operationId": "sprgajo86l764v1q5095"
+  },
+  {
+   "keyword": "циклы жизни таро",
+   "tag": "СЧ:Koleso_Fortuny",
+   "source": "base",
+   "operationId": "spr4mt7m99gckpc5s4o0"
+  },
+  {
+   "keyword": "колесо фортуны перевернутое",
+   "tag": "СЧ:Koleso_Fortuny",
+   "source": "base",
+   "operationId": "sprtauiu47a7b57k285e"
+  },
+  {
+   "keyword": "справедливость карта таро",
+   "tag": "ВЧ:Spravedlivost",
+   "source": "base",
+   "operationId": "spr3rehjjdi7lc17e541"
+  },
+  {
+   "keyword": "справедливость в раскладе",
+   "tag": "СЧ:Spravedlivost",
+   "source": "base",
+   "operationId": "spr74mugg1n8d9scnt9m"
+  },
+  {
+   "keyword": "справедливость значение",
+   "tag": "СЧ:Spravedlivost",
+   "source": "base",
+   "operationId": "sprura8mql9vtuhf0ur3"
+  },
+  {
+   "keyword": "справедливость интерпретация",
+   "tag": "СЧ:Spravedlivost",
+   "source": "base",
+   "operationId": "spreghes8jtj0l37eatt"
+  },
+  {
+   "keyword": "справедливость перевернутый",
+   "tag": "СЧ:Spravedlivost",
+   "source": "base",
+   "operationId": "sprf9ockpmrdaqj4vuri"
+  },
+  {
+   "keyword": "аркан справедливость",
+   "tag": "СЧ:Spravedlivost",
+   "source": "base",
+   "operationId": "spr9p3gkmcnj185b6473"
+  },
+  {
+   "keyword": "повешенный карта таро",
+   "tag": "ВЧ:Poveshenniy",
+   "source": "base",
+   "operationId": "sprj7s3536f3r069rout"
+  },
+  {
+   "keyword": "повешенный в раскладе",
+   "tag": "СЧ:Poveshenniy",
+   "source": "base",
+   "operationId": "sprb7q9bm2ihs9t65itd"
+  },
+  {
+   "keyword": "повешенный значение",
+   "tag": "СЧ:Poveshenniy",
+   "source": "base",
+   "operationId": "sprj7hp627iqbvotlmqj"
+  },
+  {
+   "keyword": "повешенный интерпретация",
+   "tag": "СЧ:Poveshenniy",
+   "source": "base",
+   "operationId": "sprd3r46na9m9s2ls9o6"
+  },
+  {
+   "keyword": "повешенный перевернутый",
+   "tag": "СЧ:Poveshenniy",
+   "source": "base",
+   "operationId": "spr27605k67a1atrr568"
+  },
+  {
+   "keyword": "аркан повешенный",
+   "tag": "СЧ:Poveshenniy",
+   "source": "base",
+   "operationId": "sprmkebk5ue7ff3c7sut"
+  },
+  {
+   "keyword": "смерть карта таро",
+   "tag": "ВЧ:Smert",
+   "source": "base",
+   "operationId": "spr6bd1rot6g4dcrq1g0"
+  },
+  {
+   "keyword": "смерть в раскладе",
+   "tag": "СЧ:Smert",
+   "source": "base",
+   "operationId": "spr71cshia5luscb5dhd"
+  },
+  {
+   "keyword": "смерть значение",
+   "tag": "СЧ:Smert",
+   "source": "base",
+   "operationId": "spr7l9vfbfigc4dnnent"
+  },
+  {
+   "keyword": "смерть интерпретация",
+   "tag": "СЧ:Smert",
+   "source": "base",
+   "operationId": "spr4lf14kdi4ta23mpj0"
+  },
+  {
+   "keyword": "смерть перевернутый",
+   "tag": "СЧ:Smert",
+   "source": "base",
+   "operationId": "sprelr8erb7n8kl07fl2"
+  },
+  {
+   "keyword": "аркан смерть",
+   "tag": "СЧ:Smert",
+   "source": "base",
+   "operationId": "sprq24staj3jfpgqk50j"
+  },
+  {
+   "keyword": "умеренность таро значение",
+   "tag": "ВЧ:Umerennost",
+   "source": "base",
+   "operationId": "spran57gesjnk6kb6494"
+  },
+  {
+   "keyword": "умеренность карта таро",
+   "tag": "ВЧ:Umerennost",
+   "source": "base",
+   "operationId": "sprp4i14o2i8m9hjbr1n"
+  },
+  {
+   "keyword": "умеренность в раскладе",
+   "tag": "СЧ:Umerennost",
+   "source": "base",
+   "operationId": "sprhjopm7i0qqqt8tj3i"
+  },
+  {
+   "keyword": "умеренность значение",
+   "tag": "СЧ:Umerennost",
+   "source": "base",
+   "operationId": "sprdt62enqavf31t1f9s"
+  },
+  {
+   "keyword": "умеренность интерпретация",
+   "tag": "СЧ:Umerennost",
+   "source": "base",
+   "operationId": "sprbekbv1hpt82su2j4e"
+  },
+  {
+   "keyword": "умеренность перевернутый",
+   "tag": "СЧ:Umerennost",
+   "source": "base",
+   "operationId": "sprre62i5gq520pi3skp"
+  },
+  {
+   "keyword": "аркан умеренность",
+   "tag": "СЧ:Umerennost",
+   "source": "base",
+   "operationId": "spruc4ompa1hvhqurhl3"
+  },
+  {
+   "keyword": "дьявол карта таро",
+   "tag": "ВЧ:Dyavol",
+   "source": "base",
+   "operationId": "sprj69gc5hu19rcnqbq5"
+  },
+  {
+   "keyword": "дьявол в раскладе",
+   "tag": "СЧ:Dyavol",
+   "source": "base",
+   "operationId": "sprsnomjdq2por0euj62"
+  },
+  {
+   "keyword": "дьявол значение",
+   "tag": "СЧ:Dyavol",
+   "source": "base",
+   "operationId": "sprbqh4h1oo163ftcjjk"
+  },
+  {
+   "keyword": "дьявол интерпретация",
+   "tag": "СЧ:Dyavol",
+   "source": "base",
+   "operationId": "spr8gc0hk8jl9g5oj2ts"
+  },
+  {
+   "keyword": "дьявол перевернутый",
+   "tag": "СЧ:Dyavol",
+   "source": "base",
+   "operationId": "sprqbe5hcemq0ctri25j"
+  },
+  {
+   "keyword": "аркан дьявол",
+   "tag": "СЧ:Dyavol",
+   "source": "base",
+   "operationId": "sprvlcdl2g9hdi9rkfav"
+  },
+  {
+   "keyword": "башня карта таро",
+   "tag": "ВЧ:Bashnya",
+   "source": "base",
+   "operationId": "sprlqu4v45aoths9hior"
+  },
+  {
+   "keyword": "башня в раскладе",
+   "tag": "СЧ:Bashnya",
+   "source": "base",
+   "operationId": "sprmmtpot0kncvmlqnrg"
+  },
+  {
+   "keyword": "башня значение",
+   "tag": "СЧ:Bashnya",
+   "source": "base",
+   "operationId": "sprqcgc66113t6okqp2f"
+  },
+  {
+   "keyword": "башня интерпретация",
+   "tag": "СЧ:Bashnya",
+   "source": "base",
+   "operationId": "sprhlbjqett65meq9ca8"
+  },
+  {
+   "keyword": "башня перевернутый",
+   "tag": "СЧ:Bashnya",
+   "source": "base",
+   "operationId": "spr0ah2afprbrp7gl4l0"
+  },
+  {
+   "keyword": "аркан башня",
+   "tag": "СЧ:Bashnya",
+   "source": "base",
+   "operationId": "sprrt074omkmlrnu6goc"
+  },
+  {
+   "keyword": "звезда карта таро",
+   "tag": "ВЧ:Zvezda",
+   "source": "base",
+   "operationId": "spr1h3fqfahqquflpn6t"
+  },
+  {
+   "keyword": "звезда в раскладе",
+   "tag": "СЧ:Zvezda",
+   "source": "base",
+   "operationId": "sprv0gs9pm2hv3ic3r75"
+  },
+  {
+   "keyword": "звезда значение",
+   "tag": "СЧ:Zvezda",
+   "source": "base",
+   "operationId": "sprr88tttukontbqbmqi"
+  },
+  {
+   "keyword": "звезда интерпретация",
+   "tag": "СЧ:Zvezda",
+   "source": "base",
+   "operationId": "sprehqv3q797qbu427u2"
+  },
+  {
+   "keyword": "звезда перевернутый",
+   "tag": "СЧ:Zvezda",
+   "source": "base",
+   "operationId": "spru2btg2n5p0hvcums5"
+  },
+  {
+   "keyword": "аркан звезда",
+   "tag": "СЧ:Zvezda",
+   "source": "base",
+   "operationId": "spr14925hc87njimdf0u"
+  },
+  {
+   "keyword": "луна карта таро",
+   "tag": "ВЧ:Luna",
+   "source": "base",
+   "operationId": "sprifq799974tbtgkcb0"
+  },
+  {
+   "keyword": "луна в раскладе",
+   "tag": "СЧ:Luna",
+   "source": "base",
+   "operationId": "sprl59t8rdbaam7trun4"
+  },
+  {
+   "keyword": "луна значение",
+   "tag": "СЧ:Luna",
+   "source": "base",
+   "operationId": "sprr95krlskrlv2u1rqk"
+  },
+  {
+   "keyword": "луна интерпретация",
+   "tag": "СЧ:Luna",
+   "source": "base",
+   "operationId": "spr2fs5gvjnl3nudid9q"
+  },
+  {
+   "keyword": "луна перевернутый",
+   "tag": "СЧ:Luna",
+   "source": "base",
+   "operationId": "sprnhs4lnlnscvq3g1eg"
+  },
+  {
+   "keyword": "аркан луна",
+   "tag": "СЧ:Luna",
+   "source": "base",
+   "operationId": "sproouf27ludjhkagab0"
+  },
+  {
+   "keyword": "солнце карта таро",
+   "tag": "ВЧ:Solnce",
+   "source": "base",
+   "operationId": "sprl7926lvtv1m17c92n"
+  },
+  {
+   "keyword": "солнце в раскладе",
+   "tag": "СЧ:Solnce",
+   "source": "base",
+   "operationId": "sprdmkb6933h2ap7nhff"
+  },
+  {
+   "keyword": "солнце значение",
+   "tag": "СЧ:Solnce",
+   "source": "base",
+   "operationId": "sprabop940s3uhsrf1s7"
+  },
+  {
+   "keyword": "солнце интерпретация",
+   "tag": "СЧ:Solnce",
+   "source": "base",
+   "operationId": "sprnai3i7836kp26hdbs"
+  },
+  {
+   "keyword": "солнце перевернутый",
+   "tag": "СЧ:Solnce",
+   "source": "base",
+   "operationId": "sprh22ga1o7th6geqo47"
+  },
+  {
+   "keyword": "аркан солнце",
+   "tag": "СЧ:Solnce",
+   "source": "base",
+   "operationId": "sprd93h7hn4q5phnn598"
+  },
+  {
+   "keyword": "суд таро значение",
+   "tag": "ВЧ:Sud",
+   "source": "base",
+   "operationId": "sprsfhrnab81rd6kvqfk"
+  },
+  {
+   "keyword": "суд карта таро",
+   "tag": "ВЧ:Sud",
+   "source": "base",
+   "operationId": "sprbbgv0cb48t7md5tr1"
+  },
+  {
+   "keyword": "суд в раскладе",
+   "tag": "СЧ:Sud",
+   "source": "base",
+   "operationId": "sprh0kcbur53b35vgl6n"
+  },
+  {
+   "keyword": "суд значение",
+   "tag": "СЧ:Sud",
+   "source": "base",
+   "operationId": "sprbumog6j4nt8gr61ou"
+  },
+  {
+   "keyword": "суд интерпретация",
+   "tag": "СЧ:Sud",
+   "source": "base",
+   "operationId": "sprc3d1qk3hfgmd6gui3"
+  },
+  {
+   "keyword": "суд перевернутый",
+   "tag": "СЧ:Sud",
+   "source": "base",
+   "operationId": "sprn2fbnulmpacon5n6t"
+  },
+  {
+   "keyword": "аркан суд",
+   "tag": "СЧ:Sud",
+   "source": "base",
+   "operationId": "sprboupaia58pggblal9"
+  },
+  {
+   "keyword": "мир карта таро",
+   "tag": "ВЧ:Mir",
+   "source": "base",
+   "operationId": "sprvkg42amahq3gv302i"
+  },
+  {
+   "keyword": "мир в раскладе",
+   "tag": "СЧ:Mir",
+   "source": "base",
+   "operationId": "sprjg9u8cbe7sng3n7db"
+  },
+  {
+   "keyword": "мир значение",
+   "tag": "СЧ:Mir",
+   "source": "base",
+   "operationId": "sprgnf83d5b4pn1q0ajt"
+  },
+  {
+   "keyword": "мир интерпретация",
+   "tag": "СЧ:Mir",
+   "source": "base",
+   "operationId": "spr1uen89lpfkqs0jgv4"
+  },
+  {
+   "keyword": "мир перевернутый",
+   "tag": "СЧ:Mir",
+   "source": "base",
+   "operationId": "spriqpbfqm1neolpg22k"
+  },
+  {
+   "keyword": "аркан мир",
+   "tag": "СЧ:Mir",
+   "source": "base",
+   "operationId": "spr9suhb8jnelgl3g7d8"
+  },
+  {
+   "keyword": "туз кубки таро значение",
+   "tag": "ВЧ:Tuz_Kubki",
+   "source": "base",
+   "operationId": "sprp763v9fklc1720fv8"
+  },
+  {
+   "keyword": "туз кубки карта",
+   "tag": "ВЧ:Tuz_Kubki",
+   "source": "base",
+   "operationId": "sprp5g7pal3ktv3tt3ml"
+  },
+  {
+   "keyword": "туз кубки в раскладе",
+   "tag": "СЧ:Tuz_Kubki",
+   "source": "base",
+   "operationId": "sprbp20rjbl3g4llj312"
+  },
+  {
+   "keyword": "туз кубки значение",
+   "tag": "СЧ:Tuz_Kubki",
+   "source": "base",
+   "operationId": "sprd62dg7moqg02ukrn5"
+  },
+  {
+   "keyword": "туз кубков любовь",
+   "tag": "СЧ:Tuz_Kubki",
+   "source": "base",
+   "operationId": "spr9d0fbcv1af2bpoq80"
+  },
+  {
+   "keyword": "двойка кубки таро значение",
+   "tag": "ВЧ:Dvoyka_Kubki",
+   "source": "base",
+   "operationId": "sprbka4537nhhr6honbq"
+  },
+  {
+   "keyword": "двойка кубки карта",
+   "tag": "ВЧ:Dvoyka_Kubki",
+   "source": "base",
+   "operationId": "spru5apnm5fhjf0lqnq6"
+  },
+  {
+   "keyword": "двойка кубков таро",
+   "tag": "ВЧ:Dvoyka_Kubki",
+   "source": "base",
+   "operationId": "sprf2cpregofcg0c7coq"
+  },
+  {
+   "keyword": "двойка кубки в раскладе",
+   "tag": "СЧ:Dvoyka_Kubki",
+   "source": "base",
+   "operationId": "sprb6497u224rh6hjbh2"
+  },
+  {
+   "keyword": "двойка кубки значение",
+   "tag": "СЧ:Dvoyka_Kubki",
+   "source": "base",
+   "operationId": "spru52q9qlgjlb8ou635"
+  },
+  {
+   "keyword": "двойка кубков любовь",
+   "tag": "СЧ:Dvoyka_Kubki",
+   "source": "base",
+   "operationId": "spr0qe3p1orhms9ap9ls"
+  },
+  {
+   "keyword": "тройка кубки таро значение",
+   "tag": "ВЧ:Troyka_Kubki",
+   "source": "base",
+   "operationId": "spraikj8c5su8q0tf2oc"
+  },
+  {
+   "keyword": "тройка кубки карта",
+   "tag": "ВЧ:Troyka_Kubki",
+   "source": "base",
+   "operationId": "spr6mpkc7424p35grk9u"
+  },
+  {
+   "keyword": "тройка кубков таро",
+   "tag": "ВЧ:Troyka_Kubki",
+   "source": "base",
+   "operationId": "sprerc0lb0g74m84ru5k"
+  },
+  {
+   "keyword": "тройка кубки в раскладе",
+   "tag": "СЧ:Troyka_Kubki",
+   "source": "base",
+   "operationId": "spr1piv2t369550kk4sr"
+  },
+  {
+   "keyword": "тройка кубки значение",
+   "tag": "СЧ:Troyka_Kubki",
+   "source": "base",
+   "operationId": "spr9cdb81rs8c72ur389"
+  },
+  {
+   "keyword": "тройка кубков любовь",
+   "tag": "СЧ:Troyka_Kubki",
+   "source": "base",
+   "operationId": "spr6vohss5sr74o283sr"
+  },
+  {
+   "keyword": "четверка кубки таро значение",
+   "tag": "ВЧ:Chetverka_Kubki",
+   "source": "base",
+   "operationId": "spresilc4jgat7kibq72"
+  },
+  {
+   "keyword": "четверка кубки карта",
+   "tag": "ВЧ:Chetverka_Kubki",
+   "source": "base",
+   "operationId": "spr37n9p6pb1uva0icts"
+  },
+  {
+   "keyword": "четверка кубков таро",
+   "tag": "ВЧ:Chetverka_Kubki",
+   "source": "base",
+   "operationId": "sprvifcjt2qp283od79p"
+  },
+  {
+   "keyword": "четверка кубки в раскладе",
+   "tag": "СЧ:Chetverka_Kubki",
+   "source": "base",
+   "operationId": "sprv2slsc3aergcd3fjk"
+  },
+  {
+   "keyword": "четверка кубки значение",
+   "tag": "СЧ:Chetverka_Kubki",
+   "source": "base",
+   "operationId": "sprjn0vnmou2h4so8ls2"
+  },
+  {
+   "keyword": "четверка кубков любовь",
+   "tag": "СЧ:Chetverka_Kubki",
+   "source": "base",
+   "operationId": "sprkvupcqsog36bbpuoh"
+  },
+  {
+   "keyword": "пятерка кубки таро значение",
+   "tag": "ВЧ:Pyaterka_Kubki",
+   "source": "base",
+   "operationId": "spreb5acg814q0d38q0k"
+  },
+  {
+   "keyword": "пятерка кубки карта",
+   "tag": "ВЧ:Pyaterka_Kubki",
+   "source": "base",
+   "operationId": "spr0rfbrn4bvvutcn3ai"
+  },
+  {
+   "keyword": "пятерка кубков таро",
+   "tag": "ВЧ:Pyaterka_Kubki",
+   "source": "base",
+   "operationId": "sprkfr33ihssv9h35qi6"
+  },
+  {
+   "keyword": "пятерка кубки в раскладе",
+   "tag": "СЧ:Pyaterka_Kubki",
+   "source": "base",
+   "operationId": "sprerpd81vlq7e1udmbj"
+  },
+  {
+   "keyword": "пятерка кубки значение",
+   "tag": "СЧ:Pyaterka_Kubki",
+   "source": "base",
+   "operationId": "sprs3b8190ksc89ufm12"
+  },
+  {
+   "keyword": "пятерка кубков любовь",
+   "tag": "СЧ:Pyaterka_Kubki",
+   "source": "base",
+   "operationId": "sprakilfcfjpp65al4mr"
+  },
+  {
+   "keyword": "шестерка кубки таро значение",
+   "tag": "ВЧ:Shesterka_Kubki",
+   "source": "base",
+   "operationId": "spredvqd0386a69r9r9p"
+  },
+  {
+   "keyword": "шестерка кубки карта",
+   "tag": "ВЧ:Shesterka_Kubki",
+   "source": "base",
+   "operationId": "sprg9pgr8rfjmnsi11rc"
+  },
+  {
+   "keyword": "шестерка кубков таро",
+   "tag": "ВЧ:Shesterka_Kubki",
+   "source": "base",
+   "operationId": "spr4jqihlakghtltuail"
+  },
+  {
+   "keyword": "шестерка кубки в раскладе",
+   "tag": "СЧ:Shesterka_Kubki",
+   "source": "base",
+   "operationId": "sprtcpbo9qnb7j3pgbk7"
+  },
+  {
+   "keyword": "шестерка кубки значение",
+   "tag": "СЧ:Shesterka_Kubki",
+   "source": "base",
+   "operationId": "spruseu4e9ibqlchd663"
+  },
+  {
+   "keyword": "шестерка кубков любовь",
+   "tag": "СЧ:Shesterka_Kubki",
+   "source": "base",
+   "operationId": "spr2e5u9cr2ol19kgcd4"
+  },
+  {
+   "keyword": "семерка кубки таро значение",
+   "tag": "ВЧ:Semerka_Kubki",
+   "source": "base",
+   "operationId": "spr61pl0a5h7t5mepjpv"
+  },
+  {
+   "keyword": "семерка кубки карта",
+   "tag": "ВЧ:Semerka_Kubki",
+   "source": "base",
+   "operationId": "spr5dd372i0aie0idgpf"
+  },
+  {
+   "keyword": "семерка кубков таро",
+   "tag": "ВЧ:Semerka_Kubki",
+   "source": "base",
+   "operationId": "sprrrudtp8268oifgps9"
+  },
+  {
+   "keyword": "семерка кубки в раскладе",
+   "tag": "СЧ:Semerka_Kubki",
+   "source": "base",
+   "operationId": "spromilku9njoj0nh6b2"
+  },
+  {
+   "keyword": "семерка кубки значение",
+   "tag": "СЧ:Semerka_Kubki",
+   "source": "base",
+   "operationId": "sprgh4oktek4gbsl8d20"
+  },
+  {
+   "keyword": "семерка кубков любовь",
+   "tag": "СЧ:Semerka_Kubki",
+   "source": "base",
+   "operationId": "sprhgrq6d2r5v1jepjlg"
+  },
+  {
+   "keyword": "восьмерка кубки таро значение",
+   "tag": "ВЧ:Vosmerka_Kubki",
+   "source": "base",
+   "operationId": "spr0l4c13sgvke75isa1"
+  },
+  {
+   "keyword": "восьмерка кубки карта",
+   "tag": "ВЧ:Vosmerka_Kubki",
+   "source": "base",
+   "operationId": "spraa24mn7ejrvnpmqpo"
+  },
+  {
+   "keyword": "восьмерка кубков таро",
+   "tag": "ВЧ:Vosmerka_Kubki",
+   "source": "base",
+   "operationId": "sprn49t2o23o6p1ifu4o"
+  },
+  {
+   "keyword": "восьмерка кубки в раскладе",
+   "tag": "СЧ:Vosmerka_Kubki",
+   "source": "base",
+   "operationId": "sprk69p2sb5ckfff86d0"
+  },
+  {
+   "keyword": "восьмерка кубки значение",
+   "tag": "СЧ:Vosmerka_Kubki",
+   "source": "base",
+   "operationId": "spr7lkdq44e7grtf829p"
+  },
+  {
+   "keyword": "восьмерка кубков любовь",
+   "tag": "СЧ:Vosmerka_Kubki",
+   "source": "base",
+   "operationId": "spro859goe6a2br3sps1"
+  },
+  {
+   "keyword": "девятка кубки таро значение",
+   "tag": "ВЧ:Devyatka_Kubki",
+   "source": "base",
+   "operationId": "sprucs4bp2967qjc3vpf"
+  },
+  {
+   "keyword": "девятка кубки карта",
+   "tag": "ВЧ:Devyatka_Kubki",
+   "source": "base",
+   "operationId": "sprop7j8bgar7gavr42j"
+  },
+  {
+   "keyword": "девятка кубков таро",
+   "tag": "ВЧ:Devyatka_Kubki",
+   "source": "base",
+   "operationId": "sprldpskmthpti0p7q8a"
+  },
+  {
+   "keyword": "девятка кубки в раскладе",
+   "tag": "СЧ:Devyatka_Kubki",
+   "source": "base",
+   "operationId": "spr46c4msgkq6s4bcnkj"
+  },
+  {
+   "keyword": "девятка кубки значение",
+   "tag": "СЧ:Devyatka_Kubki",
+   "source": "base",
+   "operationId": "sprn1at559jblf71eiol"
+  },
+  {
+   "keyword": "девятка кубков любовь",
+   "tag": "СЧ:Devyatka_Kubki",
+   "source": "base",
+   "operationId": "spr9m27bcg616f141u26"
+  },
+  {
+   "keyword": "десятка кубки таро значение",
+   "tag": "ВЧ:Desyatka_Kubki",
+   "source": "base",
+   "operationId": "sprrf6ouqui3ennvmncp"
+  },
+  {
+   "keyword": "десятка кубки карта",
+   "tag": "ВЧ:Desyatka_Kubki",
+   "source": "base",
+   "operationId": "sprjsgv4umsscsc6m2el"
+  },
+  {
+   "keyword": "десятка кубков таро",
+   "tag": "ВЧ:Desyatka_Kubki",
+   "source": "base",
+   "operationId": "spr30uao1fs0ehcahnlq"
+  },
+  {
+   "keyword": "десятка кубки в раскладе",
+   "tag": "СЧ:Desyatka_Kubki",
+   "source": "base",
+   "operationId": "sprbe45fj14ith37g5rq"
+  },
+  {
+   "keyword": "десятка кубки значение",
+   "tag": "СЧ:Desyatka_Kubki",
+   "source": "base",
+   "operationId": "sprj1jfalu6v3949ouma"
+  },
+  {
+   "keyword": "десятка кубков любовь",
+   "tag": "СЧ:Desyatka_Kubki",
+   "source": "base",
+   "operationId": "sprh0plk49jusujqmeh9"
+  },
+  {
+   "keyword": "паж кубки таро значение",
+   "tag": "ВЧ:Pazh_Kubki",
+   "source": "base",
+   "operationId": "spre9dq69n1fis5tuhb4"
+  },
+  {
+   "keyword": "паж кубки карта",
+   "tag": "ВЧ:Pazh_Kubki",
+   "source": "base",
+   "operationId": "spra1f4bhe8dfgdsdt2i"
+  },
+  {
+   "keyword": "паж кубков таро",
+   "tag": "ВЧ:Pazh_Kubki",
+   "source": "base",
+   "operationId": "sprfdf9177m66sevgbfb"
+  },
+  {
+   "keyword": "паж кубки в раскладе",
+   "tag": "СЧ:Pazh_Kubki",
+   "source": "base",
+   "operationId": "sprrt77oot6jodtvlt95"
+  },
+  {
+   "keyword": "паж кубки значение",
+   "tag": "СЧ:Pazh_Kubki",
+   "source": "base",
+   "operationId": "spr1cs8vcu9nilngibkv"
+  },
+  {
+   "keyword": "паж кубков любовь",
+   "tag": "СЧ:Pazh_Kubki",
+   "source": "base",
+   "operationId": "spromuld4kh22q8e9uml"
+  },
+  {
+   "keyword": "рыцарь кубки таро значение",
+   "tag": "ВЧ:Rycar_Kubki",
+   "source": "base",
+   "operationId": "sprp0bk7omcb7cnu9clh"
+  },
+  {
+   "keyword": "рыцарь кубки карта",
+   "tag": "ВЧ:Rycar_Kubki",
+   "source": "base",
+   "operationId": "sprelam15khq3shn6usn"
+  },
+  {
+   "keyword": "рыцарь кубков таро",
+   "tag": "ВЧ:Rycar_Kubki",
+   "source": "base",
+   "operationId": "spr4t1rk3mr618go1dbg"
+  },
+  {
+   "keyword": "рыцарь кубки в раскладе",
+   "tag": "СЧ:Rycar_Kubki",
+   "source": "base",
+   "operationId": "sprtc0gvhqn1on1fle95"
+  },
+  {
+   "keyword": "рыцарь кубки значение",
+   "tag": "СЧ:Rycar_Kubki",
+   "source": "base",
+   "operationId": "spr051ktrmgp7fkoe2e8"
+  },
+  {
+   "keyword": "рыцарь кубков любовь",
+   "tag": "СЧ:Rycar_Kubki",
+   "source": "base",
+   "operationId": "spr05amvp2vnfqnsi6on"
+  },
+  {
+   "keyword": "королева кубки таро значение",
+   "tag": "ВЧ:Koroleva_Kubki",
+   "source": "base",
+   "operationId": "sprqghkmcjtr793alj8t"
+  },
+  {
+   "keyword": "королева кубки карта",
+   "tag": "ВЧ:Koroleva_Kubki",
+   "source": "base",
+   "operationId": "sprleq8s75cglt6bssen"
+  },
+  {
+   "keyword": "королева кубки в раскладе",
+   "tag": "СЧ:Koroleva_Kubki",
+   "source": "base",
+   "operationId": "spro2u2u1j7j4sac7v2h"
+  },
+  {
+   "keyword": "королева кубки значение",
+   "tag": "СЧ:Koroleva_Kubki",
+   "source": "base",
+   "operationId": "sprr1d21df8h2ocpr71r"
+  },
+  {
+   "keyword": "королева кубков любовь",
+   "tag": "СЧ:Koroleva_Kubki",
+   "source": "base",
+   "operationId": "spreoer8ajmebr7i5gm3"
+  },
+  {
+   "keyword": "король кубки таро значение",
+   "tag": "ВЧ:Korol_Kubki",
+   "source": "base",
+   "operationId": "spr84husk2pra3od82g2"
+  },
+  {
+   "keyword": "король кубки карта",
+   "tag": "ВЧ:Korol_Kubki",
+   "source": "base",
+   "operationId": "sprkr49qkavbbo6n4ai8"
+  },
+  {
+   "keyword": "король кубков таро",
+   "tag": "ВЧ:Korol_Kubki",
+   "source": "base",
+   "operationId": "sprp3mc3i41tnn8s3q8h"
+  },
+  {
+   "keyword": "король кубки в раскладе",
+   "tag": "СЧ:Korol_Kubki",
+   "source": "base",
+   "operationId": "spr0hd6gdkcgo8ipnmub"
+  },
+  {
+   "keyword": "король кубки значение",
+   "tag": "СЧ:Korol_Kubki",
+   "source": "base",
+   "operationId": "sprvme02o9vuqjuvfl53"
+  },
+  {
+   "keyword": "король кубков любовь",
+   "tag": "СЧ:Korol_Kubki",
+   "source": "base",
+   "operationId": "sprk82gu4bupv447dc33"
+  },
+  {
+   "keyword": "туз жезлы таро значение",
+   "tag": "ВЧ:Tuz_Zhezly",
+   "source": "base",
+   "operationId": "sprqimoauu0b43in3q5c"
+  },
+  {
+   "keyword": "туз жезлы карта",
+   "tag": "ВЧ:Tuz_Zhezly",
+   "source": "base",
+   "operationId": "spr0qplns0t2m0f1403k"
+  },
+  {
+   "keyword": "туз жезлов таро",
+   "tag": "ВЧ:Tuz_Zhezly",
+   "source": "base",
+   "operationId": "sprk5gtqgckihcrij6ql"
+  },
+  {
+   "keyword": "туз жезлы в раскладе",
+   "tag": "СЧ:Tuz_Zhezly",
+   "source": "base",
+   "operationId": "sprkudm2rtub3dm8tvvr"
+  },
+  {
+   "keyword": "туз жезлы значение",
+   "tag": "СЧ:Tuz_Zhezly",
+   "source": "base",
+   "operationId": "sprcqkt6dm0qsuiog39b"
+  },
+  {
+   "keyword": "туз жезлов работа",
+   "tag": "СЧ:Tuz_Zhezly",
+   "source": "base",
+   "operationId": "spr7c42lrt4it93cdqgp"
+  },
+  {
+   "keyword": "двойка жезлы таро значение",
+   "tag": "ВЧ:Dvoyka_Zhezly",
+   "source": "base",
+   "operationId": "spr3npmkt39p59g41btj"
+  },
+  {
+   "keyword": "двойка жезлы карта",
+   "tag": "ВЧ:Dvoyka_Zhezly",
+   "source": "base",
+   "operationId": "sprt36suoleab2ir5ccm"
+  },
+  {
+   "keyword": "двойка жезлов таро",
+   "tag": "ВЧ:Dvoyka_Zhezly",
+   "source": "base",
+   "operationId": "sprqf2puar91snscll00"
+  },
+  {
+   "keyword": "двойка жезлы в раскладе",
+   "tag": "СЧ:Dvoyka_Zhezly",
+   "source": "base",
+   "operationId": "sprad3ihj6shfu8m7okh"
+  },
+  {
+   "keyword": "двойка жезлы значение",
+   "tag": "СЧ:Dvoyka_Zhezly",
+   "source": "base",
+   "operationId": "spr0jnr5rv0ogp8d5caf"
+  },
+  {
+   "keyword": "двойка жезлов работа",
+   "tag": "СЧ:Dvoyka_Zhezly",
+   "source": "base",
+   "operationId": "sprvdpcsjht3d1rsgtqd"
+  },
+  {
+   "keyword": "тройка жезлы таро значение",
+   "tag": "ВЧ:Troyka_Zhezly",
+   "source": "base",
+   "operationId": "spr4k6k7isghs5co3cc4"
+  },
+  {
+   "keyword": "тройка жезлы карта",
+   "tag": "ВЧ:Troyka_Zhezly",
+   "source": "base",
+   "operationId": "sprad6m8amdd054v6lto"
+  },
+  {
+   "keyword": "тройка жезлов таро",
+   "tag": "ВЧ:Troyka_Zhezly",
+   "source": "base",
+   "operationId": "sprqdlkstm24nmsm71ip"
+  },
+  {
+   "keyword": "тройка жезлы в раскладе",
+   "tag": "СЧ:Troyka_Zhezly",
+   "source": "base",
+   "operationId": "sprqpvd9ed1g86ebvavq"
+  },
+  {
+   "keyword": "тройка жезлы значение",
+   "tag": "СЧ:Troyka_Zhezly",
+   "source": "base",
+   "operationId": "spr33e315geitljaur9n"
+  },
+  {
+   "keyword": "тройка жезлов работа",
+   "tag": "СЧ:Troyka_Zhezly",
+   "source": "base",
+   "operationId": "sprjn8elgp6cimntdje0"
+  },
+  {
+   "keyword": "четверка жезлы таро значение",
+   "tag": "ВЧ:Chetverka_Zhezly",
+   "source": "base",
+   "operationId": "sprp14utn8ts3g8aqfr8"
+  },
+  {
+   "keyword": "четверка жезлы карта",
+   "tag": "ВЧ:Chetverka_Zhezly",
+   "source": "base",
+   "operationId": "spr3nng80jm21a5u7ffl"
+  },
+  {
+   "keyword": "четверка жезлов таро",
+   "tag": "ВЧ:Chetverka_Zhezly",
+   "source": "base",
+   "operationId": "sprgju7hk6r3ci4n7flf"
+  },
+  {
+   "keyword": "четверка жезлы в раскладе",
+   "tag": "СЧ:Chetverka_Zhezly",
+   "source": "base",
+   "operationId": "spr9ierlpss97i5m3hib"
+  },
+  {
+   "keyword": "четверка жезлы значение",
+   "tag": "СЧ:Chetverka_Zhezly",
+   "source": "base",
+   "operationId": "sprb068cm6rc8p2f7l3n"
+  },
+  {
+   "keyword": "четверка жезлов работа",
+   "tag": "СЧ:Chetverka_Zhezly",
+   "source": "base",
+   "operationId": "sprjspr6sb1ghb2o9fh1"
+  },
+  {
+   "keyword": "пятерка жезлы таро значение",
+   "tag": "ВЧ:Pyaterka_Zhezly",
+   "source": "base",
+   "operationId": "spr05bu3595f4512606l"
+  },
+  {
+   "keyword": "пятерка жезлы карта",
+   "tag": "ВЧ:Pyaterka_Zhezly",
+   "source": "base",
+   "operationId": "sprvtms19utvr146r9rb"
+  },
+  {
+   "keyword": "пятерка жезлов таро",
+   "tag": "ВЧ:Pyaterka_Zhezly",
+   "source": "base",
+   "operationId": "sprqe5t353ja9vs137oq"
+  },
+  {
+   "keyword": "пятерка жезлы в раскладе",
+   "tag": "СЧ:Pyaterka_Zhezly",
+   "source": "base",
+   "operationId": "spr27v98bb5bnatm3h2c"
+  },
+  {
+   "keyword": "пятерка жезлы значение",
+   "tag": "СЧ:Pyaterka_Zhezly",
+   "source": "base",
+   "operationId": "sprj0knk3ntthpkf3v9f"
+  },
+  {
+   "keyword": "пятерка жезлов работа",
+   "tag": "СЧ:Pyaterka_Zhezly",
+   "source": "base",
+   "operationId": "spr9ji0unf2n3h75eerv"
+  },
+  {
+   "keyword": "шестерка жезлы таро значение",
+   "tag": "ВЧ:Shesterka_Zhezly",
+   "source": "base",
+   "operationId": "spr3n2dpgtus08g29949"
+  },
+  {
+   "keyword": "шестерка жезлы карта",
+   "tag": "ВЧ:Shesterka_Zhezly",
+   "source": "base",
+   "operationId": "sprrlmlgprekh1bpiekd"
+  },
+  {
+   "keyword": "шестерка жезлов таро",
+   "tag": "ВЧ:Shesterka_Zhezly",
+   "source": "base",
+   "operationId": "sprqh6vh56aqbjbdlmps"
+  },
+  {
+   "keyword": "шестерка жезлы в раскладе",
+   "tag": "СЧ:Shesterka_Zhezly",
+   "source": "base",
+   "operationId": "spru6j7lpgqpq1bnjurl"
+  },
+  {
+   "keyword": "шестерка жезлы значение",
+   "tag": "СЧ:Shesterka_Zhezly",
+   "source": "base",
+   "operationId": "sprrcnlgf5snkout5clr"
+  },
+  {
+   "keyword": "шестерка жезлов работа",
+   "tag": "СЧ:Shesterka_Zhezly",
+   "source": "base",
+   "operationId": "spr7apq02a6siibu5jbq"
+  },
+  {
+   "keyword": "семерка жезлы таро значение",
+   "tag": "ВЧ:Semerka_Zhezly",
+   "source": "base",
+   "operationId": "sprbb2to0n2vo1pk7qu1"
+  },
+  {
+   "keyword": "семерка жезлы карта",
+   "tag": "ВЧ:Semerka_Zhezly",
+   "source": "base",
+   "operationId": "spr7uqftppcees19ff0p"
+  },
+  {
+   "keyword": "семерка жезлов таро",
+   "tag": "ВЧ:Semerka_Zhezly",
+   "source": "base",
+   "operationId": "sprb79fgqvvis9uduhqe"
+  },
+  {
+   "keyword": "семерка жезлы в раскладе",
+   "tag": "СЧ:Semerka_Zhezly",
+   "source": "base",
+   "operationId": "sprlrl00nrjvvo29cvnc"
+  },
+  {
+   "keyword": "семерка жезлы значение",
+   "tag": "СЧ:Semerka_Zhezly",
+   "source": "base",
+   "operationId": "spr8357t9a0c1betllpg"
+  },
+  {
+   "keyword": "семерка жезлов работа",
+   "tag": "СЧ:Semerka_Zhezly",
+   "source": "base",
+   "operationId": "sprtrrb5im56r05l1dem"
+  },
+  {
+   "keyword": "восьмерка жезлы таро значение",
+   "tag": "ВЧ:Vosmerka_Zhezly",
+   "source": "base",
+   "operationId": "sprvu1d9fab27kist4rp"
+  },
+  {
+   "keyword": "восьмерка жезлы карта",
+   "tag": "ВЧ:Vosmerka_Zhezly",
+   "source": "base",
+   "operationId": "sprkm3mbd3v3mpa44i17"
+  },
+  {
+   "keyword": "восьмерка жезлов таро",
+   "tag": "ВЧ:Vosmerka_Zhezly",
+   "source": "base",
+   "operationId": "sprdbd19342lco2df3fp"
+  },
+  {
+   "keyword": "восьмерка жезлы в раскладе",
+   "tag": "СЧ:Vosmerka_Zhezly",
+   "source": "base",
+   "operationId": "sprqlu4np82tajgumsf4"
+  },
+  {
+   "keyword": "восьмерка жезлы значение",
+   "tag": "СЧ:Vosmerka_Zhezly",
+   "source": "base",
+   "operationId": "sprhbpdo8tn173f3ru30"
+  },
+  {
+   "keyword": "восьмерка жезлов работа",
+   "tag": "СЧ:Vosmerka_Zhezly",
+   "source": "base",
+   "operationId": "sprfg8efu5pl46a0j8f5"
+  },
+  {
+   "keyword": "девятка жезлы таро значение",
+   "tag": "ВЧ:Devyatka_Zhezly",
+   "source": "base",
+   "operationId": "spru1ug9amn2sbsvr9q9"
+  },
+  {
+   "keyword": "девятка жезлы карта",
+   "tag": "ВЧ:Devyatka_Zhezly",
+   "source": "base",
+   "operationId": "sprac9geh12ckefjv0sb"
+  },
+  {
+   "keyword": "девятка жезлов таро",
+   "tag": "ВЧ:Devyatka_Zhezly",
+   "source": "base",
+   "operationId": "sprsm7m3tlcknpdoqsgo"
+  },
+  {
+   "keyword": "девятка жезлы в раскладе",
+   "tag": "СЧ:Devyatka_Zhezly",
+   "source": "base",
+   "operationId": "sprkr87t0jfbunkde1vc"
+  },
+  {
+   "keyword": "девятка жезлы значение",
+   "tag": "СЧ:Devyatka_Zhezly",
+   "source": "base",
+   "operationId": "spr0e078avsmrmgt3e3i"
+  },
+  {
+   "keyword": "девятка жезлов работа",
+   "tag": "СЧ:Devyatka_Zhezly",
+   "source": "base",
+   "operationId": "sprad0isn5p2ogfq2i7j"
+  },
+  {
+   "keyword": "десятка жезлы таро значение",
+   "tag": "ВЧ:Desyatka_Zhezly",
+   "source": "base",
+   "operationId": "sprg745d13e89n96efj5"
+  },
+  {
+   "keyword": "десятка жезлы карта",
+   "tag": "ВЧ:Desyatka_Zhezly",
+   "source": "base",
+   "operationId": "sprlhein63o4p1bm4ots"
+  },
+  {
+   "keyword": "десятка жезлов таро",
+   "tag": "ВЧ:Desyatka_Zhezly",
+   "source": "base",
+   "operationId": "sprhfcunjt8lihp7pip3"
+  },
+  {
+   "keyword": "десятка жезлы в раскладе",
+   "tag": "СЧ:Desyatka_Zhezly",
+   "source": "base",
+   "operationId": "sprnoeer0fv28s8cr4vv"
+  },
+  {
+   "keyword": "десятка жезлы значение",
+   "tag": "СЧ:Desyatka_Zhezly",
+   "source": "base",
+   "operationId": "spra5nrslb3hht84p8ua"
+  },
+  {
+   "keyword": "десятка жезлов работа",
+   "tag": "СЧ:Desyatka_Zhezly",
+   "source": "base",
+   "operationId": "sprfq2hkdt2vvndcttul"
+  },
+  {
+   "keyword": "паж жезлы таро значение",
+   "tag": "ВЧ:Pazh_Zhezly",
+   "source": "base",
+   "operationId": "spr0kl0kfo0n5pn8o7ev"
+  },
+  {
+   "keyword": "паж жезлы карта",
+   "tag": "ВЧ:Pazh_Zhezly",
+   "source": "base",
+   "operationId": "sprlnumnp4iiva07mtnn"
+  },
+  {
+   "keyword": "паж жезлов таро",
+   "tag": "ВЧ:Pazh_Zhezly",
+   "source": "base",
+   "operationId": "sprfnh1gkuhc6bfeqobl"
+  },
+  {
+   "keyword": "паж жезлы в раскладе",
+   "tag": "СЧ:Pazh_Zhezly",
+   "source": "base",
+   "operationId": "sprbtuh141v6c02t51nr"
+  },
+  {
+   "keyword": "паж жезлы значение",
+   "tag": "СЧ:Pazh_Zhezly",
+   "source": "base",
+   "operationId": "sprhan0soic17mk85uud"
+  },
+  {
+   "keyword": "паж жезлов работа",
+   "tag": "СЧ:Pazh_Zhezly",
+   "source": "base",
+   "operationId": "spriobsfhrmaf0tshbqh"
+  },
+  {
+   "keyword": "рыцарь жезлы таро значение",
+   "tag": "ВЧ:Rycar_Zhezly",
+   "source": "base",
+   "operationId": "spr4d6v47kup7emal7sj"
+  },
+  {
+   "keyword": "рыцарь жезлы карта",
+   "tag": "ВЧ:Rycar_Zhezly",
+   "source": "base",
+   "operationId": "spr2nm0g1p7v0fn0jqla"
+  },
+  {
+   "keyword": "рыцарь жезлов таро",
+   "tag": "ВЧ:Rycar_Zhezly",
+   "source": "base",
+   "operationId": "spr5a8cmmjlpudahp5b5"
+  },
+  {
+   "keyword": "рыцарь жезлы в раскладе",
+   "tag": "СЧ:Rycar_Zhezly",
+   "source": "base",
+   "operationId": "spr84mrg9ffh0ugkehk7"
+  },
+  {
+   "keyword": "рыцарь жезлы значение",
+   "tag": "СЧ:Rycar_Zhezly",
+   "source": "base",
+   "operationId": "sprbemk1398kms96qosf"
+  },
+  {
+   "keyword": "рыцарь жезлов работа",
+   "tag": "СЧ:Rycar_Zhezly",
+   "source": "base",
+   "operationId": "sprmbn4oe9jtfjm0hjei"
+  },
+  {
+   "keyword": "королева жезлы таро значение",
+   "tag": "ВЧ:Koroleva_Zhezly",
+   "source": "base",
+   "operationId": "spru0t6b4go6kfvr0kd2"
+  },
+  {
+   "keyword": "королева жезлы карта",
+   "tag": "ВЧ:Koroleva_Zhezly",
+   "source": "base",
+   "operationId": "sprepqd7tooiv4rfsrrh"
+  },
+  {
+   "keyword": "королева жезлов таро",
+   "tag": "ВЧ:Koroleva_Zhezly",
+   "source": "base",
+   "operationId": "sprktgl372c5jbmqgnu5"
+  },
+  {
+   "keyword": "королева жезлы в раскладе",
+   "tag": "СЧ:Koroleva_Zhezly",
+   "source": "base",
+   "operationId": "sprfond7ofuf3tuvvsdo"
+  },
+  {
+   "keyword": "королева жезлы значение",
+   "tag": "СЧ:Koroleva_Zhezly",
+   "source": "base",
+   "operationId": "sprb4uqi6s8kshhu0l32"
+  },
+  {
+   "keyword": "королева жезлов работа",
+   "tag": "СЧ:Koroleva_Zhezly",
+   "source": "base",
+   "operationId": "sprkqm3mk0e7o9d247in"
+  },
+  {
+   "keyword": "король жезлы таро значение",
+   "tag": "ВЧ:Korol_Zhezly",
+   "source": "base",
+   "operationId": "spr4oj4ttvdr89037ea9"
+  },
+  {
+   "keyword": "король жезлы карта",
+   "tag": "ВЧ:Korol_Zhezly",
+   "source": "base",
+   "operationId": "sprdibtqnlhqd5knev33"
+  },
+  {
+   "keyword": "король жезлов таро",
+   "tag": "ВЧ:Korol_Zhezly",
+   "source": "base",
+   "operationId": "sprbcaijkdmcep98b56c"
+  },
+  {
+   "keyword": "король жезлы в раскладе",
+   "tag": "СЧ:Korol_Zhezly",
+   "source": "base",
+   "operationId": "sprot5gndq30locgiaht"
+  },
+  {
+   "keyword": "король жезлы значение",
+   "tag": "СЧ:Korol_Zhezly",
+   "source": "base",
+   "operationId": "spr22kisac0tsjjl6li0"
+  },
+  {
+   "keyword": "король жезлов работа",
+   "tag": "СЧ:Korol_Zhezly",
+   "source": "base",
+   "operationId": "spr2d8o1oilafgqi41j5"
+  },
+  {
+   "keyword": "туз мечи таро значение",
+   "tag": "ВЧ:Tuz_Mechi",
+   "source": "base",
+   "operationId": "spr805e7o4poraf1rkg5"
+  },
+  {
+   "keyword": "туз мечи карта",
+   "tag": "ВЧ:Tuz_Mechi",
+   "source": "base",
+   "operationId": "sprdsa01sm9jh953ahgh"
+  },
+  {
+   "keyword": "туз мечей таро",
+   "tag": "ВЧ:Tuz_Mechi",
+   "source": "base",
+   "operationId": "spr25ju9p4osu8nonbrh"
+  },
+  {
+   "keyword": "туз мечи в раскладе",
+   "tag": "СЧ:Tuz_Mechi",
+   "source": "base",
+   "operationId": "sprpug2h0hbg5vr94ev3"
+  },
+  {
+   "keyword": "туз мечи значение",
+   "tag": "СЧ:Tuz_Mechi",
+   "source": "base",
+   "operationId": "spru4ovnp5nt9q2rcogu"
+  },
+  {
+   "keyword": "туз мечей конфликт",
+   "tag": "СЧ:Tuz_Mechi",
+   "source": "base",
+   "operationId": "spr7enffu8ao5gt2jnp3"
+  },
+  {
+   "keyword": "двойка мечи таро значение",
+   "tag": "ВЧ:Dvoyka_Mechi",
+   "source": "base",
+   "operationId": "spr5g14fdse38fr791nt"
+  },
+  {
+   "keyword": "двойка мечи карта",
+   "tag": "ВЧ:Dvoyka_Mechi",
+   "source": "base",
+   "operationId": "sprcohqf51vqck8q1l5q"
+  },
+  {
+   "keyword": "двойка мечей таро",
+   "tag": "ВЧ:Dvoyka_Mechi",
+   "source": "base",
+   "operationId": "sprplnpg6s7dtrjbhf0k"
+  },
+  {
+   "keyword": "двойка мечи в раскладе",
+   "tag": "СЧ:Dvoyka_Mechi",
+   "source": "base",
+   "operationId": "spr0gba5nf9eocrlbomc"
+  },
+  {
+   "keyword": "двойка мечи значение",
+   "tag": "СЧ:Dvoyka_Mechi",
+   "source": "base",
+   "operationId": "spr7465to1nns8dm25t5"
+  },
+  {
+   "keyword": "двойка мечей конфликт",
+   "tag": "СЧ:Dvoyka_Mechi",
+   "source": "base",
+   "operationId": "spr2q5n8qcu56c1am80l"
+  },
+  {
+   "keyword": "тройка мечи таро значение",
+   "tag": "ВЧ:Troyka_Mechi",
+   "source": "base",
+   "operationId": "sprorv5u2394m2711u12"
+  },
+  {
+   "keyword": "тройка мечи карта",
+   "tag": "ВЧ:Troyka_Mechi",
+   "source": "base",
+   "operationId": "sprio6u03r9sms15l5en"
+  },
+  {
+   "keyword": "тройка мечей таро",
+   "tag": "ВЧ:Troyka_Mechi",
+   "source": "base",
+   "operationId": "sprigbf48qs8211nkp67"
+  },
+  {
+   "keyword": "тройка мечи в раскладе",
+   "tag": "СЧ:Troyka_Mechi",
+   "source": "base",
+   "operationId": "spr26sane56vb4sc9cef"
+  },
+  {
+   "keyword": "тройка мечи значение",
+   "tag": "СЧ:Troyka_Mechi",
+   "source": "base",
+   "operationId": "spr7tr22luopvf40idg0"
+  },
+  {
+   "keyword": "тройка мечей конфликт",
+   "tag": "СЧ:Troyka_Mechi",
+   "source": "base",
+   "operationId": "sprr78c3i4ljkk9b3hpn"
+  },
+  {
+   "keyword": "четверка мечи таро значение",
+   "tag": "ВЧ:Chetverka_Mechi",
+   "source": "base",
+   "operationId": "spr61iafptv0jsfe50mq"
+  },
+  {
+   "keyword": "четверка мечи карта",
+   "tag": "ВЧ:Chetverka_Mechi",
+   "source": "base",
+   "operationId": "spr578p2f1227v405bav"
+  },
+  {
+   "keyword": "четверка мечей таро",
+   "tag": "ВЧ:Chetverka_Mechi",
+   "source": "base",
+   "operationId": "spr9k2kgrj9crfop6tn4"
+  },
+  {
+   "keyword": "четверка мечи в раскладе",
+   "tag": "СЧ:Chetverka_Mechi",
+   "source": "base",
+   "operationId": "sprm778hbin95vhh0l5p"
+  },
+  {
+   "keyword": "четверка мечи значение",
+   "tag": "СЧ:Chetverka_Mechi",
+   "source": "base",
+   "operationId": "sprf4srnusur8te27p3r"
+  },
+  {
+   "keyword": "четверка мечей конфликт",
+   "tag": "СЧ:Chetverka_Mechi",
+   "source": "base",
+   "operationId": "spr1vb0bn8l3t9dscddh"
+  },
+  {
+   "keyword": "пятерка мечи таро значение",
+   "tag": "ВЧ:Pyaterka_Mechi",
+   "source": "base",
+   "operationId": "spr7gins6ni4u40mkrrt"
+  },
+  {
+   "keyword": "пятерка мечи карта",
+   "tag": "ВЧ:Pyaterka_Mechi",
+   "source": "base",
+   "operationId": "spr9qqa6rflbo1oe3jvf"
+  },
+  {
+   "keyword": "пятерка мечей таро",
+   "tag": "ВЧ:Pyaterka_Mechi",
+   "source": "base",
+   "operationId": "spr10dur5r52efobkit2"
+  },
+  {
+   "keyword": "пятерка мечи в раскладе",
+   "tag": "СЧ:Pyaterka_Mechi",
+   "source": "base",
+   "operationId": "spruo5ev8ug3k0hg1p0c"
+  },
+  {
+   "keyword": "пятерка мечи значение",
+   "tag": "СЧ:Pyaterka_Mechi",
+   "source": "base",
+   "operationId": "sprchtpia4lk8e6o3f7m"
+  },
+  {
+   "keyword": "пятерка мечей конфликт",
+   "tag": "СЧ:Pyaterka_Mechi",
+   "source": "base",
+   "operationId": "sprm2bv9lspk281o7q3p"
+  },
+  {
+   "keyword": "шестерка мечи таро значение",
+   "tag": "ВЧ:Shesterka_Mechi",
+   "source": "base",
+   "operationId": "sprfa4dscnhjmesop07v"
+  },
+  {
+   "keyword": "шестерка мечи карта",
+   "tag": "ВЧ:Shesterka_Mechi",
+   "source": "base",
+   "operationId": "sprth5laucpve39ujo5s"
+  },
+  {
+   "keyword": "шестерка мечей таро",
+   "tag": "ВЧ:Shesterka_Mechi",
+   "source": "base",
+   "operationId": "sprvihc68348grn5su8h"
+  },
+  {
+   "keyword": "шестерка мечи в раскладе",
+   "tag": "СЧ:Shesterka_Mechi",
+   "source": "base",
+   "operationId": "spr9rea95obs99t8b7bd"
+  },
+  {
+   "keyword": "шестерка мечи значение",
+   "tag": "СЧ:Shesterka_Mechi",
+   "source": "base",
+   "operationId": "sprhm5nks981c13q06ef"
+  },
+  {
+   "keyword": "шестерка мечей конфликт",
+   "tag": "СЧ:Shesterka_Mechi",
+   "source": "base",
+   "operationId": "sprke0rvp56c05j0lmoj"
+  },
+  {
+   "keyword": "семерка мечи таро значение",
+   "tag": "ВЧ:Semerka_Mechi",
+   "source": "base",
+   "operationId": "sprqs711rt3k5q568c7s"
+  },
+  {
+   "keyword": "семерка мечи карта",
+   "tag": "ВЧ:Semerka_Mechi",
+   "source": "base",
+   "operationId": "spr13p575a3klp02266c"
+  },
+  {
+   "keyword": "семерка мечей таро",
+   "tag": "ВЧ:Semerka_Mechi",
+   "source": "base",
+   "operationId": "sprugtvvtaehapakuenv"
+  },
+  {
+   "keyword": "семерка мечи в раскладе",
+   "tag": "СЧ:Semerka_Mechi",
+   "source": "base",
+   "operationId": "sprsnk590l57aqocp3ac"
+  },
+  {
+   "keyword": "семерка мечи значение",
+   "tag": "СЧ:Semerka_Mechi",
+   "source": "base",
+   "operationId": "sprar8tn7gsvodp7d1jt"
+  },
+  {
+   "keyword": "семерка мечей конфликт",
+   "tag": "СЧ:Semerka_Mechi",
+   "source": "base",
+   "operationId": "sprm2mns5ha62a27sth4"
+  },
+  {
+   "keyword": "восьмерка мечи таро значение",
+   "tag": "ВЧ:Vosmerka_Mechi",
+   "source": "base",
+   "operationId": "sprja1fnijf9thi5goju"
+  },
+  {
+   "keyword": "восьмерка мечи карта",
+   "tag": "ВЧ:Vosmerka_Mechi",
+   "source": "base",
+   "operationId": "spredn77cthngkpnhogi"
+  },
+  {
+   "keyword": "восьмерка мечей таро",
+   "tag": "ВЧ:Vosmerka_Mechi",
+   "source": "base",
+   "operationId": "sprvh0r9725q6355co9e"
+  },
+  {
+   "keyword": "восьмерка мечи в раскладе",
+   "tag": "СЧ:Vosmerka_Mechi",
+   "source": "base",
+   "operationId": "sprfvicbmrrm7jbc3hmm"
+  },
+  {
+   "keyword": "восьмерка мечи значение",
+   "tag": "СЧ:Vosmerka_Mechi",
+   "source": "base",
+   "operationId": "sprsrr3aejm65m460che"
+  },
+  {
+   "keyword": "восьмерка мечей конфликт",
+   "tag": "СЧ:Vosmerka_Mechi",
+   "source": "base",
+   "operationId": "spr4ng3vajpm9kt1p5op"
+  },
+  {
+   "keyword": "девятка мечи таро значение",
+   "tag": "ВЧ:Devyatka_Mechi",
+   "source": "base",
+   "operationId": "spr77560vbundfp998jo"
+  },
+  {
+   "keyword": "девятка мечи карта",
+   "tag": "ВЧ:Devyatka_Mechi",
+   "source": "base",
+   "operationId": "sprriqet9sfes6b6ooh0"
+  },
+  {
+   "keyword": "девятка мечей таро",
+   "tag": "ВЧ:Devyatka_Mechi",
+   "source": "base",
+   "operationId": "sprnc489e5f4ci4lkbdq"
+  },
+  {
+   "keyword": "девятка мечи в раскладе",
+   "tag": "СЧ:Devyatka_Mechi",
+   "source": "base",
+   "operationId": "spr8s8furabseolebh2o"
+  },
+  {
+   "keyword": "девятка мечи значение",
+   "tag": "СЧ:Devyatka_Mechi",
+   "source": "base",
+   "operationId": "sprce378og081m9ubsp0"
+  },
+  {
+   "keyword": "девятка мечей конфликт",
+   "tag": "СЧ:Devyatka_Mechi",
+   "source": "base",
+   "operationId": "spru7itk4rgorn5h0nm5"
+  },
+  {
+   "keyword": "десятка мечи таро значение",
+   "tag": "ВЧ:Desyatka_Mechi",
+   "source": "base",
+   "operationId": "sprc590bpkdg809vhug7"
+  },
+  {
+   "keyword": "десятка мечи карта",
+   "tag": "ВЧ:Desyatka_Mechi",
+   "source": "base",
+   "operationId": "spra40ohgni6tsprf9ut"
+  },
+  {
+   "keyword": "десятка мечей таро",
+   "tag": "ВЧ:Desyatka_Mechi",
+   "source": "base",
+   "operationId": "sprs3f6kqk1orbfmhcp8"
+  },
+  {
+   "keyword": "десятка мечи в раскладе",
+   "tag": "СЧ:Desyatka_Mechi",
+   "source": "base",
+   "operationId": "sprd0rig4267lbvb3eh8"
+  },
+  {
+   "keyword": "десятка мечи значение",
+   "tag": "СЧ:Desyatka_Mechi",
+   "source": "base",
+   "operationId": "spremtvmvr2jaljt7q2f"
+  },
+  {
+   "keyword": "десятка мечей конфликт",
+   "tag": "СЧ:Desyatka_Mechi",
+   "source": "base",
+   "operationId": "sprutubtt34v4ntejsnm"
+  },
+  {
+   "keyword": "паж мечи таро значение",
+   "tag": "ВЧ:Pazh_Mechi",
+   "source": "base",
+   "operationId": "spratpfbclv0b68eoquv"
+  },
+  {
+   "keyword": "паж мечи карта",
+   "tag": "ВЧ:Pazh_Mechi",
+   "source": "base",
+   "operationId": "sprs23ee90454m0r7ihg"
+  },
+  {
+   "keyword": "паж мечей таро",
+   "tag": "ВЧ:Pazh_Mechi",
+   "source": "base",
+   "operationId": "sprht52uu2eqtibmebsn"
+  },
+  {
+   "keyword": "паж мечи в раскладе",
+   "tag": "СЧ:Pazh_Mechi",
+   "source": "base",
+   "operationId": "sprvi1ljg7oagv1u7olk"
+  },
+  {
+   "keyword": "паж мечи значение",
+   "tag": "СЧ:Pazh_Mechi",
+   "source": "base",
+   "operationId": "spr49t0hluofiiipk9v2"
+  },
+  {
+   "keyword": "паж мечей конфликт",
+   "tag": "СЧ:Pazh_Mechi",
+   "source": "base",
+   "operationId": "spr8n2st19qbq1g4kdhf"
+  },
+  {
+   "keyword": "рыцарь мечи таро значение",
+   "tag": "ВЧ:Rycar_Mechi",
+   "source": "base",
+   "operationId": "sprn09gr7v0qvoarom02"
+  },
+  {
+   "keyword": "рыцарь мечи карта",
+   "tag": "ВЧ:Rycar_Mechi",
+   "source": "base",
+   "operationId": "sprlb9f8u55olm2gr7ag"
+  },
+  {
+   "keyword": "рыцарь мечей таро",
+   "tag": "ВЧ:Rycar_Mechi",
+   "source": "base",
+   "operationId": "spr5kh3o4ag2c9fp27iu"
+  },
+  {
+   "keyword": "рыцарь мечи в раскладе",
+   "tag": "СЧ:Rycar_Mechi",
+   "source": "base",
+   "operationId": "sprm4cb031jslq3i3fph"
+  },
+  {
+   "keyword": "рыцарь мечи значение",
+   "tag": "СЧ:Rycar_Mechi",
+   "source": "base",
+   "operationId": "sprcj6tub3vpqrsaaeit"
+  },
+  {
+   "keyword": "рыцарь мечей конфликт",
+   "tag": "СЧ:Rycar_Mechi",
+   "source": "base",
+   "operationId": "sprtl57no0faimblshrn"
+  },
+  {
+   "keyword": "королева мечи таро значение",
+   "tag": "ВЧ:Koroleva_Mechi",
+   "source": "base",
+   "operationId": "spr7vbnnjft8t50dslr6"
+  },
+  {
+   "keyword": "королева мечи карта",
+   "tag": "ВЧ:Koroleva_Mechi",
+   "source": "base",
+   "operationId": "sprlesj3ot4r8t04r5b0"
+  },
+  {
+   "keyword": "королева мечей таро",
+   "tag": "ВЧ:Koroleva_Mechi",
+   "source": "base",
+   "operationId": "spr6te9m796v5tgcja1a"
+  },
+  {
+   "keyword": "королева мечи в раскладе",
+   "tag": "СЧ:Koroleva_Mechi",
+   "source": "base",
+   "operationId": "spr7dnkptnv4t8qldqam"
+  },
+  {
+   "keyword": "королева мечи значение",
+   "tag": "СЧ:Koroleva_Mechi",
+   "source": "base",
+   "operationId": "spr9iugnpkseb1fmn1eg"
+  },
+  {
+   "keyword": "королева мечей конфликт",
+   "tag": "СЧ:Koroleva_Mechi",
+   "source": "base",
+   "operationId": "sprm26h74hdn851p74kj"
+  },
+  {
+   "keyword": "король мечи таро значение",
+   "tag": "ВЧ:Korol_Mechi",
+   "source": "base",
+   "operationId": "sprlbi1vienotkmf706m"
+  },
+  {
+   "keyword": "король мечи карта",
+   "tag": "ВЧ:Korol_Mechi",
+   "source": "base",
+   "operationId": "sprcc5uv28g0ln35lrn1"
+  },
+  {
+   "keyword": "король мечей таро",
+   "tag": "ВЧ:Korol_Mechi",
+   "source": "base",
+   "operationId": "sprrm392kr2p16o28pqm"
+  },
+  {
+   "keyword": "король мечи в раскладе",
+   "tag": "СЧ:Korol_Mechi",
+   "source": "base",
+   "operationId": "sprm07iqm9nr44qni825"
+  },
+  {
+   "keyword": "король мечи значение",
+   "tag": "СЧ:Korol_Mechi",
+   "source": "base",
+   "operationId": "sprnjl6nmkr9vf0i6tuv"
+  },
+  {
+   "keyword": "король мечей конфликт",
+   "tag": "СЧ:Korol_Mechi",
+   "source": "base",
+   "operationId": "sprtea0qkr5a270us8hh"
+  },
+  {
+   "keyword": "туз пентакли таро значение",
+   "tag": "ВЧ:Tuz_Pentakli",
+   "source": "base",
+   "operationId": "sprvvcu53ujfp1urflat"
+  },
+  {
+   "keyword": "туз пентакли карта",
+   "tag": "ВЧ:Tuz_Pentakli",
+   "source": "base",
+   "operationId": "spr78acodk1b916jmi88"
+  },
+  {
+   "keyword": "туз пентаклей таро",
+   "tag": "ВЧ:Tuz_Pentakli",
+   "source": "base",
+   "operationId": "sprgh6vlqdbklfa9emtd"
+  },
+  {
+   "keyword": "туз пентакли в раскладе",
+   "tag": "СЧ:Tuz_Pentakli",
+   "source": "base",
+   "operationId": "spr39ftj0dpjjetrnpra"
+  },
+  {
+   "keyword": "туз пентакли значение",
+   "tag": "СЧ:Tuz_Pentakli",
+   "source": "base",
+   "operationId": "sprhie1n22lvpu0qt2p3"
+  },
+  {
+   "keyword": "туз пентаклей деньги",
+   "tag": "СЧ:Tuz_Pentakli",
+   "source": "base",
+   "operationId": "sprvukourqg05laf0ol8"
+  },
+  {
+   "keyword": "двойка пентакли таро значение",
+   "tag": "ВЧ:Dvoyka_Pentakli",
+   "source": "base",
+   "operationId": "spr5bpn6emnpdgstrde5"
+  },
+  {
+   "keyword": "двойка пентакли карта",
+   "tag": "ВЧ:Dvoyka_Pentakli",
+   "source": "base",
+   "operationId": "sprl15cg2nfcj8f2v7fn"
+  },
+  {
+   "keyword": "двойка пентаклей таро",
+   "tag": "ВЧ:Dvoyka_Pentakli",
+   "source": "base",
+   "operationId": "spr4po8f1mqqfig8utr5"
+  },
+  {
+   "keyword": "двойка пентакли в раскладе",
+   "tag": "СЧ:Dvoyka_Pentakli",
+   "source": "base",
+   "operationId": "sprvg9q36i2uom93oqh6"
+  },
+  {
+   "keyword": "двойка пентакли значение",
+   "tag": "СЧ:Dvoyka_Pentakli",
+   "source": "base",
+   "operationId": "sprmpl3o0ljj42jlqq4j"
+  },
+  {
+   "keyword": "двойка пентаклей деньги",
+   "tag": "СЧ:Dvoyka_Pentakli",
+   "source": "base",
+   "operationId": "spr2un3mhvld5i1f62nb"
+  },
+  {
+   "keyword": "тройка пентакли таро значение",
+   "tag": "ВЧ:Troyka_Pentakli",
+   "source": "base",
+   "operationId": "spr77hln5ecr5vctfbo4"
+  },
+  {
+   "keyword": "тройка пентакли карта",
+   "tag": "ВЧ:Troyka_Pentakli",
+   "source": "base",
+   "operationId": "sproehkrdtes9auvk582"
+  },
+  {
+   "keyword": "тройка пентаклей таро",
+   "tag": "ВЧ:Troyka_Pentakli",
+   "source": "base",
+   "operationId": "sprot2pbmo8d2i1nqr0o"
+  },
+  {
+   "keyword": "тройка пентакли в раскладе",
+   "tag": "СЧ:Troyka_Pentakli",
+   "source": "base",
+   "operationId": "spri50hl3itfdggl90o6"
+  },
+  {
+   "keyword": "тройка пентакли значение",
+   "tag": "СЧ:Troyka_Pentakli",
+   "source": "base",
+   "operationId": "sprhr2ljr8tddlr8g5us"
+  },
+  {
+   "keyword": "тройка пентаклей деньги",
+   "tag": "СЧ:Troyka_Pentakli",
+   "source": "base",
+   "operationId": "spr1j3opffmf0b0ifo20"
+  },
+  {
+   "keyword": "четверка пентакли таро значение",
+   "tag": "ВЧ:Chetverka_Pentakli",
+   "source": "base",
+   "operationId": "sprcvlm16bfrc42mph0f"
+  },
+  {
+   "keyword": "четверка пентакли карта",
+   "tag": "ВЧ:Chetverka_Pentakli",
+   "source": "base",
+   "operationId": "spr6p3fvttlgaeakeg3e"
+  },
+  {
+   "keyword": "четверка пентаклей таро",
+   "tag": "ВЧ:Chetverka_Pentakli",
+   "source": "base",
+   "operationId": "sprvq15r0bvkujbk6ugc"
+  },
+  {
+   "keyword": "четверка пентакли в раскладе",
+   "tag": "СЧ:Chetverka_Pentakli",
+   "source": "base",
+   "operationId": "spr2rr4giamoqkecpj0a"
+  },
+  {
+   "keyword": "четверка пентакли значение",
+   "tag": "СЧ:Chetverka_Pentakli",
+   "source": "base",
+   "operationId": "spr0ihaug80vp1pphhur"
+  },
+  {
+   "keyword": "четверка пентаклей деньги",
+   "tag": "СЧ:Chetverka_Pentakli",
+   "source": "base",
+   "operationId": "spratevufg78ggvq93m0"
+  },
+  {
+   "keyword": "пятерка пентакли таро значение",
+   "tag": "ВЧ:Pyaterka_Pentakli",
+   "source": "base",
+   "operationId": "spr7e7ir7rhae8ert249"
+  },
+  {
+   "keyword": "пятерка пентакли карта",
+   "tag": "ВЧ:Pyaterka_Pentakli",
+   "source": "base",
+   "operationId": "spreac4hp46fq43rfo5g"
+  },
+  {
+   "keyword": "пятерка пентаклей таро",
+   "tag": "ВЧ:Pyaterka_Pentakli",
+   "source": "base",
+   "operationId": "spr75dvadl1mk68pfqo7"
+  },
+  {
+   "keyword": "пятерка пентакли в раскладе",
+   "tag": "СЧ:Pyaterka_Pentakli",
+   "source": "base",
+   "operationId": "sprrsj4gf5hkeua2leg8"
+  },
+  {
+   "keyword": "пятерка пентакли значение",
+   "tag": "СЧ:Pyaterka_Pentakli",
+   "source": "base",
+   "operationId": "spr24mvbk2vcorjjednl"
+  },
+  {
+   "keyword": "пятерка пентаклей деньги",
+   "tag": "СЧ:Pyaterka_Pentakli",
+   "source": "base",
+   "operationId": "sprh64vgbak74v559lhm"
+  },
+  {
+   "keyword": "шестерка пентакли таро значение",
+   "tag": "ВЧ:Shesterka_Pentakli",
+   "source": "base",
+   "operationId": "sprg2lo10o5iem7ai2hg"
+  },
+  {
+   "keyword": "шестерка пентакли карта",
+   "tag": "ВЧ:Shesterka_Pentakli",
+   "source": "base",
+   "operationId": "spr49l51j6rgdmlqgn4g"
+  },
+  {
+   "keyword": "шестерка пентаклей таро",
+   "tag": "ВЧ:Shesterka_Pentakli",
+   "source": "base",
+   "operationId": "sprvig1089pnlrdhd4lf"
+  },
+  {
+   "keyword": "шестерка пентакли в раскладе",
+   "tag": "СЧ:Shesterka_Pentakli",
+   "source": "base",
+   "operationId": "sprsv4crbchhhg8vd849"
+  },
+  {
+   "keyword": "шестерка пентакли значение",
+   "tag": "СЧ:Shesterka_Pentakli",
+   "source": "base",
+   "operationId": "sprnl4hhndttlf6nf5ve"
+  },
+  {
+   "keyword": "шестерка пентаклей деньги",
+   "tag": "СЧ:Shesterka_Pentakli",
+   "source": "base",
+   "operationId": "sprkm3l8h7m8f5kc0ker"
+  },
+  {
+   "keyword": "семерка пентакли таро значение",
+   "tag": "ВЧ:Semerka_Pentakli",
+   "source": "base",
+   "operationId": "spr4q2ib4i1b23e7i3b7"
+  },
+  {
+   "keyword": "семерка пентакли карта",
+   "tag": "ВЧ:Semerka_Pentakli",
+   "source": "base",
+   "operationId": "sprpjghq6p78amvi51ie"
+  },
+  {
+   "keyword": "семерка пентаклей таро",
+   "tag": "ВЧ:Semerka_Pentakli",
+   "source": "base",
+   "operationId": "sprvrc9t35qa0n85lq58"
+  },
+  {
+   "keyword": "семерка пентакли в раскладе",
+   "tag": "СЧ:Semerka_Pentakli",
+   "source": "base",
+   "operationId": "sprao2uqcles0os501d3"
+  },
+  {
+   "keyword": "семерка пентакли значение",
+   "tag": "СЧ:Semerka_Pentakli",
+   "source": "base",
+   "operationId": "sprssulm797dute8gmq8"
+  },
+  {
+   "keyword": "семерка пентаклей деньги",
+   "tag": "СЧ:Semerka_Pentakli",
+   "source": "base",
+   "operationId": "spr91sle5r46nkvc22ge"
+  },
+  {
+   "keyword": "восьмерка пентакли таро значение",
+   "tag": "ВЧ:Vosmerka_Pentakli",
+   "source": "base",
+   "operationId": "spr3svrbct5s670hua64"
+  },
+  {
+   "keyword": "восьмерка пентакли карта",
+   "tag": "ВЧ:Vosmerka_Pentakli",
+   "source": "base",
+   "operationId": "spr0sli53br0p9v4mdaa"
+  },
+  {
+   "keyword": "восьмерка пентаклей таро",
+   "tag": "ВЧ:Vosmerka_Pentakli",
+   "source": "base",
+   "operationId": "sprb0p8fijkh8tn3055o"
+  },
+  {
+   "keyword": "восьмерка пентакли в раскладе",
+   "tag": "СЧ:Vosmerka_Pentakli",
+   "source": "base",
+   "operationId": "sprhc2refnlg2vqf82ci"
+  },
+  {
+   "keyword": "восьмерка пентакли значение",
+   "tag": "СЧ:Vosmerka_Pentakli",
+   "source": "base",
+   "operationId": "sprfbtlf5phnt9o1qc0r"
+  },
+  {
+   "keyword": "восьмерка пентаклей деньги",
+   "tag": "СЧ:Vosmerka_Pentakli",
+   "source": "base",
+   "operationId": "spr6cm0l1voag64m32hi"
+  },
+  {
+   "keyword": "девятка пентакли таро значение",
+   "tag": "ВЧ:Devyatka_Pentakli",
+   "source": "base",
+   "operationId": "sprnh36c64ic39nfce7m"
+  },
+  {
+   "keyword": "девятка пентакли карта",
+   "tag": "ВЧ:Devyatka_Pentakli",
+   "source": "base",
+   "operationId": "sprobovueata20a99s14"
+  },
+  {
+   "keyword": "девятка пентаклей таро",
+   "tag": "ВЧ:Devyatka_Pentakli",
+   "source": "base",
+   "operationId": "spr7235mu8ud7lq15knl"
+  },
+  {
+   "keyword": "девятка пентакли в раскладе",
+   "tag": "СЧ:Devyatka_Pentakli",
+   "source": "base",
+   "operationId": "spr7ge20d7aqhvn2flbi"
+  },
+  {
+   "keyword": "девятка пентакли значение",
+   "tag": "СЧ:Devyatka_Pentakli",
+   "source": "base",
+   "operationId": "sprc9i2ro3pqt0o7al84"
+  },
+  {
+   "keyword": "девятка пентаклей деньги",
+   "tag": "СЧ:Devyatka_Pentakli",
+   "source": "base",
+   "operationId": "sprm7n6duookbpbregpa"
+  },
+  {
+   "keyword": "десятка пентакли таро значение",
+   "tag": "ВЧ:Desyatka_Pentakli",
+   "source": "base",
+   "operationId": "sprd6e7mf7m30pm8v2m8"
+  },
+  {
+   "keyword": "десятка пентакли карта",
+   "tag": "ВЧ:Desyatka_Pentakli",
+   "source": "base",
+   "operationId": "sprmn94u869kr0mslt20"
+  },
+  {
+   "keyword": "десятка пентаклей таро",
+   "tag": "ВЧ:Desyatka_Pentakli",
+   "source": "base",
+   "operationId": "sprmr17s7bo7hg1oro79"
+  },
+  {
+   "keyword": "десятка пентакли в раскладе",
+   "tag": "СЧ:Desyatka_Pentakli",
+   "source": "base",
+   "operationId": "spra3h73ijvngae05qq2"
+  },
+  {
+   "keyword": "десятка пентакли значение",
+   "tag": "СЧ:Desyatka_Pentakli",
+   "source": "base",
+   "operationId": "spra3skb5gslp8kochnl"
+  },
+  {
+   "keyword": "десятка пентаклей деньги",
+   "tag": "СЧ:Desyatka_Pentakli",
+   "source": "base",
+   "operationId": "spr3mustfb215q5jc0og"
+  },
+  {
+   "keyword": "паж пентакли таро значение",
+   "tag": "ВЧ:Pazh_Pentakli",
+   "source": "base",
+   "operationId": "sprk258fcc5ukguhltel"
+  },
+  {
+   "keyword": "паж пентакли карта",
+   "tag": "ВЧ:Pazh_Pentakli",
+   "source": "base",
+   "operationId": "sprhoqe22t6s6citcs7j"
+  },
+  {
+   "keyword": "паж пентаклей таро",
+   "tag": "ВЧ:Pazh_Pentakli",
+   "source": "base",
+   "operationId": "sprdtbfslc2hje6ilp55"
+  },
+  {
+   "keyword": "паж пентакли в раскладе",
+   "tag": "СЧ:Pazh_Pentakli",
+   "source": "base",
+   "operationId": "sprr6q9alsj5mng6706g"
+  },
+  {
+   "keyword": "паж пентакли значение",
+   "tag": "СЧ:Pazh_Pentakli",
+   "source": "base",
+   "operationId": "spridtcabsu87jbf2al8"
+  },
+  {
+   "keyword": "паж пентаклей деньги",
+   "tag": "СЧ:Pazh_Pentakli",
+   "source": "base",
+   "operationId": "spr2oahtls9c82cj5gq9"
+  },
+  {
+   "keyword": "рыцарь пентакли таро значение",
+   "tag": "ВЧ:Rycar_Pentakli",
+   "source": "base",
+   "operationId": "sprh5d9pln19qht3rk74"
+  },
+  {
+   "keyword": "рыцарь пентакли карта",
+   "tag": "ВЧ:Rycar_Pentakli",
+   "source": "base",
+   "operationId": "sprect4bb2dqc9tmraso"
+  },
+  {
+   "keyword": "рыцарь пентаклей таро",
+   "tag": "ВЧ:Rycar_Pentakli",
+   "source": "base",
+   "operationId": "sprh7jp3tlvh2d4s825e"
+  },
+  {
+   "keyword": "рыцарь пентакли в раскладе",
+   "tag": "СЧ:Rycar_Pentakli",
+   "source": "base",
+   "operationId": "sprka9ha3pmfg285ds68"
+  },
+  {
+   "keyword": "рыцарь пентакли значение",
+   "tag": "СЧ:Rycar_Pentakli",
+   "source": "base",
+   "operationId": "sprvebi0t8r2dn3u6ksf"
+  },
+  {
+   "keyword": "рыцарь пентаклей деньги",
+   "tag": "СЧ:Rycar_Pentakli",
+   "source": "base",
+   "operationId": "spr1q6jiqkmcvp73j9ki"
+  },
+  {
+   "keyword": "королева пентакли таро значение",
+   "tag": "ВЧ:Koroleva_Pentakli",
+   "source": "base",
+   "operationId": "sprb0paco63uk9v2dqd9"
+  },
+  {
+   "keyword": "королева пентакли карта",
+   "tag": "ВЧ:Koroleva_Pentakli",
+   "source": "base",
+   "operationId": "sprgq6ajc299k32i1k2s"
+  },
+  {
+   "keyword": "королева пентаклей таро",
+   "tag": "ВЧ:Koroleva_Pentakli",
+   "source": "base",
+   "operationId": "sprthu2c5hdnt201omvm"
+  },
+  {
+   "keyword": "королева пентакли в раскладе",
+   "tag": "СЧ:Koroleva_Pentakli",
+   "source": "base",
+   "operationId": "spr1hm1nj6p9nsis8cvk"
+  },
+  {
+   "keyword": "королева пентакли значение",
+   "tag": "СЧ:Koroleva_Pentakli",
+   "source": "base",
+   "operationId": "spr1tutdlnv9b6ooqbvt"
+  },
+  {
+   "keyword": "королева пентаклей деньги",
+   "tag": "СЧ:Koroleva_Pentakli",
+   "source": "base",
+   "operationId": "sprft3oh4j7hm04tlke7"
+  },
+  {
+   "keyword": "король пентакли таро значение",
+   "tag": "ВЧ:Korol_Pentakli",
+   "source": "base",
+   "operationId": "sprsoehpj8mhcjrd0bne"
+  },
+  {
+   "keyword": "король пентакли карта",
+   "tag": "ВЧ:Korol_Pentakli",
+   "source": "base",
+   "operationId": "sprdb2j4ebmsjh5rsfaj"
+  },
+  {
+   "keyword": "король пентаклей таро",
+   "tag": "ВЧ:Korol_Pentakli",
+   "source": "base",
+   "operationId": "sprfd3g05birkhhono5s"
+  },
+  {
+   "keyword": "король пентакли в раскладе",
+   "tag": "СЧ:Korol_Pentakli",
+   "source": "base",
+   "operationId": "spr0osm607b3bjab25ca"
+  },
+  {
+   "keyword": "король пентакли значение",
+   "tag": "СЧ:Korol_Pentakli",
+   "source": "base",
+   "operationId": "sprcoui01mnk0iq9joot"
+  },
+  {
+   "keyword": "король пентаклей деньги",
+   "tag": "СЧ:Korol_Pentakli",
+   "source": "base",
+   "operationId": "spr42lm7cf16so8ng0so"
+  },
+  {
+   "keyword": "дерево сефирот",
+   "tag": "ВЧ:Sefirot_Razdel",
+   "source": "base",
+   "operationId": "sprd70oskeeuotlb8k8s"
+  },
+  {
+   "keyword": "древо жизни каббала",
+   "tag": "ВЧ:Sefirot_Razdel",
+   "source": "base",
+   "operationId": "spr8vf5uqlhpdje9k8fm"
+  },
+  {
+   "keyword": "дерево жизни",
+   "tag": "ВЧ:Sefirot_Razdel",
+   "source": "base",
+   "operationId": "sprtqibem72fcpqj5850"
+  },
+  {
+   "keyword": "сефирот значение",
+   "tag": "ВЧ:Sefirot_Razdel",
+   "source": "base",
+   "operationId": "sprr48lk4rdsfgucfl09"
+  },
+  {
+   "keyword": "каббала дерево сефирот",
+   "tag": "СЧ:Sefirot_Razdel",
+   "source": "base",
+   "operationId": "sprrombqf52n0tj8krhf"
+  },
+  {
+   "keyword": "сефирот тайна",
+   "tag": "СЧ:Sefirot_Razdel",
+   "source": "base",
+   "operationId": "spr8vlf80hjgebp45ktv"
+  },
+  {
+   "keyword": "древо сефирот структура",
+   "tag": "СЧ:Sefirot_Razdel",
+   "source": "base",
+   "operationId": "sproja265bonvm9boto4"
+  },
+  {
+   "keyword": "пути дерева жизни",
+   "tag": "СЧ:Sefirot_Razdel",
+   "source": "base",
+   "operationId": "sprj1kk5bgo2cu27ss4n"
+  },
+  {
+   "keyword": "древо сефирот что это",
+   "tag": "ВЧ:Sefirot_Obzor",
+   "source": "base",
+   "operationId": "sprr4t7238or6jtkvv48"
+  },
+  {
+   "keyword": "дерево жизни структура",
+   "tag": "ВЧ:Sefirot_Obzor",
+   "source": "base",
+   "operationId": "sprdd8qcihfvosval9mj"
+  },
+  {
+   "keyword": "сефирот 10 описание",
+   "tag": "СЧ:Sefirot_Obzor",
+   "source": "base",
+   "operationId": "sprnq8cuufvn1kmj6nre"
+  },
+  {
+   "keyword": "как устроено дерево сефирот",
+   "tag": "СЧ:Sefirot_Obzor",
+   "source": "base",
+   "operationId": "sprl7r3mh4c4uc0gv6p6"
+  },
+  {
+   "keyword": "сефирот символизм",
+   "tag": "СЧ:Sefirot_Obzor",
+   "source": "base",
+   "operationId": "sprsa9gu6dmeoi6orlc3"
+  },
+  {
+   "keyword": "дерево жизни значение сефир",
+   "tag": "СЧ:Sefirot_Obzor",
+   "source": "base",
+   "operationId": "spr3ihk40dagn3fgg5jt"
+  },
+  {
+   "keyword": "каббалистическое дерево жизни",
+   "tag": "СЧ:Sefirot_Obzor",
+   "source": "base",
+   "operationId": "sprmksdqjg7u5u7ia7rk"
+  },
+  {
+   "keyword": "история каббалы",
+   "tag": "ВЧ:Sefirot_Istoriya",
+   "source": "base",
+   "operationId": "sprmnn1bb6p1lh8k8lqq"
+  },
+  {
+   "keyword": "происхождение древа сефирот",
+   "tag": "СЧ:Sefirot_Istoriya",
+   "source": "base",
+   "operationId": "sprbogfee8scofgvfs47"
+  },
+  {
+   "keyword": "каббала история развития",
+   "tag": "СЧ:Sefirot_Istoriya",
+   "source": "base",
+   "operationId": "sprh979249psj221j1b6"
+  },
+  {
+   "keyword": "эзотерика история",
+   "tag": "СЧ:Sefirot_Istoriya",
+   "source": "base",
+   "operationId": "spr8mi8kosea8efrjm55"
+  },
+  {
+   "keyword": "три столпа дерева жизни",
+   "tag": "СЧ:Sefirot_Stolpy",
+   "source": "base",
+   "operationId": "spr6ciaegag6sjiqvp62"
+  },
+  {
+   "keyword": "столпы каббалы значение",
+   "tag": "СЧ:Sefirot_Stolpy",
+   "source": "base",
+   "operationId": "spre44dskqfq9qd8h2j3"
+  },
+  {
+   "keyword": "четыре мира каббалы",
+   "tag": "ВЧ:Sefirot_4Mira",
+   "source": "base",
+   "operationId": "sprob2ai805f74dllhv5"
+  },
+  {
+   "keyword": "миры ацилут брия йецира ассия",
+   "tag": "СЧ:Sefirot_4Mira",
+   "source": "base",
+   "operationId": "sprvvdi9hahfeolcs9n0"
+  },
+  {
+   "keyword": "мир ацилут значение",
+   "tag": "СЧ:Sefirot_4Mira",
+   "source": "base",
+   "operationId": "spr6i7o2og8c68tgf2cb"
+  },
+  {
+   "keyword": "мир архетипов каббала",
+   "tag": "СЧ:Sefirot_4Mira",
+   "source": "base",
+   "operationId": "spr6ianbl6gpomb7iufh"
+  },
+  {
+   "keyword": "10 сефирот значение",
+   "tag": "ВЧ:Sefirot_10_Obzor",
+   "source": "base",
+   "operationId": "spr56prilfbmal6vl81u"
+  },
+  {
+   "keyword": "десять сефирот описание",
+   "tag": "ВЧ:Sefirot_10_Obzor",
+   "source": "base",
+   "operationId": "sprc3kdqutp3jfe7npfb"
+  },
+  {
+   "keyword": "все сефирот список",
+   "tag": "ВЧ:Sefirot_10_Obzor",
+   "source": "base",
+   "operationId": "spr1chtjtl9v6pa4k7i4"
+  },
+  {
+   "keyword": "энергия десяти сефир",
+   "tag": "СЧ:Sefirot_10_Obzor",
+   "source": "base",
+   "operationId": "spr6tsep4d0bpkvoe6gi"
+  },
+  {
+   "keyword": "характеристики сефирот",
+   "tag": "СЧ:Sefirot_10_Obzor",
+   "source": "base",
+   "operationId": "sprs8m64bljnhgdmodcj"
+  },
+  {
+   "keyword": "кетер сефира",
+   "tag": "ВЧ:Sefirot_1_Keter",
+   "source": "base",
+   "operationId": "sprr3bsmdk2bt3kibcob"
+  },
+  {
+   "keyword": "кетер венец значение",
+   "tag": "ВЧ:Sefirot_1_Keter",
+   "source": "base",
+   "operationId": "spr7d4ll402bn5k7vrd1"
+  },
+  {
+   "keyword": "кетер высшее сознание",
+   "tag": "СЧ:Sefirot_1_Keter",
+   "source": "base",
+   "operationId": "sprqi60a3t6ofavo7gii"
+  },
+  {
+   "keyword": "кетер божественная воля",
+   "tag": "СЧ:Sefirot_1_Keter",
+   "source": "base",
+   "operationId": "spr1qvrgn2rvja62slg8"
+  },
+  {
+   "keyword": "кетер медитация",
+   "tag": "СЧ:Sefirot_1_Keter",
+   "source": "base",
+   "operationId": "sprvmu2rrc1959ea5mfb"
+  },
+  {
+   "keyword": "первая сефира кетер",
+   "tag": "СЧ:Sefirot_1_Keter",
+   "source": "base",
+   "operationId": "sprk1vjqrqb33sef4jl3"
+  },
+  {
+   "keyword": "хокма сефира",
+   "tag": "ВЧ:Sefirot_2_Hokma",
+   "source": "base",
+   "operationId": "sprej94diqiqevd2s3ec"
+  },
+  {
+   "keyword": "хокма мудрость значение",
+   "tag": "ВЧ:Sefirot_2_Hokma",
+   "source": "base",
+   "operationId": "sprhj0cl3i0bepfmf1p9"
+  },
+  {
+   "keyword": "хокма творческая идея",
+   "tag": "СЧ:Sefirot_2_Hokma",
+   "source": "base",
+   "operationId": "spr5ebdc6bpdbkst4r1a"
+  },
+  {
+   "keyword": "хокма первый импульс",
+   "tag": "СЧ:Sefirot_2_Hokma",
+   "source": "base",
+   "operationId": "sprje8gn8463121alkoc"
+  },
+  {
+   "keyword": "хокма мужское начало",
+   "tag": "СЧ:Sefirot_2_Hokma",
+   "source": "base",
+   "operationId": "sprtprce2eqdk72b6bpg"
+  },
+  {
+   "keyword": "бина сефира",
+   "tag": "ВЧ:Sefirot_3_Bina",
+   "source": "base",
+   "operationId": "sprlggr9ac2e6cs24df6"
+  },
+  {
+   "keyword": "бина разум значение",
+   "tag": "ВЧ:Sefirot_3_Bina",
+   "source": "base",
+   "operationId": "sprr646kmhmg0scrfvba"
+  },
+  {
+   "keyword": "бина женское начало",
+   "tag": "СЧ:Sefirot_3_Bina",
+   "source": "base",
+   "operationId": "spr9nffcg3hflncaosd8"
+  },
+  {
+   "keyword": "бина материнское начало",
+   "tag": "СЧ:Sefirot_3_Bina",
+   "source": "base",
+   "operationId": "sprf5eb7p5h88c4nhq9m"
+  },
+  {
+   "keyword": "бина и хокма",
+   "tag": "СЧ:Sefirot_3_Bina",
+   "source": "base",
+   "operationId": "sprg51gp8aqia8io5lcc"
+  },
+  {
+   "keyword": "хесед сефира",
+   "tag": "ВЧ:Sefirot_4_Hesed",
+   "source": "base",
+   "operationId": "sprqrk2okprm8n4aqpi8"
+  },
+  {
+   "keyword": "хесед милосердие значение",
+   "tag": "ВЧ:Sefirot_4_Hesed",
+   "source": "base",
+   "operationId": "spr7ep25p7hrp69vtmi6"
+  },
+  {
+   "keyword": "хесед щедрость благодать",
+   "tag": "СЧ:Sefirot_4_Hesed",
+   "source": "base",
+   "operationId": "sprmn5bgvpgq6p2eujjf"
+  },
+  {
+   "keyword": "хесед четвертая сефира",
+   "tag": "СЧ:Sefirot_4_Hesed",
+   "source": "base",
+   "operationId": "sprpogqu1rosej0u9o1h"
+  },
+  {
+   "keyword": "хесед любовь и расширение",
+   "tag": "СЧ:Sefirot_4_Hesed",
+   "source": "base",
+   "operationId": "sprs6pdnrbjg17451ohp"
+  },
+  {
+   "keyword": "гебура сефира",
+   "tag": "ВЧ:Sefirot_5_Gebura",
+   "source": "base",
+   "operationId": "spr2e2jemldt27rvlnrg"
+  },
+  {
+   "keyword": "гебура сила значение",
+   "tag": "ВЧ:Sefirot_5_Gebura",
+   "source": "base",
+   "operationId": "sprigui2qp8gkfl49md1"
+  },
+  {
+   "keyword": "гебура воинственность мужество",
+   "tag": "СЧ:Sefirot_5_Gebura",
+   "source": "base",
+   "operationId": "sprobspdildj9rinfqqp"
+  },
+  {
+   "keyword": "гебура и хесед баланс",
+   "tag": "СЧ:Sefirot_5_Gebura",
+   "source": "base",
+   "operationId": "sprsrfjp9qatrthfeids"
+  },
+  {
+   "keyword": "гебура пятая сефира",
+   "tag": "СЧ:Sefirot_5_Gebura",
+   "source": "base",
+   "operationId": "sprk7farooljed1hktm7"
+  },
+  {
+   "keyword": "гебура война победа",
+   "tag": "СЧ:Sefirot_5_Gebura",
+   "source": "base",
+   "operationId": "sprtb872fe1gg48ehp0g"
+  },
+  {
+   "keyword": "тифарет сефира",
+   "tag": "ВЧ:Sefirot_6_Tifaret",
+   "source": "base",
+   "operationId": "spr5qcgo3ijsgb2d1rvk"
+  },
+  {
+   "keyword": "тифарет красота значение",
+   "tag": "ВЧ:Sefirot_6_Tifaret",
+   "source": "base",
+   "operationId": "sprc7hdt1oaj0eafc5e9"
+  },
+  {
+   "keyword": "тифарет сердце центр",
+   "tag": "СЧ:Sefirot_6_Tifaret",
+   "source": "base",
+   "operationId": "spr609nprufcaehcq2oc"
+  },
+  {
+   "keyword": "тифарет самосознание",
+   "tag": "СЧ:Sefirot_6_Tifaret",
+   "source": "base",
+   "operationId": "spromm9pd7h50arppr60"
+  },
+  {
+   "keyword": "тифарет баланс сил",
+   "tag": "СЧ:Sefirot_6_Tifaret",
+   "source": "base",
+   "operationId": "sprj5lnle988tn8hp2hh"
+  },
+  {
+   "keyword": "тифарет солнце карты таро",
+   "tag": "СЧ:Sefirot_6_Tifaret",
+   "source": "base",
+   "operationId": "spr5dqa807htuo5j1hra"
+  },
+  {
+   "keyword": "нецах сефира",
+   "tag": "ВЧ:Sefirot_7_Netsah",
+   "source": "base",
+   "operationId": "spr926s1n98tp0t0u57b"
+  },
+  {
+   "keyword": "нецах победа значение",
+   "tag": "ВЧ:Sefirot_7_Netsah",
+   "source": "base",
+   "operationId": "spr9dqh3m2uti3eii2ja"
+  },
+  {
+   "keyword": "нецах эмоция чувства интуиция",
+   "tag": "СЧ:Sefirot_7_Netsah",
+   "source": "base",
+   "operationId": "sprcfdmm104dlls93oul"
+  },
+  {
+   "keyword": "нецах сила творчества",
+   "tag": "СЧ:Sefirot_7_Netsah",
+   "source": "base",
+   "operationId": "spr9rfhq8538djt8k2n0"
+  },
+  {
+   "keyword": "нецах вдохновение",
+   "tag": "СЧ:Sefirot_7_Netsah",
+   "source": "base",
+   "operationId": "sprorn5oe9gn33b1qv7k"
+  },
+  {
+   "keyword": "нецах венера таро",
+   "tag": "СЧ:Sefirot_7_Netsah",
+   "source": "base",
+   "operationId": "sprk5ejqd52gn52tti7b"
+  },
+  {
+   "keyword": "ход сефира",
+   "tag": "ВЧ:Sefirot_8_Hod",
+   "source": "base",
+   "operationId": "spr58frqb1e6ot9s6v6u"
+  },
+  {
+   "keyword": "ход величие значение",
+   "tag": "ВЧ:Sefirot_8_Hod",
+   "source": "base",
+   "operationId": "spr2keakpjasa7kikssv"
+  },
+  {
+   "keyword": "ход интеллект ум мышление",
+   "tag": "СЧ:Sefirot_8_Hod",
+   "source": "base",
+   "operationId": "sprqnscsdqpbg6620130"
+  },
+  {
+   "keyword": "ход логика аналитика",
+   "tag": "СЧ:Sefirot_8_Hod",
+   "source": "base",
+   "operationId": "spr7bedg56ngramv198p"
+  },
+  {
+   "keyword": "ход восьмая сефира",
+   "tag": "СЧ:Sefirot_8_Hod",
+   "source": "base",
+   "operationId": "sprhek7sf6m79ihnb19p"
+  },
+  {
+   "keyword": "ход меркурий карты таро",
+   "tag": "СЧ:Sefirot_8_Hod",
+   "source": "base",
+   "operationId": "sprcsg0odg8rbpn01rej"
+  },
+  {
+   "keyword": "йесод сефира",
+   "tag": "ВЧ:Sefirot_9_Yesod",
+   "source": "base",
+   "operationId": "spr7h438388hncp1o0tt"
+  },
+  {
+   "keyword": "йесод основание значение",
+   "tag": "ВЧ:Sefirot_9_Yesod",
+   "source": "base",
+   "operationId": "sprcf8r9b562u5hjf9jr"
+  },
+  {
+   "keyword": "йесод подсознание память",
+   "tag": "СЧ:Sefirot_9_Yesod",
+   "source": "base",
+   "operationId": "sprggrnksmjfmu8cmt0c"
+  },
+  {
+   "keyword": "йесод луна сновидение",
+   "tag": "СЧ:Sefirot_9_Yesod",
+   "source": "base",
+   "operationId": "sprllvqv38q42ceg31dd"
+  },
+  {
+   "keyword": "йесод девятая сефира",
+   "tag": "СЧ:Sefirot_9_Yesod",
+   "source": "base",
+   "operationId": "spr5li8r85n0s039j41h"
+  },
+  {
+   "keyword": "йесод астральный план",
+   "tag": "СЧ:Sefirot_9_Yesod",
+   "source": "base",
+   "operationId": "sprpvrrlbhm1aq1oj7b2"
+  },
+  {
+   "keyword": "малкут сефира",
+   "tag": "ВЧ:Sefirot_10_Malkuth",
+   "source": "base",
+   "operationId": "spr9i324lbt6qcj21nk0"
+  },
+  {
+   "keyword": "малкут царство значение",
+   "tag": "ВЧ:Sefirot_10_Malkuth",
+   "source": "base",
+   "operationId": "sprhbsv62c78fbcfskcd"
+  },
+  {
+   "keyword": "малкут физический мир",
+   "tag": "ВЧ:Sefirot_10_Malkuth",
+   "source": "base",
+   "operationId": "sprqe7m6ielgl6qbn7v0"
+  },
+  {
+   "keyword": "малкут десятая сефира",
+   "tag": "СЧ:Sefirot_10_Malkuth",
+   "source": "base",
+   "operationId": "sprdcliq8hhbg4ou1qgv"
+  },
+  {
+   "keyword": "малкут материальная реальность",
+   "tag": "СЧ:Sefirot_10_Malkuth",
+   "source": "base",
+   "operationId": "sprntat5bd43j5oo25e1"
+  },
+  {
+   "keyword": "малкут земля физическое тело",
+   "tag": "СЧ:Sefirot_10_Malkuth",
+   "source": "base",
+   "operationId": "sprasauqsgfe37r1ff8t"
+  },
+  {
+   "keyword": "сефирот таро соответствие",
+   "tag": "ВЧ:Sefirot_Taro",
+   "source": "base",
+   "operationId": "sprkihq8qrb9u20ivb5i"
+  },
+  {
+   "keyword": "карты таро и дерево сефирот",
+   "tag": "ВЧ:Sefirot_Taro",
+   "source": "base",
+   "operationId": "spre1k5kvssk83stg36b"
+  },
+  {
+   "keyword": "таро каббала связь",
+   "tag": "СЧ:Sefirot_Taro",
+   "source": "base",
+   "operationId": "spr7mst181kuv11abeqn"
+  },
+  {
+   "keyword": "как карты таро соответствуют сефирот",
+   "tag": "СЧ:Sefirot_Taro",
+   "source": "base",
+   "operationId": "sprk1ocrkj18loh8gulr"
+  },
+  {
+   "keyword": "старшие арканы пути сефирот",
+   "tag": "СЧ:Sefirot_Taro",
+   "source": "base",
+   "operationId": "sprog9899vcojgia5aon"
+  },
+  {
+   "keyword": "22 пути дерева жизни",
+   "tag": "ВЧ:Sefirot_22Paths",
+   "source": "base",
+   "operationId": "sprn5soukj9vqjv2nivd"
+  },
+  {
+   "keyword": "22 пути и старшие арканы",
+   "tag": "ВЧ:Sefirot_22Paths",
+   "source": "base",
+   "operationId": "spr6qja914him27ugf0l"
+  },
+  {
+   "keyword": "пути сефирот таро соответствие",
+   "tag": "СЧ:Sefirot_22Paths",
+   "source": "base",
+   "operationId": "sprlm602hn6d00dvj2b6"
+  },
+  {
+   "keyword": "каждый путь значение",
+   "tag": "СЧ:Sefirot_22Paths",
+   "source": "base",
+   "operationId": "sprht8p0vqhp7p4pngpu"
+  },
+  {
+   "keyword": "младшие арканы четыре мира",
+   "tag": "ВЧ:Sefirot_Mladshie_Arkanы",
+   "source": "base",
+   "operationId": "sprhhephec3n2r09ar12"
+  },
+  {
+   "keyword": "масти таро миры каббалы",
+   "tag": "ВЧ:Sefirot_Mladshie_Arkanы",
+   "source": "base",
+   "operationId": "spra9frmsl8n6enah0ot"
+  },
+  {
+   "keyword": "жезлы кубки мечи пентакли сефирот",
+   "tag": "СЧ:Sefirot_Mladshie_Arkanы",
+   "source": "base",
+   "operationId": "sprv0qfpddhl46u0n98a"
+  },
+  {
+   "keyword": "элементы таро миры каббалы",
+   "tag": "СЧ:Sefirot_Mladshie_Arkanы",
+   "source": "base",
+   "operationId": "sprrcpsllpsgn4m3ho4v"
+  },
+  {
+   "keyword": "сефирот и сознание",
+   "tag": "ВЧ:Sefirot_Soznanie",
+   "source": "base",
+   "operationId": "spr79edqloppnb93ec1v"
+  },
+  {
+   "keyword": "дерево сефирот уровни сознания",
+   "tag": "ВЧ:Sefirot_Soznanie",
+   "source": "base",
+   "operationId": "spr83qke9p41jal2ob85"
+  },
+  {
+   "keyword": "сознание в каббале",
+   "tag": "СЧ:Sefirot_Soznanie",
+   "source": "base",
+   "operationId": "sprevqgonlm58unu0nhl"
+  },
+  {
+   "keyword": "психология и сефирот",
+   "tag": "СЧ:Sefirot_Soznanie",
+   "source": "base",
+   "operationId": "sprgi5b4r6e9vn0vmops"
+  },
+  {
+   "keyword": "архетипы сознания сефирот",
+   "tag": "СЧ:Sefirot_Soznanie",
+   "source": "base",
+   "operationId": "sprit1kk59gtvcit6ghd"
+  },
+  {
+   "keyword": "уровни сознания в дереве жизни",
+   "tag": "ВЧ:Sefirot_Urovni_Sozn",
+   "source": "base",
+   "operationId": "sprp6mq6hgtnn27km7it"
+  },
+  {
+   "keyword": "подсознание высшее сознание сефирот",
+   "tag": "СЧ:Sefirot_Urovni_Sozn",
+   "source": "base",
+   "operationId": "sprg5cncqn1ft0lpnl8n"
+  },
+  {
+   "keyword": "слои сознания каббала",
+   "tag": "СЧ:Sefirot_Urovni_Sozn",
+   "source": "base",
+   "operationId": "sprgt0vlpgk4df8mndr2"
+  },
+  {
+   "keyword": "сефирот и чакры",
+   "tag": "ВЧ:Sefirot_Chakry",
+   "source": "base",
+   "operationId": "sprsilivpl65vq4unogg"
+  },
+  {
+   "keyword": "связь сефирот и чакровой системы",
+   "tag": "ВЧ:Sefirot_Chakry",
+   "source": "base",
+   "operationId": "spram0dg7cgiseqlhadc"
+  },
+  {
+   "keyword": "чакры каббала соответствие",
+   "tag": "СЧ:Sefirot_Chakry",
+   "source": "base",
+   "operationId": "sprat7v4ad2vcv4jeb78"
+  },
+  {
+   "keyword": "энергия в сефирот и чакрах",
+   "tag": "СЧ:Sefirot_Chakry",
+   "source": "base",
+   "operationId": "sprg5fbvjuhcuss412g0"
+  },
+  {
+   "keyword": "психологическое таро и сефирот",
+   "tag": "СЧ:Sefirot_Psiho",
+   "source": "base",
+   "operationId": "spr075qhtgu0trtfo103"
+  },
+  {
+   "keyword": "юнгианская психология сефирот",
+   "tag": "СЧ:Sefirot_Psiho",
+   "source": "base",
+   "operationId": "spruigp2qh05f4v3ejir"
+  },
+  {
+   "keyword": "архетипы юнга и таро",
+   "tag": "СЧ:Sefirot_Psiho",
+   "source": "base",
+   "operationId": "spr79np1mqk1rdr8sklk"
+  },
+  {
+   "keyword": "сефиротическая магия",
+   "tag": "ВЧ:Sefirot_Magiya",
+   "source": "base",
+   "operationId": "sprp9fupbe5s4h2t459f"
+  },
+  {
+   "keyword": "магия древа сефирот",
+   "tag": "ВЧ:Sefirot_Magiya",
+   "source": "base",
+   "operationId": "sprfs6na5uuoun5bdb47"
+  },
+  {
+   "keyword": "практическая каббала магия",
+   "tag": "ВЧ:Sefirot_Magiya",
+   "source": "base",
+   "operationId": "sprap3vllu6c2vshq1jf"
+  },
+  {
+   "keyword": "магические техники сефирот",
+   "tag": "СЧ:Sefirot_Magiya",
+   "source": "base",
+   "operationId": "sprtgrbjui3lo7659987"
+  },
+  {
+   "keyword": "энергетическая работа с сефирот",
+   "tag": "СЧ:Sefirot_Magiya",
+   "source": "base",
+   "operationId": "spr8mo80kl2njoej9po0"
+  },
+  {
+   "keyword": "основы сефиротической магии",
+   "tag": "ВЧ:Sefirot_Magiya_Osnovy",
+   "source": "base",
+   "operationId": "sprvbvr7pd5o7a08ku86"
+  },
+  {
+   "keyword": "как работает магия в каббале",
+   "tag": "СЧ:Sefirot_Magiya_Osnovy",
+   "source": "base",
+   "operationId": "spr5gkpbklll953ettmm"
+  },
+  {
+   "keyword": "практическая магия сефирот",
+   "tag": "СЧ:Sefirot_Magiya_Osnovy",
+   "source": "base",
+   "operationId": "spr8p26kdun6007boobs"
+  },
+  {
+   "keyword": "медитация на сефирот",
+   "tag": "ВЧ:Sefirot_Meditaciya",
+   "source": "base",
+   "operationId": "sprol4vtlnu9f74tlgic"
+  },
+  {
+   "keyword": "практика медитации древа жизни",
+   "tag": "ВЧ:Sefirot_Meditaciya",
+   "source": "base",
+   "operationId": "spre8bjvvmj2laemhfj3"
+  },
+  {
+   "keyword": "как медитировать на сефиру",
+   "tag": "СЧ:Sefirot_Meditaciya",
+   "source": "base",
+   "operationId": "spr1gr73r08qjb4imk3u"
+  },
+  {
+   "keyword": "техники медитации каббала",
+   "tag": "СЧ:Sefirot_Meditaciya",
+   "source": "base",
+   "operationId": "spretvttdc1jbufuu5p6"
+  },
+  {
+   "keyword": "работа с энергией каббалы",
+   "tag": "ВЧ:Sefirot_Energia",
+   "source": "base",
+   "operationId": "sprk28klfual3t2b1nk1"
+  },
+  {
+   "keyword": "энергия дерева сефирот",
+   "tag": "ВЧ:Sefirot_Energia",
+   "source": "base",
+   "operationId": "sprgsqvdm0ckqhlo7beo"
+  },
+  {
+   "keyword": "энергетическое воздействие сефирот",
+   "tag": "СЧ:Sefirot_Energia",
+   "source": "base",
+   "operationId": "spr95ad4462u2nfd2lo8"
+  },
+  {
+   "keyword": "потоки энергии в дереве жизни",
+   "tag": "СЧ:Sefirot_Energia",
+   "source": "base",
+   "operationId": "spr6h63s5n15rdcpc5k3"
+  },
+  {
+   "keyword": "восхождение по древу жизни",
+   "tag": "ВЧ:Sefirot_Vozkhod",
+   "source": "base",
+   "operationId": "spros0iv734p6fgoc1b6"
+  },
+  {
+   "keyword": "нисхождение энергии сефирот",
+   "tag": "СЧ:Sefirot_Vozkhod",
+   "source": "base",
+   "operationId": "sprvkjoqol86r94qsib7"
+  },
+  {
+   "keyword": "путь посвящения в каббале",
+   "tag": "СЧ:Sefirot_Vozkhod",
+   "source": "base",
+   "operationId": "sprnfbptekqf96ef8q52"
+  },
+  {
+   "keyword": "инициация и древо жизни",
+   "tag": "СЧ:Sefirot_Vozkhod",
+   "source": "base",
+   "operationId": "sprmriktifioafj8fme1"
+  },
+  {
+   "keyword": "ритуалы сефирот",
+   "tag": "ВЧ:Sefirot_Ritualy",
+   "source": "base",
+   "operationId": "sprfik8ullvcdusjrei5"
+  },
+  {
+   "keyword": "магические ритуалы каббалы",
+   "tag": "СЧ:Sefirot_Ritualy",
+   "source": "base",
+   "operationId": "sprb42704e68tm36jobu"
+  },
+  {
+   "keyword": "церемонии дерева жизни",
+   "tag": "СЧ:Sefirot_Ritualy",
+   "source": "base",
+   "operationId": "sprf3go7hvvgn2jdngt2"
+  },
+  {
+   "keyword": "ритуальная магия сефирот",
+   "tag": "СЧ:Sefirot_Ritualy",
+   "source": "base",
+   "operationId": "spr1744edgp191b47pua"
+  }
+ ],
+ "submittedAtMsk": "2026-12-13T04:30:56.607450"
+}
