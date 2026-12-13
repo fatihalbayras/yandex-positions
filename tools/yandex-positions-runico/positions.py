@@ -72,9 +72,10 @@ def api(path: str, body=None, retries: int = 8):
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             payload = e.read().decode("utf-8", "replace")[:300]
-            if e.code == 429 and attempt < retries - 1:
+            # 10.12.2026: как в japanexpert (02.12) — 5xx ретраим так же, как 429.
+            if e.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
                 wait = 20 * (attempt + 1)
-                print(f"  429, жду {wait}с (попытка {attempt + 1}/{retries})", file=sys.stderr)
+                print(f"  HTTP {e.code}, жду {wait}с (попытка {attempt + 1}/{retries})", file=sys.stderr)
                 time.sleep(wait)
                 continue
             raise RuntimeError(f"HTTP {e.code} for {path}: {payload}")
@@ -159,7 +160,7 @@ def submit():
                     "page": 0,
                 },
                 "groupSpec": {
-                    "groupMode": "GROUP_MODE_FLAT",
+                    "groupMode": "GROUP_MODE_DEEP",
                     "groupsOnPage": GROUPS_ON_PAGE,
                     "docsInGroup": 1,
                 },
@@ -168,7 +169,7 @@ def submit():
                 "responseFormat": "FORMAT_XML",
             }
             try:
-                resp = api("/v2/web/searchAsync", body, retries=4)
+                resp = api("/v2/web/searchAsync", body, retries=8)
             except RuntimeError as e:
                 state_file.write_text(json.dumps(state, ensure_ascii=False, indent=1),
                                       encoding="utf-8")
@@ -290,7 +291,7 @@ def sync_one(query: str):
     """ДОРОГАЯ разовая проверка (0.49 руб) — только для отладки парсинга."""
     body = {
         "query": {"searchType": "SEARCH_TYPE_RU", "queryText": query, "page": 0},
-        "groupSpec": {"groupMode": "GROUP_MODE_FLAT", "groupsOnPage": GROUPS_ON_PAGE,
+        "groupSpec": {"groupMode": "GROUP_MODE_DEEP", "groupsOnPage": GROUPS_ON_PAGE,
                       "docsInGroup": 1},
         "region": REGION, "folderId": FOLDER_ID, "responseFormat": "FORMAT_XML",
     }

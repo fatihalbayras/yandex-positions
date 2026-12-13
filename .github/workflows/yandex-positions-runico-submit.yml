@@ -1,19 +1,26 @@
 name: yandex-positions-runico-submit
 
+# Разовый запуск. Постоянный schedule: НЕ добавлять без явной команды
+# пользователя именно на постоянную автоматику (Poziccii_Search_API.md §11.5,
+# ПРОЧТИ-МЕНЯ §21). Расписание снято 30.11.2026.
+#
+# 13.12.2026: переведено на шаблон §2.6 (trial_check.py, автоповтор submit,
+# доборный collect, check_slice.py) и GROUP_MODE_DEEP (positions.py скопирован
+# из onlineastrolog). Аккаунт — Anator-rf (параллельно с onlineastrolog на
+# rf-konsalt, чтобы не делить квоту 1 запрос/сек, ПРОЧТИ-МЕНЯ §27).
 on:
-  # schedule снят 30.11.2026 по команде пользователя (никакой постоянной
-  # автоматики без прямой команды) — вернуть явной командой, если понадобится:
-  # schedule:
-  # # 00:50 МСК = 21:50 UTC (отложенный режим Search API: окно 00:00-06:00 МСК).
-  # # Идемпотентно: submit пропускает ключи, уже отправленные (есть в state) —
-  # # когда семантика полностью собрана, этот прогон просто ничего не делает.
-  # - cron: '50 21 * * *'
-  workflow_dispatch:
   push:
     branches: [main]
     paths:
       - 'tools/yandex-positions-runico/keywords.txt'
       - 'tools/yandex-positions-runico/queue/**'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [runico-nightly-submit]
+
+concurrency:
+  group: runico-submit
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -21,18 +28,36 @@ permissions:
 jobs:
   submit:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Submit async position requests
+
+      - name: Trial run (3 keys, structural check only) — gate for mass submit
+        id: trial
         env:
-          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
-          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_ANATOR }}
+          YANDEX_FOLDER_ID: b1gv617qg15rlnphjoil
           YP_REGION: '213'
           YP_SITE: 'runico.ru'
-        run: python tools/yandex-positions-runico/positions.py submit
+        working-directory: tools/yandex-positions-runico
+        run: python trial_check.py
+
+      - name: Submit async position requests (auto-retry)
+        id: submit
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_ANATOR }}
+          YANDEX_FOLDER_ID: b1gv617qg15rlnphjoil
+          YP_REGION: '213'
+          YP_SITE: 'runico.ru'
+        run: |
+          for i in 1 2 3 4; do
+            python tools/yandex-positions-runico/positions.py submit && exit 0
+            echo "submit упал (попытка $i), повтор через 90 с"; sleep 90
+          done
+          exit 1
       - name: Commit state
         if: always()
         run: |
@@ -43,21 +68,43 @@ jobs:
           git push || (git fetch origin main && git rebase origin/main && git push)
 
       - name: Wait for async processing
-        if: always()
+        if: always() && steps.trial.outcome == 'success'
         run: sleep 300
       - name: Collect results (parallel, early grab)
-        if: always()
+        if: always() && steps.trial.outcome == 'success'
         env:
-          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_RFKONSALT }}
-          YANDEX_FOLDER_ID: b1g08otc7dmb1kq48mc8
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_ANATOR }}
+          YANDEX_FOLDER_ID: b1gv617qg15rlnphjoil
           YP_REGION: '213'
           YP_SITE: 'runico.ru'
         run: python tools/yandex-positions-runico/collect_parallel.py
+      - name: Follow-up collect until complete (no session needed)
+        if: always() && steps.trial.outcome == 'success'
+        env:
+          YANDEX_SEARCH_API_KEY: ${{ secrets.YANDEX_SEARCH_API_KEY_ANATOR }}
+          YANDEX_FOLDER_ID: b1gv617qg15rlnphjoil
+          YP_REGION: '213'
+          YP_SITE: 'runico.ru'
+        run: |
+          F="tools/yandex-positions-runico/results/$(TZ=Europe/Moscow date +%F).json"
+          for i in 1 2 3 4 5 6; do
+            if [ -f "$F" ] && python -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(0 if d['done']>=d['total'] and not d.get('pending') else 1)" "$F"; then
+              echo "срез полный"; exit 0
+            fi
+            echo "срез неполный, дозбор через 5 мин (попытка $i)"; sleep 300
+            python tools/yandex-positions-runico/collect_parallel.py || true
+          done
+      - name: Slice health check -> results/<date>.check.txt
+        if: always() && steps.trial.outcome == 'success'
+        run: |
+          D=$(TZ=Europe/Moscow date +%F)
+          cd tools/yandex-positions-runico
+          python check_slice.py "results/$D.json" positions.py | tee "results/$D.check.txt" || true
       - name: Commit results
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tools/yandex-positions-runico/results
-          git commit -m "runico positions: early collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git commit -m "runico positions: collect $(date -u +%Y-%m-%d)" || echo "nothing to commit"
           git push || (git fetch origin main && git rebase origin/main && git push)
